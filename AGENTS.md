@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — ajuste de largura das colunas (70% / 30%)
+
+Ajustada a proporção do layout em duas colunas do `README.md` de `60% / 40%` para `70% / 30%`, reduzindo a largura da coluna direita a pedido do dono. HTML validado com 0 erros.
+
 ### 2026-12-15 — layout em duas colunas no README (estilo painel)
 
 Reorganizado o `README.md` em layout de duas colunas logo abaixo do banner, usando tabela HTML compatível com o GitHub:

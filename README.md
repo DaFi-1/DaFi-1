@@ -38,7 +38,7 @@
   📍 <b>Availability:</b> Remote · Freelance · Open Source (UTC-3)
 </blockquote>
 <div style="margin-left: 1.5em;">
-<h4><details id="skills">
+<h5><details id="skills">
   <summary><code><a href="#"><b>Skills</b></a></code></summary>
   <blockquote>
   <code><b>SKILL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TECHNOLOGIES</b></code><br/>
@@ -51,15 +51,15 @@
   <code><b>Version&nbsp;Control</b>&nbsp;&nbsp;&nbsp;Git,&nbsp;GitHub</code><br/>
   <code><b>Database</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SQLite,&nbsp;MySQL</code>
 </blockquote>
-</details></h4>
-  <h4><details id="articles">
+</details></h5>
+  <h5><details id="articles">
   <summary><code><a href="#"><b>Articles</b></a>&nbsp;(0 articles)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Published | ❌ In Progress</p>
   <code><b>#&nbsp;&nbsp;&nbsp;ARTICLE&nbsp;&nbsp;&nbsp;TOPIC&nbsp;&nbsp;&nbsp;ST</b></code>
   </blockquote>
-  </details></h4>
-  <h4><details id="ebooks">
+  </details></h5>
+  <h5><details id="ebooks">
   <summary><code><a href="#"><b>Ebooks</b></a>&nbsp;(10 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
@@ -75,8 +75,8 @@
   <code>09&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-A-Origem-Das-Especies">Ebook-A-Origem-Das-Especies</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
   <code>10&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Linguagem-Assembly-Introdu-o-ao-padr-o-Intel-8086-">Ebook-Linguagem-Assembly-Introdu-o-ao-padr-o-Intel-8086-</a>&nbsp;&nbsp;❌</code>
   </blockquote>
-  </details></h4>
-    <h4><details id="certifications">
+  </details></h5>
+    <h5><details id="certifications">
   <summary><code><a href="#"><b>Certifications</b></a>&nbsp;(33 certifications - 1130h)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;"><b>2023</b> - 18 certifications - 653h</p>
@@ -117,8 +117,8 @@
   <code><a href="certification/2024/cerification-10-6h-(2024).jpg" title="Abrir certificado">Git and GitHub from Zero to Advanced</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
   <code><a href="certification/2024/cerification-4-2h-(2024).jpg" title="Abrir certificado">Intro To SQLite Databases Programming for Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2024</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="Social impact">
+  </details></h5>
+  <h5><details id="Social impact">
   <summary><code><a href="#"><b>Social impact</b></a>&nbsp;(9 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
@@ -133,32 +133,32 @@
   <code>08&nbsp;&nbsp;<a href="https://github.com/DaFi-1/ONGs-ongbp-software">ONGs-ongbp-software</a>&nbsp;&nbsp;&nbsp;Private&nbsp;&nbsp;✅</code><br/>
   <code>09&nbsp;&nbsp;<a href="https://github.com/DaFi-1" title="Em breve">ONGs-onggad-software</a>&nbsp;&nbsp;Private&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="Framework">
+  </details></h5>
+  <h5><details id="Framework">
   <summary><code><a href="#"><b>Framework</b></a>&nbsp;(1 project · +10)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;FRAMEWORK-PROJECT&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1" title="Em breve">dflib</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;❌</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="Cybersecurity">
+  </details></h5>
+  <h5><details id="Cybersecurity">
   <summary><code><a href="#"><b>Cybersecurity</b></a>&nbsp;(1 project · +10)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;CYBERSECURITY-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/lattes-html-sanitization">lattes-html-sanitization</a>&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="devops">
+  </details></h5>
+  <h5><details id="devops">
   <summary><code><a href="#"><b>DevOps</b></a>&nbsp;(1 project · +10)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;DEVOPS-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/10-Docker-Simple-project">10-Docker-Simple-project</a>&nbsp;&nbsp;Docker&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="backend">
+  </details></h5>
+  <h5><details id="backend">
   <summary><code><a href="#"><b>Backend</b></a>&nbsp;(4 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
@@ -168,8 +168,8 @@
   <code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python,&nbsp;SQLite&nbsp;&nbsp;✅</code><br/>
   <code>04&nbsp;&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="systems">
+  </details></h5>
+  <h5><details id="systems">
   <summary><code><a href="#"><b>systems</b></a>&nbsp;(3 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
@@ -178,8 +178,8 @@
   <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/fimenu">fimenu</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X11&nbsp;(C)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
   <code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/workflowasm">workflowasm</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;x86_64&nbsp;Assembly&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="frontend">
+  </details></h5>
+  <h5><details id="frontend">
   <summary><code><a href="#"><b>FrontEnd</b></a>&nbsp;(2 projects · +26)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
@@ -187,8 +187,8 @@
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/100-Html-Css-Js-Project">100-Html-Css-Js-Project</a>&nbsp;&nbsp;HTML,&nbsp;CSS,&nbsp;JavaScript&nbsp;&nbsp;❌</code><br/>
   <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DemoBuilderSiteCheck">DemoBuilderSiteCheck</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTML,&nbsp;CSS,&nbsp;JavaScript&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="gamedev">
+  </details></h5>
+  <h5><details id="gamedev">
   <summary><code><a href="#"><b>GameDev</b></a>&nbsp;(2 projects · +20)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
@@ -196,50 +196,50 @@
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/100-Raylib-Projects">100-Raylib-Projects</a>&nbsp;&nbsp;Raylib&nbsp;(C)&nbsp;&nbsp;❌</code><br/>
   <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1" title="Em breve">OpenZ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Raylib&nbsp;(C)&nbsp;&nbsp;❌</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="artificial-intelligence">
+  </details></h5>
+  <h5><details id="artificial-intelligence">
   <summary><code><a href="#"><b>Artificial Intelligence</b></a>&nbsp;(4 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
-  <h4><details id="ai-supervised">
+  <h5><details id="ai-supervised">
   <summary><code><a href="#"><b>Supervised Learning</b></a>&nbsp;(2 projects)</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;AI-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/PerceptronGuide">PerceptronGuide</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;✅</code><br/>
   <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/PerceptronWithIntercept">PerceptronWithIntercept</a>&nbsp;&nbsp;Python&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="ai-unsupervised">
+  </details></h5>
+  <h5><details id="ai-unsupervised">
   <summary><code><a href="#"><b>Unsupervised Learning</b></a>&nbsp;(0 projects)</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;AI-PROJECT&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code>
   </blockquote>
-  </details></h4>
-  <h4><details id="ai-reinforcement">
+  </details></h5>
+  <h5><details id="ai-reinforcement">
   <summary><code><a href="#"><b>Reinforcement Learning</b></a>&nbsp;(0 projects)</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;AI-PROJECT&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code>
   </blockquote>
-  </details></h4>
-  <h4><details id="deeplearning">
+  </details></h5>
+  <h5><details id="deeplearning">
   <summary><code><a href="#"><b>Deep Learning</b></a>&nbsp;(2 projects)</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;DEEPLEARNING-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DeepLearningRoadmap">DeepLearningRoadmap</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;—&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
   <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/PyTorch-Document-Learning">PyTorch-Document-Learning</a>&nbsp;&nbsp;PyTorch&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
+  </details></h5>
   </blockquote>
-  </details></h4>
-  <h4><details id="testing">
+  </details></h5>
+  <h5><details id="testing">
   <summary><code><a href="#"><b>Testing</b></a>&nbsp;(1 project)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;OTHER-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/100-Pytest-Projects">100-Pytest-Projects</a>&nbsp;&nbsp;Python,&nbsp;Pytest&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="neovim">
+  </details></h5>
+  <h5><details id="neovim">
   <summary><code><a href="#"><b>NeoVim</b></a>&nbsp;(12 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
@@ -257,8 +257,8 @@
   <code>11&nbsp;&nbsp;<a href="https://github.com/DaFi-1/playnvim">playnvim</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neovim&nbsp;(Lua)&nbsp;&nbsp;✅</code><br/>
   <code>12&nbsp;&nbsp;<a href="https://github.com/DaFi-1/youtnvim">youtnvim</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neovim&nbsp;(Lua)&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="forks">
+  </details></h5>
+  <h5><details id="forks">
   <summary><code><a href="#"><b>Forks</b></a>&nbsp;(5 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
@@ -269,8 +269,8 @@
   <code>04&nbsp;&nbsp;<a href="https://github.com/DaFi-1/awesome-neovim">awesome-neovim</a>&nbsp;&nbsp;✅</code><br/>
   <code>05&nbsp;&nbsp;<a href="https://github.com/DaFi-1/neovim">neovim</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="trash">
+  </details></h5>
+  <h5><details id="trash">
   <summary><code><a href="#"><b>Trash</b></a>&nbsp;(3 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
@@ -279,15 +279,15 @@
   <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/dotfile">dotfile</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
   <code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Trash-1">Trash-1</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h4>
-  <h4><details id="Gaming-Diary">
+  </details></h5>
+  <h5><details id="Gaming-Diary">
   <summary><code><a href="#"><b>Gaming-Diary</b></a>&nbsp;(1 project)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;OTHER-PROJECT&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1" title="Em breve">FinalFantasy-V</a>&nbsp;&nbsp;❌</code>
   </blockquote>
-  </details></h4>
+  </details></h5>
 </div>
 </td>
 <td width="250" valign="top">

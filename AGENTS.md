@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview das 4 formas de compactação nativas do GitHub
+
+Adicionado bloco de preview temporário no final do `README.md` demonstrando as 4 formas suportadas pelo GitHub (`<sub>`, redução para 2 colunas, `height="18"` nos badges e combinação sem `<blockquote>` interno) para escolha do dono. HTML validado com 0 erros.
+
 ### 2026-12-15 — compactação das tabelas internas e badges de Skills
 
 Compactadas as tabelas internas da coluna esquerda no `README.md` para não invadirem o espaço da coluna direita:

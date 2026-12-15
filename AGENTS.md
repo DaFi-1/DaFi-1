@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — ajuste da tabela de rodapé (sem Contact, foco em Deep Learning / Big Data / Data Science)
+
+Removida a linha `Contact` da tabela de rodapé do `README.md` e atualizado o `Focus` para `Deep Learning, Big Data & Data Science`. HTML validado com 0 erros.
+
 ### 2026-12-15 — tabela de informações e idiomas no rodapé do README
 
 Movidos os idiomas (`PT (Native) - EN (B1) - ZH (A2)`) do cabeçalho para uma tabela aberta no rodapé do `README.md`, junto com foco técnico, impacto social, divulgação responsável ao CNPq, disponibilidade (`UTC-3`) e contato. HTML validado com 0 erros.

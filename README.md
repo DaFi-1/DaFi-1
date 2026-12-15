@@ -29,7 +29,7 @@
  
 <table width="100%">
 <tr>
-<td width="60%" valign="top">
+<td width="70%" valign="top">
 <blockquote>
   <b>📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h | 📝 Articles - 3</b><br/>
   🧠 <b>Focus:</b> Deep Learning, Big Data &amp; Data Science<br/>
@@ -393,7 +393,7 @@
   </details>
 </div>
 </td>
-<td width="40%" valign="top">
+<td width="30%" valign="top">
 <table width="100%">
 <tr><th align="left">🚀 Quick Highlights</th></tr>
 <tr><td>

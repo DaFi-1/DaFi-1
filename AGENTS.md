@@ -307,6 +307,13 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — layout em duas colunas no README (estilo painel)
+
+Reorganizado o `README.md` em layout de duas colunas logo abaixo do banner, usando tabela HTML compatível com o GitHub:
+- **Coluna esquerda (`60%`):** `<blockquote>` de apresentação + todas as abas `<details>` recolhíveis.
+- **Coluna direita (`40%`):** 3 cards em tabela (`🚀 Quick Highlights`, `🛠️ Tech Stack` com pills `<code>` e `📊 Activity & Stats` com `ghstats.dev`).
+- HTML validado com 0 erros e sem linhas em branco dentro da tabela externa para preservar o bloco HTML no CommonMark.
+
 ### 2026-12-15 — banner descomentado e linha de overview dentro do blockquote
 
 Descomentado o banner `MasterHead` no topo do `README.md` e movida a linha de contadores (`Projects Overview - 116 | Certifications - 33 - 1130h | Articles - 3`) para dentro do `<blockquote>` principal. HTML validado com 0 erros.

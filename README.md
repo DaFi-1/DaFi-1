@@ -442,10 +442,6 @@
     <td style="padding: 6px 8px;">Voluntary websites, software &amp; technical support for NGOs</td>
   </tr>
   <tr>
-    <td style="padding: 6px 8px;"><b>Security</b></td>
-    <td style="padding: 6px 8px;">Responsible HTML injection disclosure to CNPq (Lattes)</td>
-  </tr>
-  <tr>
     <td style="padding: 6px 8px;"><b>Availability</b></td>
     <td style="padding: 6px 8px;">Remote · Freelance · Open Source (UTC-3)</td>
   </tr>

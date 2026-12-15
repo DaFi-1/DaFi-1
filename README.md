@@ -1,6 +1,4 @@
- <!--    
 ![MasterHead](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.weasyl.com%2F~fluffkevlar%2Fsubmissions%2F30165%2Fefb64790c6059bf9f32f9922bdfd36fad18bdd135aff5f67e99a7f0f29749042%2Ffluffkevlar-starfield-gif.gif&f=1&nofb=1&ipt=a9de411664d88a83ec9d8c5687d042bcf3bea032065b4f12ecbb4086d9a2b66f&ipo=images)
- -->
  
  <!--   
 <table width="100%">
@@ -29,9 +27,8 @@
 </table>
  -->
  
-<h3 id="project-overview">📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h | 📝 Articles - 3</h3>
-
 <blockquote>
+  <b>📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h | 📝 Articles - 3</b><br/>
   🧠 <b>Focus:</b> Deep Learning, Big Data &amp; Data Science<br/>
   🌐 <b>Languages:</b> PT (Native) · EN (B1) · ZH (A2)<br/>
   🤝 <b>Social Impact:</b> Voluntary websites, software &amp; technical support for NGOs<br/>

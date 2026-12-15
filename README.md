@@ -284,39 +284,36 @@
   <details id="artificial-intelligence">
   <summary><a href="#">Artificial Intelligence</a> <span style="font-size:12px; color:#666;">(4 projects)</span></summary>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
-  <div style="margin-left: 1.5em;">
-    <details id="ai-supervised">
-    <summary><a href="#">Supervised Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
-    <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-    <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
-    <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronGuide">PerceptronGuide</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
-    <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronWithIntercept">PerceptronWithIntercept</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
-    </table>
-    </details>
-
-    <details id="ai-unsupervised">
-    <summary><a href="#">Unsupervised Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
-    <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-    <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
-    </table>
-    </details>
-
-    <details id="ai-reinforcement">
-    <summary><a href="#">Reinforcement Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
-    <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-    <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
-    </table>
-    </details>
-
-    <details id="deeplearning">
-    <summary><a href="#">Deep Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
-    <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-    <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DeepLearning-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
-    <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/DeepLearningRoadmap">DeepLearningRoadmap</a></td><td style="padding:2px 4px;">—</td><td style="padding:2px 4px;">✅</td></tr>
-    <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PyTorch-Document-Learning">PyTorch-Document-Learning</a></td><td style="padding:2px 4px;">PyTorch</td><td style="padding:2px 4px;">✅</td></tr>
-    </table>
-    </details>
-  </div>
+  <blockquote>
+  <details id="ai-supervised">
+  <summary><a href="#">Supervised Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
+  <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
+  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+  <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronGuide">PerceptronGuide</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
+  <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronWithIntercept">PerceptronWithIntercept</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
+  </table>
+  </details>
+  <details id="ai-unsupervised">
+  <summary><a href="#">Unsupervised Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
+  <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
+  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+  </table>
+  </details>
+  <details id="ai-reinforcement">
+  <summary><a href="#">Reinforcement Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
+  <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
+  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+  </table>
+  </details>
+  <details id="deeplearning">
+  <summary><a href="#">Deep Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
+  <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
+  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DeepLearning-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+  <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/DeepLearningRoadmap">DeepLearningRoadmap</a></td><td style="padding:2px 4px;">—</td><td style="padding:2px 4px;">✅</td></tr>
+  <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PyTorch-Document-Learning">PyTorch-Document-Learning</a></td><td style="padding:2px 4px;">PyTorch</td><td style="padding:2px 4px;">✅</td></tr>
+  </table>
+  </details>
+  </blockquote>
   </details>
 
 

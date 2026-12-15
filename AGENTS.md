@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — tabela de informações e idiomas no rodapé do README
+
+Movidos os idiomas (`PT (Native) - EN (B1) - ZH (A2)`) do cabeçalho para uma tabela aberta no rodapé do `README.md`, junto com foco técnico, impacto social, divulgação responsável ao CNPq, disponibilidade (`UTC-3`) e contato. HTML validado com 0 erros.
+
 ### 2026-12-15 — idiomas no cabeçalho do README
 
 Adicionados os níveis de idioma ao cabeçalho `#project-overview` do `README.md`: `🌐 PT (Native) - EN (B1) - ZH (A2)`.

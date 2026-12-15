@@ -115,6 +115,15 @@
 </blockquote>
 </details>
 
+  <details id="articles">
+  <summary><a href="#">Articles</a> <span style="font-size:12px; color:#666;">(0 articles)</span></summary>
+  <blockquote>
+  <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Published | ❌ In Progress</p>
+  <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
+  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Article</th><th style="padding:2px 4px;">Topic</th><th style="padding:2px 4px; width:110px;"></th></tr>
+  </table>
+  </blockquote>
+  </details>
   
   <details id="ebooks">
   <summary><a href="#">Ebooks</a> <span style="font-size:12px; color:#666;">(10 projects)</span></summary>
@@ -184,16 +193,6 @@
   <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-15-9h-(2024).jpg" title="Abrir certificado">Docker with Python for Developers</a></td><td style="padding:2px 4px;">9h</td><td style="padding:2px 4px;">2024</td></tr>
   <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-10-6h-(2024).jpg" title="Abrir certificado">Git and GitHub from Zero to Advanced</a></td><td style="padding:2px 4px;">6h</td><td style="padding:2px 4px;">2024</td></tr>
   <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-4-2h-(2024).jpg" title="Abrir certificado">Intro To SQLite Databases Programming for Python</a></td><td style="padding:2px 4px;">2h</td><td style="padding:2px 4px;">2024</td></tr>
-  </table>
-  </blockquote>
-  </details>
-
-  <details id="articles">
-  <summary><a href="#">Articles</a> <span style="font-size:12px; color:#666;">(0 articles)</span></summary>
-  <blockquote>
-  <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Published | ❌ In Progress</p>
-  <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Article</th><th style="padding:2px 4px;">Topic</th><th style="padding:2px 4px; width:110px;"></th></tr>
   </table>
   </blockquote>
   </details>

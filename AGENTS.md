@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview de alternativas à Azul 1 com menos espaçamento
+
+Atualizado o preview no final do `README.md` com 4 variações compactas da `Azul 1` (`Azul 1A` a `Azul 1D`), removendo o alinhamento distante com vários `&nbsp;`. HTML validado com 0 erros.
+
 ### 2026-12-15 — preview de 5 estilos em azul clicável para tópicos de primeiro nível
 
 Atualizado o preview no final do `README.md` com 5 variações mantendo o link azul `<a href="#">` nos tópicos de primeiro nível (`Azul 1` a `Azul 5`), sem `<blockquote>`. HTML validado com 0 erros.

@@ -35,6 +35,7 @@
 
 <details id="skills">
   <summary><a href="#">Skills</a></summary>
+  <blockquote>
 
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.3;">
     <tr>
@@ -104,11 +105,13 @@
       </td>
     </tr>
   </table>
+</blockquote>
 </details>
 
   
   <details id="ebooks">
   <summary><a href="#">Ebooks</a> <span style="font-size:12px; color:#666;">(10 projects)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Ebook-Project</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -126,12 +129,14 @@
 
 
   </table>
+  </blockquote>
   </details>
 
 
 
   <details id="certifications">
   <summary><a href="#">Certifications <span style="font-size:12px; color:#666;"></a>(33 certifications - 1130h)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;"><b>2023</b> - 18 certifications - 653h</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px;">Course</th><th style="padding:2px 4px; width:80px;">Hours</th><th style="padding:2px 4px; width:80px;">Year</th></tr>
@@ -173,10 +178,12 @@
   <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-10-6h-(2024).jpg" title="Abrir certificado">Git and GitHub from Zero to Advanced</a></td><td style="padding:2px 4px;">6h</td><td style="padding:2px 4px;">2024</td></tr>
   <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-4-2h-(2024).jpg" title="Abrir certificado">Intro To SQLite Databases Programming for Python</a></td><td style="padding:2px 4px;">2h</td><td style="padding:2px 4px;">2024</td></tr>
   </table>
+  </blockquote>
   </details>
 
   <details id="Social impact">
   <summary><a href="#">Social impact</a> <span style="font-size:12px; color:#666;">(9 projects)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Social-Project</th><th style="padding:2px 4px; width:80px; text-align:center;">Access</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -190,34 +197,40 @@
   <tr><td style="padding:2px 4px;">8</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/ONGs-ongbp-software">ONGs-ongbp-software</a></td><td style="padding:2px 4px; text-align:center;">Private</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">9</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1" title="Em breve">ONGs-onggad-software</a></td><td style="padding:2px 4px; text-align:center;">Private</td><td style="padding:2px 4px;">✅</td></tr>
   </table>
+  </blockquote>
   </details>
 
  
  
   <details id="Framework">
   <summary><a href="#">Framework</a> <span style="font-size:12px; color:#666;">(1 project)</span> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DevOps-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1" title="Em breve">dflib</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">❌</td>
   </tr>
   </table>
+  </blockquote>
   </details>
 
 
   <details id="Cybersecurity">
   <summary><a href="#">Cybersecurity</a> <span style="font-size:12px; color:#666;">(1 project)</span> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DevOps-Project</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/lattes-html-sanitization">lattes-html-sanitization</a></td><td style="padding:2px 4px;">✅</td>
   </tr>
   </table>
+  </blockquote>
   </details>
 
 
   <details id="devops">
   <summary><a href="#">DevOps</a> <span style="font-size:12px; color:#666;">(1 project)</span> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DevOps-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -225,10 +238,12 @@
 
 
   </table>
+  </blockquote>
   </details>
 
   <details id="backend">
   <summary><a href="#">Backend</a> <span style="font-size:12px; color:#666;">(4 projects)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Backend-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -238,12 +253,14 @@
   <tr><td style="padding:2px 4px;">4</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/sxplug">sxplug</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
 
   </table>
+  </blockquote>
   </details>
 
 
    
   <details id="systems">
   <summary><a href="#">systems</a> <span style="font-size:12px; color:#666;">(3 projects)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Systems-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -251,24 +268,28 @@
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/fimenu">fimenu</a></td><td style="padding:2px 4px;">X11 (C)</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">3</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/workflowasm">workflowasm</a></td><td style="padding:2px 4px;">x86_64 Assembly</td><td style="padding:2px 4px;">✅</td></tr>
   </table>
+  </blockquote>
   </details>
 
 
 
   <details id="frontend">
   <summary><a href="#">FrontEnd</a> <span style="font-size:12px; color:#666;">(2 project) <img src="https://img.shields.io/badge/+26-limegreen" width="30px"/></span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">FrontEnd-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/100-Html-Css-Js-Project">100-Html-Css-Js-Project</a></td><td style="padding:2px 4px;">HTML, CSS, JavaScript</td><td style="padding:2px 4px;">❌</td></tr>
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/DemoBuilderSiteCheck">DemoBuilderSiteCheck</a></td><td style="padding:2px 4px;">HTML, CSS, JavaScript</td><td style="padding:2px 4px;">✅</td></tr>
   </table>
+  </blockquote>
   </details>
 
 
 
   <details id="gamedev">
   <summary><a href="#">GameDev</a> <span style="font-size:12px; color:#666;">(2 projects) <img src="https://img.shields.io/badge/+20-limegreen" width="30px"/></span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">FrontEnd-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -276,6 +297,7 @@
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1" title="Em breve">OpenZ</a></td><td style="padding:2px 4px;">Raylib (C)</td><td style="padding:2px 4px;">❌</td></tr>
 
   </table>
+  </blockquote>
   </details>
 
 
@@ -283,35 +305,43 @@
 
   <details id="artificial-intelligence">
   <summary><a href="#">Artificial Intelligence</a> <span style="font-size:12px; color:#666;">(4 projects)</span></summary>
-  <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <blockquote>
+  <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <details id="ai-supervised">
   <summary><a href="#">Supervised Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
+  <blockquote>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronGuide">PerceptronGuide</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronWithIntercept">PerceptronWithIntercept</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
   </table>
+  </blockquote>
   </details>
   <details id="ai-unsupervised">
   <summary><a href="#">Unsupervised Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
+  <blockquote>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   </table>
+  </blockquote>
   </details>
   <details id="ai-reinforcement">
   <summary><a href="#">Reinforcement Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
+  <blockquote>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   </table>
+  </blockquote>
   </details>
   <details id="deeplearning">
   <summary><a href="#">Deep Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
+  <blockquote>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DeepLearning-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/DeepLearningRoadmap">DeepLearningRoadmap</a></td><td style="padding:2px 4px;">—</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PyTorch-Document-Learning">PyTorch-Document-Learning</a></td><td style="padding:2px 4px;">PyTorch</td><td style="padding:2px 4px;">✅</td></tr>
   </table>
+  </blockquote>
   </details>
   </blockquote>
   </details>
@@ -320,15 +350,18 @@
 
   <details id="testing">
   <summary><a href="#">Testing</a> <span style="font-size:12px; color:#666;">(1 project)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Other-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/100-Pytest-Projects">100-Pytest-Projects</a></td><td style="padding:2px 4px;">Python, Pytest</td><td style="padding:2px 4px;">✅</td></tr>
   </table>
+  </blockquote>
   </details>
 
   <details id="neovim">
   <summary><a href="#">NeoVim</a> <span style="font-size:12px; color:#666;">(12 projects)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Other-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -345,10 +378,12 @@
   <tr><td style="padding:2px 4px;">11</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/playnvim">playnvim</a></td><td style="padding:2px 4px;">Neovim (Lua)</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">12</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/youtnvim">youtnvim</a></td><td style="padding:2px 4px;">Neovim (Lua)</td><td style="padding:2px 4px;">✅</td></tr>
   </table>
+  </blockquote>
   </details>
 
   <details id="forks">
   <summary><a href="#">Forks</a> <span style="font-size:12px; color:#666;">(5 project)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Other-Project</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -358,10 +393,12 @@
   <tr><td style="padding:2px 4px;">4</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/awesome-neovim">awesome-neovim</a></td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">5</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/neovim">neovim</a></td><td style="padding:2px 4px;">✅</td></tr>
   </table>
+  </blockquote>
   </details>
 
   <details id="trash">
   <summary><a href="#">Trash</a> <span style="font-size:12px; color:#666;">(3 project)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Other-Project</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -369,15 +406,18 @@
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/dotfile">dotfile</a></td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">3</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/Trash-1">Trash-1</a></td><td style="padding:2px 4px;">✅</td></tr>
   </table>
+  </blockquote>
   </details>
 
   <details id="Gaming-Diary">
   <summary><a href="#">Gaming-Diary</a> <span style="font-size:12px; color:#666;">(1 project)</span></summary>
+  <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Other-Project</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1" title="Em breve">FinalFantasy-V</a></td><td style="padding:2px 4px;">❌</td></tr>
   </table>
+  </blockquote>
   </details>
 
 </div>

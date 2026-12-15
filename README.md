@@ -135,7 +135,7 @@
 
 
   <details id="certifications">
-  <summary><a href="#">Certifications <span style="font-size:12px; color:#666;"></a>(33 certifications - 1130h)</span></summary>
+  <summary><a href="#">Certifications</a> <span style="font-size:12px; color:#666;">(33 certifications - 1130h)</span></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;"><b>2023</b> - 18 certifications - 653h</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
@@ -207,7 +207,7 @@
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DevOps-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Framework-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1" title="Em breve">dflib</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">❌</td>
   </tr>
   </table>
@@ -220,7 +220,7 @@
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DevOps-Project</th><th style="padding:2px 4px; width:110px;"></th></tr>
+  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Cybersecurity-Project</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/lattes-html-sanitization">lattes-html-sanitization</a></td><td style="padding:2px 4px;">✅</td>
   </tr>
   </table>
@@ -233,7 +233,7 @@
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DevOps-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Framework-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/10-Docker-Simple-project">10-Docker-Simple-project</a></td><td style="padding:2px 4px;">Docker</td><td style="padding:2px 4px;">✅</td></tr>
 
 
@@ -274,7 +274,7 @@
 
 
   <details id="frontend">
-  <summary><a href="#">FrontEnd</a> <span style="font-size:12px; color:#666;">(2 project) <img src="https://img.shields.io/badge/+26-limegreen" width="30px"/></span></summary>
+  <summary><a href="#">FrontEnd</a> <span style="font-size:12px; color:#666;">(2 projects) <img src="https://img.shields.io/badge/+26-limegreen" width="30px"/></span></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
@@ -292,7 +292,7 @@
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">FrontEnd-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">GameDev-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/100-Raylib-Projects">100-Raylib-Projects</a></td><td style="padding:2px 4px;">Raylib (C)</td><td style="padding:2px 4px;">❌</td></tr>
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1" title="Em breve">OpenZ</a></td><td style="padding:2px 4px;">Raylib (C)</td><td style="padding:2px 4px;">❌</td></tr>
 
@@ -382,7 +382,7 @@
   </details>
 
   <details id="forks">
-  <summary><a href="#">Forks</a> <span style="font-size:12px; color:#666;">(5 project)</span></summary>
+  <summary><a href="#">Forks</a> <span style="font-size:12px; color:#666;">(5 projects)</span></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
@@ -397,7 +397,7 @@
   </details>
 
   <details id="trash">
-  <summary><a href="#">Trash</a> <span style="font-size:12px; color:#666;">(3 project)</span></summary>
+  <summary><a href="#">Trash</a> <span style="font-size:12px; color:#666;">(3 projects)</span></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">

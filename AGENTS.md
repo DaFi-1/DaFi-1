@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — legenda de status movida para o final de cada aba
+
+Movidas todas as 16 linhas de legenda (`✅ Completed | ❌ In Development` e `✅ Published | ❌ In Progress`) do topo para o final de cada bloco `<blockquote>` no `README.md`. HTML validado com 0 erros.
+
 ### 2026-12-15 — retorno ao tamanho `<h6>` (Opção 1 original)
 
 Restaurado `<h6><details>` em todas as 22 abas do `README.md` (voltando à versão original da Opção 1 aprovada pelo dono). HTML validado com 0 erros.

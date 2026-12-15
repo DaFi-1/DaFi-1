@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — index.html substituído por página mínima (Hello World)
+
+A pedido do dono ("nao liste as empresas deixe o ssite em branco sso comm hello word"), o `index.html` foi substituído por uma página HTML5 mínima exibindo apenas `Hello World`, removendo o currículo e a listagem de empresas/experiências/contatos. O histórico completo do currículo permanece preservado no Git (até o commit `55d2c5c`). HTML validado com 0 erros e `<title>` presente.
+
 ### 2026-12-15 — remoção da coluna Preview/Live
 
 Revertida a coluna `Preview` do `README.md` (`d65a930`) a pedido do dono: o próprio link do repositório já leva direto ao `#readme` com as imagens, mantendo as tabelas mais limpas e minimalistas. HTML validado com 0 erros.

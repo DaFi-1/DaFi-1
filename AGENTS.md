@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — inclusão de Articles no cabeçalho e nova aba Articles
+
+Adicionado `📝 Articles - 3` no cabeçalho `#project-overview` do `README.md` e criada a aba `<details id="articles">` logo após `Certifications`, pronta para receber artigos publicados. HTML validado com 0 erros e `id` único.
+
 ### 2026-12-15 — escolha final do bloco de apresentação (Opção 3: blockquote)
 
 Mantida apenas a Opção 3 (`<blockquote>` com ícones de Focus, Languages, Social Impact e Availability) no topo do `README.md`, removendo as demais opções de preview. HTML validado com 0 erros.

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview apenas com blocos `<details>` individuais (V1, V2, V3)
+
+Atualizado o preview no final do `README.md` mantendo cada item como seu próprio `<details>` expansível no estilo `Azul 1A` (`V1`: `<details>` padrão, `V2`: `<h6><details>`, `V3`: `<sub><details>`). HTML validado com 0 erros.
+
 ### 2026-12-15 — preview dos modelos de expansão para a Opção 1
 
 Atualizado o preview no final do `README.md` com 3 modelos combinando o visual compacto da Opção 1 com expansão (`Modelo A`: índice compacto + bloco expansível, `Modelo B`: `<h6><details>`, `Modelo C`: grade em 2 colunas de `<details>`). HTML validado com 0 erros.

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview de alternativas de tamanho, cor e estilo para os tópicos
+
+Adicionado bloco de preview no final do `README.md` com 6 variações (`1` tamanho `<h6>`, `2` tamanho `<sub>`, `3` azul sem `<code>`, `4` ícone + pill no contador, `5` botão `<kbd>`, `6` V1.1 com contador em itálico). HTML validado com 0 erros.
+
 ### 2026-12-15 — aplicação global do estilo V1.1 sem colchetes nos tópicos
 
 Aplicado o estilo `V1.1` sem colchetes (`<code><a href="#"><b>Título</b></a>&nbsp;(contagem)</code>`) em todos os `<summary>` do `README.md` (todas as 22 abas e subtópicos) e removido o bloco temporário de preview do rodapé. HTML validado com 0 erros, 33 certificações (`1130h`) e 59 itens catalogados.

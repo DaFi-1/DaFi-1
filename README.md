@@ -412,25 +412,39 @@
 <hr/>
 
 <details open>
-<summary><b>✨ Preview: Opção A alinhada em colunas (GitHub-native)</b></summary>
+<summary><b>✨ Preview: Variações da A2 (estilo terminal alinhado)</b></summary>
 
-<p><b>A1. Tabela compacta 3 colunas com <code>&lt;sub&gt;</code> (alinhada, fonte ~75%):</b></p>
+<p><b>A2.1. A2 com <code>&lt;sub&gt;</code> + zero à esquerda (<code>01</code>, mais compacto para nomes longos):</b></p>
 <blockquote>
-<table>
-  <tr><th><sub>Backend-Project</sub></th><th><sub>Stack</sub></th><th></th></tr>
-  <tr><td><sub>1. <a href="https://github.com/DaFi-1/nmget">nmget</a></sub></td><td><sub><code>Flask</code></sub></td><td><sub>✅</sub></td></tr>
-  <tr><td><sub>2. <a href="https://github.com/DaFi-1/GetMap">GetMap</a></sub></td><td><sub><code>Python</code></sub></td><td><sub>✅</sub></td></tr>
-  <tr><td><sub>3. <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a></sub></td><td><sub><code>Python, SQLite</code></sub></td><td><sub>✅</sub></td></tr>
-  <tr><td><sub>4. <a href="https://github.com/DaFi-1/sxplug">sxplug</a></sub></td><td><sub><code>Python</code></sub></td><td><sub>✅</sub></td></tr>
-</table>
+  <sub><code>01.&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;|&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;✅</code></sub><br/>
+  <sub><code>02.&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;|&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;✅</code></sub><br/>
+  <sub><code>03.&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;|&nbsp;Python, SQLite&nbsp;|&nbsp;✅</code></sub><br/>
+  <sub><code>04.&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;|&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;✅</code></sub>
 </blockquote>
 
-<p><b>A2. Lista alinhada sem tabela (<code>&lt;code&gt;</code> monoespaçado + <code>&amp;nbsp;</code>):</b></p>
+<p><b>A2.2. Estilo CLI / Tabela Terminal com cabeçalho:</b></p>
 <blockquote>
-  <code>1. <a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;✅</code><br/>
-  <code>2. <a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;|&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;✅</code><br/>
-  <code>3. <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;|&nbsp;Python, SQLite&nbsp;|&nbsp;✅</code><br/>
-  <code>4. <a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;|&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;✅</code>
+  <sub><code><b>#&nbsp;&nbsp;&nbsp;PROJECT&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code></sub><br/>
+  <sub><code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></sub><br/>
+  <sub><code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></sub><br/>
+  <sub><code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;Python, SQLite&nbsp;✅</code></sub><br/>
+  <sub><code>04&nbsp;&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></sub>
+</blockquote>
+
+<p><b>A2.3. Estilo Árvore CLI (<code>├─</code> / <code>└─</code>):</b></p>
+<blockquote>
+  <sub><code>├─&nbsp;01&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;✅</code></sub><br/>
+  <sub><code>├─&nbsp;02&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;·&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;✅</code></sub><br/>
+  <sub><code>├─&nbsp;03&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;·&nbsp;Python, SQLite&nbsp;·&nbsp;✅</code></sub><br/>
+  <sub><code>└─&nbsp;04&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;·&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;✅</code></sub>
+</blockquote>
+
+<p><b>A2.4. Minimalista sem barras (só espaços alinhados + status na frente):</b></p>
+<blockquote>
+  <sub><code>✅&nbsp;01.&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;Flask</code></sub><br/>
+  <sub><code>✅&nbsp;02.&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;Python</code></sub><br/>
+  <sub><code>✅&nbsp;03.&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;Python, SQLite</code></sub><br/>
+  <sub><code>✅&nbsp;04.&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;Python</code></sub>
 </blockquote>
 
 </details>

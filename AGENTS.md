@@ -307,6 +307,13 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — compactação das tabelas internas e badges de Skills
+
+Compactadas as tabelas internas da coluna esquerda no `README.md` para não invadirem o espaço da coluna direita:
+- Removido `width="100%"` das tabelas internas, reduzida a coluna de status de `110px` para `28px`, `#` de `36px` para `24px`, `Hours`/`Year` de `80px` para `50px`/`44px`, `Access` de `80px` para `56px` e `Skill` de `150px` para `110px`.
+- Badges de `Skills` alterados de `for-the-badge` para `flat-square`.
+- Corrigido o cabeçalho de `DevOps` para `DevOps-Project`. HTML validado com 0 erros.
+
 ### 2026-12-15 — remoção de Tech Stack e Activity & Stats da coluna direita
 
 Removidos os cards `🛠️ Tech Stack` e `📊 Activity & Stats` da coluna direita do `README.md`, mantendo apenas `🚀 Quick Highlights` por enquanto. HTML validado com 0 erros.

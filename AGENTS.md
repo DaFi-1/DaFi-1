@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — aba Articles movida para cima de Ebooks
+
+Movida a aba `<details id="articles">` para logo acima de `Ebooks` (logo após `Skills`) no `README.md`. HTML validado com 0 erros e `id`s únicos.
+
 ### 2026-12-15 — inclusão de Articles no cabeçalho e nova aba Articles
 
 Adicionado `📝 Articles - 3` no cabeçalho `#project-overview` do `README.md` e criada a aba `<details id="articles">` logo após `Certifications`, pronta para receber artigos publicados. HTML validado com 0 erros e `id` único.

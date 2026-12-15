@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — aplicação global do estilo A2.2 Tamanho 1 em todas as abas
+
+Aplicado o estilo `A2.2` Tamanho 1 (`<code>` alinhado com `&nbsp;`) em todas as abas de projetos e artigos do `README.md` (`Articles`, `Ebooks`, `Social impact`, `Framework`, `Cybersecurity`, `DevOps`, `Backend`, `systems`, `FrontEnd`, `GameDev`, os 4 subtópicos de `Artificial Intelligence`, `Testing`, `NeoVim`, `Forks`, `Trash` e `Gaming-Diary`), além de `height="18"` nos badges de `Skills`. Validados: 0 erros de HTML, 22 `id`s únicos, 33 certificações (`1130h`), 59 itens catalogados e todos os 53 repositórios públicos presentes.
+
 ### 2026-12-15 — aplicação do estilo A2.2 (Tamanho 1) em Certifications
 
 Convertidas as tabelas de 2023 (18 cursos) e 2024 (15 cursos) da aba `Certifications` no `README.md` para o estilo `A2.2` Tamanho 1 (`<code>` alinhado com `&nbsp;`), mantendo todos os 33 links, cargas horárias (653h + 477h = 1130h) e títulos em inglês idênticos. Removido o bloco temporário de preview do rodapé. HTML validado com 0 erros.

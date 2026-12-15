@@ -29,7 +29,7 @@
  
 <table width="100%">
 <tr>
-<td width="70%" valign="top">
+<td width="630" valign="top">
 <blockquote>
   <b>📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h | 📝 Articles - 3</b><br/>
   🧠 <b>Focus:</b> Deep Learning, Big Data &amp; Data Science<br/>
@@ -393,15 +393,15 @@
   </details>
 </div>
 </td>
-<td width="30%" valign="top">
+<td width="250" valign="top">
 <table width="100%">
 <tr><th align="left">🚀 Quick Highlights</th></tr>
 <tr><td>
 <ul>
   <li>116 Active Projects</li>
   <li>33 Certifications (1130h)</li>
-  <li>AI, Deep Learning &amp; Game Dev</li>
-  <li>Linux &amp; Low-Level Architecture</li>
+  <li>AI &amp; Deep Learning</li>
+  <li>Linux &amp; Low-Level</li>
 </ul>
 </td></tr>
 </table>
@@ -409,19 +409,19 @@
 <tr><th align="left">🛠️ Tech Stack</th></tr>
 <tr><td>
 <ul>
-  <li><b>Languages:</b> <code>Python</code> <code>C</code> <code>C++</code> <code>Assembly</code> <code>Lua</code> <code>Bash</code></li>
-  <li><b>ML/AI:</b> <code>PyTorch</code> <code>TensorFlow</code> <code>NumPy</code> <code>Pandas</code> <code>Matplotlib</code></li>
-  <li><b>Tools &amp; Dev:</b> <code>NeoVim</code> <code>Git</code> <code>Docker</code> <code>Linux</code> <code>raylib</code></li>
-  <li><b>Web/DB:</b> <code>SQLite</code> <code>MySQL</code> <code>HTML5/CSS3</code></li>
+  <li><b>Languages:</b><br/><code>Python</code> <code>C</code> <code>C++</code> <code>Asm</code> <code>Lua</code> <code>Bash</code></li>
+  <li><b>ML/AI:</b><br/><code>PyTorch</code> <code>TensorFlow</code> <code>NumPy</code> <code>Pandas</code></li>
+  <li><b>Tools:</b><br/><code>NeoVim</code> <code>Git</code> <code>Docker</code> <code>raylib</code></li>
+  <li><b>Web/DB:</b><br/><code>SQLite</code> <code>MySQL</code> <code>HTML/CSS</code></li>
 </ul>
 </td></tr>
 </table>
 <table width="100%">
 <tr><th align="left">📊 Activity &amp; Stats</th></tr>
 <tr><td>
-<img src="https://ghstats.dev/api/card?username=DaFi-1&amp;theme=transparent" width="100%" alt="GitHub Stats" />
+<img src="https://ghstats.dev/api/card?username=DaFi-1&amp;theme=transparent" width="230" alt="GitHub Stats" />
 <ul>
-  <li><b>Latest Focus:</b> <code>AI &amp; Low-Level Systems</code></li>
+  <li><b>Focus:</b> <code>AI</code> · <code>Systems</code></li>
 </ul>
 </td></tr>
 </table>

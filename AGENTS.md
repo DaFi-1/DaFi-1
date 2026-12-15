@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview de versões alinhadas da Opção A (A1 e A2)
+
+Substituído o preview no final do `README.md` por duas versões alinhadas da Opção A: `A1` (tabela compacta de 3 colunas com `<sub>`) e `A2` (lista monoespaçada em `<code>` alinhada com `&nbsp;`). HTML validado com 0 erros.
+
 ### 2026-12-15 — preview de alternativas sem tabela no final do README
 
 Substituído o preview de tabelas no final do `README.md` por 4 alternativas sem tabela (`A`: lista numerada com `<code>`, `B`: lista compacta com `<sub>`, `C`: estilo feed 2 linhas, `D`: Skills sem tabela com `height="18"`). HTML validado com 0 erros.

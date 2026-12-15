@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — escolha final do bloco de apresentação (Opção 3: blockquote)
+
+Mantida apenas a Opção 3 (`<blockquote>` com ícones de Focus, Languages, Social Impact e Availability) no topo do `README.md`, removendo as demais opções de preview. HTML validado com 0 erros.
+
 ### 2026-12-15 — preview ao vivo das 4 opções visuais no topo do README
 
 Substituída temporariamente a tabela `Info / Details` pelas 4 opções de layout (YAML/Terminal, Badges, Blockquote com ícones e Bio centralizada) no `README.md` para visualização ao vivo no GitHub e escolha do dono. HTML validado com 0 erros.

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — remoção da linha Security da tabela de rodapé
+
+Removida a linha `Security` da tabela de rodapé do `README.md` a pedido do dono. HTML validado com 0 erros.
+
 ### 2026-12-15 — ajuste da tabela de rodapé (sem Contact, foco em Deep Learning / Big Data / Data Science)
 
 Removida a linha `Contact` da tabela de rodapé do `README.md` e atualizado o `Focus` para `Deep Learning, Big Data & Data Science`. HTML validado com 0 erros.

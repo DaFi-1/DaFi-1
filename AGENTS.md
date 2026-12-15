@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview real com Ebooks (3 tópicos por exemplo: V1, V2, V3)
+
+Atualizado o preview no final do `README.md` usando dados reais da aba `Ebooks` divididos em 3 tópicos expansíveis (`Ebooks · Math`, `Ebooks · Python`, `Ebooks · Systems & TDD`) para cada variação (`V1`: `<details>`, `V2`: `<h6><details>`, `V3`: `<sub><details>`). HTML validado com 0 erros.
+
 ### 2026-12-15 — preview apenas com blocos `<details>` individuais (V1, V2, V3)
 
 Atualizado o preview no final do `README.md` mantendo cada item como seu próprio `<details>` expansível no estilo `Azul 1A` (`V1`: `<details>` padrão, `V2`: `<h6><details>`, `V3`: `<sub><details>`). HTML validado com 0 erros.

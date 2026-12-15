@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview dos modelos de expansão para a Opção 1
+
+Atualizado o preview no final do `README.md` com 3 modelos combinando o visual compacto da Opção 1 com expansão (`Modelo A`: índice compacto + bloco expansível, `Modelo B`: `<h6><details>`, `Modelo C`: grade em 2 colunas de `<details>`). HTML validado com 0 erros.
+
 ### 2026-12-15 — preview com 10 alternativas e truques de compactação vertical
 
 Substituído o preview no final do `README.md` por 10 alternativas/truques nativos do GitHub para reduzir o espaçamento vertical entre tópicos (`1` a `10`). HTML validado com 0 erros.

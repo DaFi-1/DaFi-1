@@ -139,50 +139,46 @@
   </table>
   </blockquote>
   </details>
-  <details id="certifications">
+    <details id="certifications">
   <summary><a href="#">Certifications</a> <span style="font-size:12px; color:#666;">(33 certifications - 1130h)</span></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;"><b>2023</b> - 18 certifications - 653h</p>
-  <table style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-  <tr><th style="padding:2px 4px;">Course</th><th style="padding:2px 4px; width:50px;">Hours</th><th style="padding:2px 4px; width:44px;">Year</th></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-13-131h-(2023).jpg" title="Abrir certificado">Python 3 Course: From Beginner to Advanced (with real projects)</a></td><td style="padding:2px 4px;">131h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-16-116h-(2023).jpg" title="Abrir certificado">Complete Web Development - 20 courses + 20 projects</a></td><td style="padding:2px 4px;">116h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-15-89h-(2023).jpg" title="Abrir certificado">Web Frontend Fundamentals: HTML, CSS and JS + 10 Projects</a></td><td style="padding:2px 4px;">89h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-18-59h-(2023).jpg" title="Abrir certificado">The Complete Database and SQL Course, Demystified!</a></td><td style="padding:2px 4px;">59h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-17-46h-(2023).jpg" title="Abrir certificado">Data Scientist Formation: The Complete Course [2023]</a></td><td style="padding:2px 4px;">46h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-3-42h-(2023).jpg" title="Abrir certificado">Professional Python Formation: Complete Course + Projects</a></td><td style="padding:2px 4px;">42h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-10-37h-(2023).jpg" title="Abrir certificado">Web Programming with Python and Django Framework: Essentials</a></td><td style="padding:2px 4px;">37h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-11-31h-(2023).jpg" title="Abrir certificado">Algorithms and Programming Logic 2023 - The COMPLETE Course</a></td><td style="padding:2px 4px;">31h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-6-17h-(2023).jpg" title="Abrir certificado">Bootstrap 5 from beginner to advanced (with 4 projects)</a></td><td style="padding:2px 4px;">17h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-5-15h-(2023).jpg" title="Abrir certificado">SQLAlchemy: Essentials</a></td><td style="padding:2px 4px;">15h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-4-13h-(2023).jpg" title="Abrir certificado">FastAPI - Modern and Asynchronous APIs with Python</a></td><td style="padding:2px 4px;">13h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-8-11h-(2023).jpg" title="Abrir certificado">Design Patterns with Python</a></td><td style="padding:2px 4px;">11h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-9-10h-(2023).jpg" title="Abrir certificado">Python Programming Applied to Biology Problems</a></td><td style="padding:2px 4px;">10h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-7-9h-(2023).jpg" title="Abrir certificado">Concurrent and Asynchronous Programming with Python</a></td><td style="padding:2px 4px;">9h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-1-8h-(2023).jpg" title="Abrir certificado">NumPy: Everything about the Python Library</a></td><td style="padding:2px 4px;">8h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-2-7h-(2023).jpg" title="Abrir certificado">Data Wrangling and Analysis with Python and Pandas</a></td><td style="padding:2px 4px;">7h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-12-6h-(2023).jpg" title="Abrir certificado">Object-Oriented Programming with Python</a></td><td style="padding:2px 4px;">6h</td><td style="padding:2px 4px;">2023</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2023/cerification-14-6h-(2023).jpg" title="Abrir certificado">Reinforcement Learning with Deep Learning, PyTorch and Python</a></td><td style="padding:2px 4px;">6h</td><td style="padding:2px 4px;">2023</td></tr>
-  </table>
+  <code><b>COURSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HOURS&nbsp;&nbsp;YEAR</b></code><br/>
+  <code><a href="certification/2023/cerification-13-131h-(2023).jpg" title="Abrir certificado">Python 3 Course: From Beginner to Advanced (with real projects)</a>&nbsp;&nbsp;131h&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-16-116h-(2023).jpg" title="Abrir certificado">Complete Web Development - 20 courses + 20 projects</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;116h&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-15-89h-(2023).jpg" title="Abrir certificado">Web Frontend Fundamentals: HTML, CSS and JS + 10 Projects</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;89h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-18-59h-(2023).jpg" title="Abrir certificado">The Complete Database and SQL Course, Demystified!</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;59h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-17-46h-(2023).jpg" title="Abrir certificado">Data Scientist Formation: The Complete Course [2023]</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;46h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-3-42h-(2023).jpg" title="Abrir certificado">Professional Python Formation: Complete Course + Projects</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;42h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-10-37h-(2023).jpg" title="Abrir certificado">Web Programming with Python and Django Framework: Essentials</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-11-31h-(2023).jpg" title="Abrir certificado">Algorithms and Programming Logic 2023 - The COMPLETE Course</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;31h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-6-17h-(2023).jpg" title="Abrir certificado">Bootstrap 5 from beginner to advanced (with 4 projects)</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-5-15h-(2023).jpg" title="Abrir certificado">SQLAlchemy: Essentials</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-4-13h-(2023).jpg" title="Abrir certificado">FastAPI - Modern and Asynchronous APIs with Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-8-11h-(2023).jpg" title="Abrir certificado">Design Patterns with Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-9-10h-(2023).jpg" title="Abrir certificado">Python Programming Applied to Biology Problems</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10h&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-7-9h-(2023).jpg" title="Abrir certificado">Concurrent and Asynchronous Programming with Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-1-8h-(2023).jpg" title="Abrir certificado">NumPy: Everything about the Python Library</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-2-7h-(2023).jpg" title="Abrir certificado">Data Wrangling and Analysis with Python and Pandas</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-12-6h-(2023).jpg" title="Abrir certificado">Object-Oriented Programming with Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023</code><br/>
+  <code><a href="certification/2023/cerification-14-6h-(2023).jpg" title="Abrir certificado">Reinforcement Learning with Deep Learning, PyTorch and Python</a>&nbsp;&nbsp;&nbsp;&nbsp;6h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023</code>
   <p style="font-size: 11px; color: #666; margin: 12px 0 8px 0;"><b>2024</b> - 15 certifications - 477h</p>
-  <table style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-  <tr><th style="padding:2px 4px;">Course</th><th style="padding:2px 4px; width:50px;">Hours</th><th style="padding:2px 4px; width:44px;">Year</th></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-7-108h-(2024).jpg" title="Abrir certificado">Learn Everything About Linux! Complete and Updated v2024!</a></td><td style="padding:2px 4px;">108h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-13-80h-(2024).jpg" title="Abrir certificado">Django Web Framework and Django REST Framework (DRF) Course</a></td><td style="padding:2px 4px;">80h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-3-42h-(2024).jpg" title="Abrir certificado">Machine Learning and Data Science with Python from A to Z</a></td><td style="padding:2px 4px;">42h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-1-39h-(2024).jpg" title="Abrir certificado">JavaScript - COMPLETE Course with 6 REAL Projects</a></td><td style="padding:2px 4px;">39h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-14-36h-(2024).jpg" title="Abrir certificado">Machine Learning with Python</a></td><td style="padding:2px 4px;">36h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-2-27h-(2024).jpg" title="Abrir certificado">Complete Artificial Intelligence and Machine Learning Formation</a></td><td style="padding:2px 4px;">27h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-5-27h-(2024).jpg" title="Abrir certificado">JavaScript Programming from Beginner to Advanced</a></td><td style="padding:2px 4px;">27h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-8-26h-(2024).jpg" title="Abrir certificado">Artificial Intelligence and Machine Learning: The Complete Guide</a></td><td style="padding:2px 4px;">26h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-6-25h-(2024).jpg" title="Abrir certificado">Complete SQL and Databases Bootcamp</a></td><td style="padding:2px 4px;">25h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-11-23h-(2024).jpg" title="Abrir certificado">Django - The Python Practical Guide</a></td><td style="padding:2px 4px;">23h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-9-17h-(2024).jpg" title="Abrir certificado">The Git &amp; Github Bootcamp</a></td><td style="padding:2px 4px;">17h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-12-10h-(2024).jpg" title="Abrir certificado">SQLite Databases Python Programming: (Build App and API)</a></td><td style="padding:2px 4px;">10h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-15-9h-(2024).jpg" title="Abrir certificado">Docker with Python for Developers</a></td><td style="padding:2px 4px;">9h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-10-6h-(2024).jpg" title="Abrir certificado">Git and GitHub from Zero to Advanced</a></td><td style="padding:2px 4px;">6h</td><td style="padding:2px 4px;">2024</td></tr>
-  <tr><td style="padding:2px 4px;"><a href="certification/2024/cerification-4-2h-(2024).jpg" title="Abrir certificado">Intro To SQLite Databases Programming for Python</a></td><td style="padding:2px 4px;">2h</td><td style="padding:2px 4px;">2024</td></tr>
-  </table>
+  <code><b>COURSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HOURS&nbsp;&nbsp;YEAR</b></code><br/>
+  <code><a href="certification/2024/cerification-7-108h-(2024).jpg" title="Abrir certificado">Learn Everything About Linux! Complete and Updated v2024!</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;108h&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-13-80h-(2024).jpg" title="Abrir certificado">Django Web Framework and Django REST Framework (DRF) Course</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;80h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-3-42h-(2024).jpg" title="Abrir certificado">Machine Learning and Data Science with Python from A to Z</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;42h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-1-39h-(2024).jpg" title="Abrir certificado">JavaScript - COMPLETE Course with 6 REAL Projects</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;39h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-14-36h-(2024).jpg" title="Abrir certificado">Machine Learning with Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-2-27h-(2024).jpg" title="Abrir certificado">Complete Artificial Intelligence and Machine Learning Formation</a>&nbsp;&nbsp;&nbsp;27h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-5-27h-(2024).jpg" title="Abrir certificado">JavaScript Programming from Beginner to Advanced</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;27h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-8-26h-(2024).jpg" title="Abrir certificado">Artificial Intelligence and Machine Learning: The Complete Guide</a>&nbsp;&nbsp;26h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-6-25h-(2024).jpg" title="Abrir certificado">Complete SQL and Databases Bootcamp</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-11-23h-(2024).jpg" title="Abrir certificado">Django - The Python Practical Guide</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-9-17h-(2024).jpg" title="Abrir certificado">The Git &amp; Github Bootcamp</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-12-10h-(2024).jpg" title="Abrir certificado">SQLite Databases Python Programming: (Build App and API)</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10h&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-15-9h-(2024).jpg" title="Abrir certificado">Docker with Python for Developers</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-10-6h-(2024).jpg" title="Abrir certificado">Git and GitHub from Zero to Advanced</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2024</code><br/>
+  <code><a href="certification/2024/cerification-4-2h-(2024).jpg" title="Abrir certificado">Intro To SQLite Databases Programming for Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2024</code>
   </blockquote>
   </details>
   <details id="Social impact">
@@ -409,45 +405,3 @@
 </tr>
 </table>
 
-<hr/>
-
-<details open>
-<summary><b>✨ Preview: Tamanhos da A2.2 (GitHub-native)</b></summary>
-
-<p><b>Tamanho 1 — Normal (<code>&lt;code&gt;</code>, 100%):</b></p>
-<blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;PROJECT&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;Python, SQLite&nbsp;✅</code><br/>
-  <code>04&nbsp;&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
-</blockquote>
-
-<p><b>Tamanho 2 — Intermediário (<code>&lt;h6&gt;&lt;code&gt;</code>, ~85%):</b></p>
-<blockquote>
-  <h6><code><b>#&nbsp;&nbsp;&nbsp;PROJECT&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code></h6>
-  <h6><code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></h6>
-  <h6><code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></h6>
-  <h6><code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;Python, SQLite&nbsp;✅</code></h6>
-  <h6><code>04&nbsp;&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></h6>
-</blockquote>
-
-<p><b>Tamanho 3 — Compacto (<code>&lt;sub&gt;&lt;code&gt;</code>, ~75%):</b></p>
-<blockquote>
-  <sub><code><b>#&nbsp;&nbsp;&nbsp;PROJECT&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code></sub><br/>
-  <sub><code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></sub><br/>
-  <sub><code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></sub><br/>
-  <sub><code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;Python, SQLite&nbsp;✅</code></sub><br/>
-  <sub><code>04&nbsp;&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></sub>
-</blockquote>
-
-<p><b>Tamanho 4 — Mini (<code>&lt;sub&gt;&lt;sub&gt;&lt;code&gt;</code>, ~56%):</b></p>
-<blockquote>
-  <sub><sub><code><b>#&nbsp;&nbsp;&nbsp;PROJECT&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code></sub></sub><br/>
-  <sub><sub><code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></sub></sub><br/>
-  <sub><sub><code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></sub></sub><br/>
-  <sub><sub><code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;Python, SQLite&nbsp;✅</code></sub></sub><br/>
-  <sub><sub><code>04&nbsp;&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code></sub></sub>
-</blockquote>
-
-</details>

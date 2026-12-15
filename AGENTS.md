@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview criativo com 5 variações do V1 (V1.1 a V1.5)
+
+Atualizado o preview no final do `README.md` com 5 variações criativas baseadas no `V1` (`V1.1` colchetes `[02]`, `V1.2` prompt Unix `$ ebooks/...`, `V1.3` pasta + barra `│`, `V1.4` seta limpa `▸`, `V1.5` `<code>` + contador em `<sub>`). HTML validado com 0 erros.
+
 ### 2026-12-15 — preview real com Ebooks (3 tópicos por exemplo: V1, V2, V3)
 
 Atualizado o preview no final do `README.md` usando dados reais da aba `Ebooks` divididos em 3 tópicos expansíveis (`Ebooks · Math`, `Ebooks · Python`, `Ebooks · Systems & TDD`) para cada variação (`V1`: `<details>`, `V2`: `<h6><details>`, `V3`: `<sub><details>`). HTML validado com 0 erros.

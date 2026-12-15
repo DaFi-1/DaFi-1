@@ -309,61 +309,61 @@
 <hr/>
 
 <details open>
-<summary><b>🎨 Preview: Estilos para os tópicos de primeiro nível (GitHub-native)</b></summary>
+<summary><b>🎨 Preview: 5 estilos em azul clicável (GitHub-native, sem blockquote)</b></summary>
 
-<p><b>Estilo 1 — Monoespaçado Terminal alinhado (combina com a A2.2):</b></p>
+<p><b>Azul 1 — Monoespaçado Terminal alinhado com link azul:</b></p>
   <details>
-  <summary><code><b>Backend</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(4 projects)</code></summary>
+  <summary><code><a href="#"><b>Backend</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(4 projects)</code></summary>
   </details>
   <details>
-  <summary><code><b>NeoVim</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(12 projects)</code></summary>
+  <summary><code><a href="#"><b>NeoVim</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(12 projects)</code></summary>
   </details>
   <details>
-  <summary><code><b>Certifications</b>&nbsp;&nbsp;(33 certifications · 1130h)</code></summary>
-  </details>
-
-<p><b>Estilo 2 — Ícone de pasta + negrito + contador em <code>&lt;code&gt;</code>:</b></p>
-  <details>
-  <summary>📁 <b>Backend</b> · <code>4 projects</code></summary>
-  </details>
-  <details>
-  <summary>📁 <b>NeoVim</b> · <code>12 projects</code></summary>
-  </details>
-  <details>
-  <summary>📁 <b>Certifications</b> · <code>33 · 1130h</code></summary>
+  <summary><code><a href="#"><b>Certifications</b></a>&nbsp;&nbsp;(33 · 1130h)</code></summary>
   </details>
 
-<p><b>Estilo 3 — Ícone temático por aba + negrito limpo (sem link azul) + <code>&lt;sub&gt;</code>:</b></p>
+<p><b>Azul 2 — Ícone 📁 + link azul + contador em <code>&lt;code&gt;</code>:</b></p>
   <details>
-  <summary>⚙️ <b>Backend</b> <sub>(4 projects)</sub></summary>
+  <summary>📁 <a href="#"><b>Backend</b></a> · <code>4 projects</code></summary>
   </details>
   <details>
-  <summary>⚡ <b>NeoVim</b> <sub>(12 projects)</sub></summary>
+  <summary>📁 <a href="#"><b>NeoVim</b></a> · <code>12 projects</code></summary>
   </details>
   <details>
-  <summary>🎓 <b>Certifications</b> <sub>(33 certifications · 1130h)</sub></summary>
-  </details>
-
-<p><b>Estilo 4 — Caminho Unix / Diretório (<code>~/topic</code>):</b></p>
-  <details>
-  <summary><code>~/backend</code> <sub>(4 projects)</sub></summary>
-  </details>
-  <details>
-  <summary><code>~/neovim</code> <sub>(12 projects)</sub></summary>
-  </details>
-  <details>
-  <summary><code>~/certifications</code> <sub>(33 · 1130h)</sub></summary>
+  <summary>📁 <a href="#"><b>Certifications</b></a> · <code>33 · 1130h</code></summary>
   </details>
 
-<p><b>Estilo 5 — Minimalista com pill numérico discreto (<code>&lt;code&gt;</code>):</b></p>
+<p><b>Azul 3 — Ícone temático + link azul + contagem em <code>&lt;sub&gt;</code>:</b></p>
   <details>
-  <summary><b>Backend</b> <code>4</code></summary>
+  <summary>⚙️ <a href="#"><b>Backend</b></a> <sub>(4 projects)</sub></summary>
   </details>
   <details>
-  <summary><b>NeoVim</b> <code>12</code></summary>
+  <summary>⚡ <a href="#"><b>NeoVim</b></a> <sub>(12 projects)</sub></summary>
   </details>
   <details>
-  <summary><b>Certifications</b> <code>33 · 1130h</code></summary>
+  <summary>🎓 <a href="#"><b>Certifications</b></a> <sub>(33 · 1130h)</sub></summary>
+  </details>
+
+<p><b>Azul 4 — Caminho Unix clicável em azul (<code>~/topic</code>):</b></p>
+  <details>
+  <summary><code><a href="#">~/backend</a></code> <sub>(4 projects)</sub></summary>
+  </details>
+  <details>
+  <summary><code><a href="#">~/neovim</a></code> <sub>(12 projects)</sub></summary>
+  </details>
+  <details>
+  <summary><code><a href="#">~/certifications</a></code> <sub>(33 · 1130h)</sub></summary>
+  </details>
+
+<p><b>Azul 5 — Minimalista com link azul + pill numérico (<code>&lt;code&gt;</code>):</b></p>
+  <details>
+  <summary><a href="#"><b>Backend</b></a> <code>4</code></summary>
+  </details>
+  <details>
+  <summary><a href="#"><b>NeoVim</b></a> <code>12</code></summary>
+  </details>
+  <details>
+  <summary><a href="#"><b>Certifications</b></a> <code>33 · 1130h</code></summary>
   </details>
 
 </details>

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — remoção da coluna Preview/Live
+
+Revertida a coluna `Preview` do `README.md` (`d65a930`) a pedido do dono: o próprio link do repositório já leva direto ao `#readme` com as imagens, mantendo as tabelas mais limpas e minimalistas. HTML validado com 0 erros.
+
 ### 2026-12-15 — coluna Preview / Live nos repositórios com mídia ou GitHub Pages
 
 Adicionada a coluna `Preview` nas abas `Backend`, `systems`, `NeoVim` e `Trash` do `README.md`:

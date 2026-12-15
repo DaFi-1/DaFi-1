@@ -31,30 +31,41 @@
  
 <h3 id="project-overview">📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h</h3>
 
-<div align="center">
-<table style="border-collapse: collapse; font-size: 13px; line-height: 1.3;">
-  <tr>
-    <th style="padding: 6px 8px; width: 150px; text-align: left;">Info</th>
-    <th style="padding: 6px 8px; text-align: left;">Details</th>
-  </tr>
-  <tr>
-    <td style="padding: 6px 8px;"><b>Languages</b></td>
-    <td style="padding: 6px 8px;">PT (Native) - EN (B1) - ZH (A2)</td>
-  </tr>
-  <tr>
-    <td style="padding: 6px 8px;"><b>Focus</b></td>
-    <td style="padding: 6px 8px;">Deep Learning, Big Data &amp; Data Science</td>
-  </tr>
-  <tr>
-    <td style="padding: 6px 8px;"><b>Social Impact</b></td>
-    <td style="padding: 6px 8px;">Voluntary websites, software &amp; technical support for NGOs</td>
-  </tr>
-  <tr>
-    <td style="padding: 6px 8px;"><b>Availability</b></td>
-    <td style="padding: 6px 8px;">Remote · Freelance · Open Source (UTC-3)</td>
-  </tr>
-</table>
-</div>
+<!-- Option 1: Terminal / YAML -->
+```yaml
+focus:     [Deep Learning, Big Data, Data Science]
+languages: { pt: Native, en: B1, zh: A2 }
+impact:    "Voluntary websites, software & technical support for NGOs"
+status:    "Remote · Freelance · Open Source (UTC-3)"
+```
+
+<!-- Option 2: Badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/PT-Native-2ea44f?style=for-the-badge" alt="PT Native"/>
+  <img src="https://img.shields.io/badge/EN-B1-007ec6?style=for-the-badge" alt="EN B1"/>
+  <img src="https://img.shields.io/badge/ZH-A2-fe7d37?style=for-the-badge" alt="ZH A2"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Deep_Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning"/>
+  <img src="https://img.shields.io/badge/Big_Data-FF6F00?style=for-the-badge" alt="Big Data"/>
+  <img src="https://img.shields.io/badge/Data_Science-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Data Science"/>
+  <br/>
+  <img src="https://img.shields.io/badge/NGOs-Volunteer-6f42c1?style=for-the-badge" alt="NGOs Volunteer"/>
+  <img src="https://img.shields.io/badge/Remote-UTC--3-555555?style=for-the-badge" alt="Remote UTC-3"/>
+</p>
+
+<!-- Option 3: Blockquote -->
+<blockquote>
+  🧠 <b>Focus:</b> Deep Learning, Big Data &amp; Data Science<br/>
+  🌐 <b>Languages:</b> PT (Native) · EN (B1) · ZH (A2)<br/>
+  🤝 <b>Social Impact:</b> Voluntary websites, software &amp; technical support for NGOs<br/>
+  📍 <b>Availability:</b> Remote · Freelance · Open Source (UTC-3)
+</blockquote>
+
+<!-- Option 4: Centered Bio -->
+<p align="center">
+  <b>Deep Learning · Big Data · Data Science</b><br/>
+  <code>PT (Native)</code> · <code>EN (B1)</code> · <code>ZH (A2)</code> · Voluntary work for NGOs · Remote (<code>UTC-3</code>)
+</p>
 
 <br/>
 

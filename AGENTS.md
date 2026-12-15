@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview de 4 tamanhos para a opção A2.2
+
+Atualizado o preview no final do `README.md` com 4 tamanhos nativos do GitHub para o estilo `A2.2`: Tamanho 1 (`<code>` 100%), Tamanho 2 (`<h6><code>` ~85%), Tamanho 3 (`<sub><code>` ~75%) e Tamanho 4 (`<sub><sub><code>` ~56%). HTML validado com 0 erros.
+
 ### 2026-12-15 — preview de 4 variações da opção A2 (estilo terminal)
 
 Atualizado o preview no final do `README.md` com 4 variações derivadas da `A2` (`A2.1`: `<sub><code>` com zero à esquerda, `A2.2`: cabeçalho estilo CLI, `A2.3`: árvore `├─`/`└─`, `A2.4`: minimalista com status na frente). HTML validado com 0 erros.

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — aplicação global do estilo V1.1 sem colchetes nos tópicos
+
+Aplicado o estilo `V1.1` sem colchetes (`<code><a href="#"><b>Título</b></a>&nbsp;(contagem)</code>`) em todos os `<summary>` do `README.md` (todas as 22 abas e subtópicos) e removido o bloco temporário de preview do rodapé. HTML validado com 0 erros, 33 certificações (`1130h`) e 59 itens catalogados.
+
 ### 2026-12-15 — preview criativo com 5 variações do V1 (V1.1 a V1.5)
 
 Atualizado o preview no final do `README.md` com 5 variações criativas baseadas no `V1` (`V1.1` colchetes `[02]`, `V1.2` prompt Unix `$ ebooks/...`, `V1.3` pasta + barra `│`, `V1.4` seta limpa `▸`, `V1.5` `<code>` + contador em `<sub>`). HTML validado com 0 erros.

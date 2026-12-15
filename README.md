@@ -39,7 +39,7 @@
 </blockquote>
 <div style="margin-left: 1.5em;">
 <details id="skills">
-  <summary><a href="#">Skills</a></summary>
+  <summary><code><a href="#"><b>Skills</b></a></code></summary>
   <blockquote>
   <code><b>SKILL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TECHNOLOGIES</b></code><br/>
   <code><b>Languages</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C,&nbsp;C++,&nbsp;Python,&nbsp;JavaScript,&nbsp;Lua,&nbsp;Shell&nbsp;Script</code><br/>
@@ -53,14 +53,14 @@
 </blockquote>
 </details>
   <details id="articles">
-  <summary><a href="#">Articles</a> <span style="font-size:12px; color:#666;">(0 articles)</span></summary>
+  <summary><code><a href="#"><b>Articles</b></a>&nbsp;(0 articles)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Published | ❌ In Progress</p>
   <code><b>#&nbsp;&nbsp;&nbsp;ARTICLE&nbsp;&nbsp;&nbsp;TOPIC&nbsp;&nbsp;&nbsp;ST</b></code>
   </blockquote>
   </details>
   <details id="ebooks">
-  <summary><a href="#">Ebooks</a> <span style="font-size:12px; color:#666;">(10 projects)</span></summary>
+  <summary><code><a href="#"><b>Ebooks</b></a>&nbsp;(10 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -77,7 +77,7 @@
   </blockquote>
   </details>
     <details id="certifications">
-  <summary><a href="#">Certifications</a> <span style="font-size:12px; color:#666;">(33 certifications - 1130h)</span></summary>
+  <summary><code><a href="#"><b>Certifications</b></a>&nbsp;(33 certifications - 1130h)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;"><b>2023</b> - 18 certifications - 653h</p>
   <code><b>COURSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HOURS&nbsp;&nbsp;YEAR</b></code><br/>
@@ -119,7 +119,7 @@
   </blockquote>
   </details>
   <details id="Social impact">
-  <summary><a href="#">Social impact</a> <span style="font-size:12px; color:#666;">(9 projects)</span></summary>
+  <summary><code><a href="#"><b>Social impact</b></a>&nbsp;(9 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;SOCIAL-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ACCESS&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -135,7 +135,7 @@
   </blockquote>
   </details>
   <details id="Framework">
-  <summary><a href="#">Framework</a> <span style="font-size:12px; color:#666;">(1 project)</span> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
+  <summary><code><a href="#"><b>Framework</b></a>&nbsp;(1 project)</code> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;FRAMEWORK-PROJECT&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -143,7 +143,7 @@
   </blockquote>
   </details>
   <details id="Cybersecurity">
-  <summary><a href="#">Cybersecurity</a> <span style="font-size:12px; color:#666;">(1 project)</span> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
+  <summary><code><a href="#"><b>Cybersecurity</b></a>&nbsp;(1 project)</code> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;CYBERSECURITY-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -151,7 +151,7 @@
   </blockquote>
   </details>
   <details id="devops">
-  <summary><a href="#">DevOps</a> <span style="font-size:12px; color:#666;">(1 project)</span> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
+  <summary><code><a href="#"><b>DevOps</b></a>&nbsp;(1 project)</code> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;DEVOPS-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -159,7 +159,7 @@
   </blockquote>
   </details>
   <details id="backend">
-  <summary><a href="#">Backend</a> <span style="font-size:12px; color:#666;">(4 projects)</span></summary>
+  <summary><code><a href="#"><b>Backend</b></a>&nbsp;(4 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;BACKEND-PROJECT&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -170,7 +170,7 @@
   </blockquote>
   </details>
   <details id="systems">
-  <summary><a href="#">systems</a> <span style="font-size:12px; color:#666;">(3 projects)</span></summary>
+  <summary><code><a href="#"><b>systems</b></a>&nbsp;(3 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;SYSTEMS-PROJECT&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -180,7 +180,7 @@
   </blockquote>
   </details>
   <details id="frontend">
-  <summary><a href="#">FrontEnd</a> <span style="font-size:12px; color:#666;">(2 projects) <img src="https://img.shields.io/badge/+26-limegreen" width="30px"/></span></summary>
+  <summary><code><a href="#"><b>FrontEnd</b></a>&nbsp;(2 projects)</code> <img src="https://img.shields.io/badge/+26-limegreen" width="30px"/></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;FRONTEND-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -189,7 +189,7 @@
   </blockquote>
   </details>
   <details id="gamedev">
-  <summary><a href="#">GameDev</a> <span style="font-size:12px; color:#666;">(2 projects) <img src="https://img.shields.io/badge/+20-limegreen" width="30px"/></span></summary>
+  <summary><code><a href="#"><b>GameDev</b></a>&nbsp;(2 projects)</code> <img src="https://img.shields.io/badge/+20-limegreen" width="30px"/></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;GAMEDEV-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -198,11 +198,11 @@
   </blockquote>
   </details>
   <details id="artificial-intelligence">
-  <summary><a href="#">Artificial Intelligence</a> <span style="font-size:12px; color:#666;">(4 projects)</span></summary>
+  <summary><code><a href="#"><b>Artificial Intelligence</b></a>&nbsp;(4 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <details id="ai-supervised">
-  <summary><a href="#">Supervised Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
+  <summary><code><a href="#"><b>Supervised Learning</b></a>&nbsp;(2 projects)</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;AI-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/PerceptronGuide">PerceptronGuide</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;✅</code><br/>
@@ -210,19 +210,19 @@
   </blockquote>
   </details>
   <details id="ai-unsupervised">
-  <summary><a href="#">Unsupervised Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
+  <summary><code><a href="#"><b>Unsupervised Learning</b></a>&nbsp;(0 projects)</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;AI-PROJECT&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code>
   </blockquote>
   </details>
   <details id="ai-reinforcement">
-  <summary><a href="#">Reinforcement Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
+  <summary><code><a href="#"><b>Reinforcement Learning</b></a>&nbsp;(0 projects)</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;AI-PROJECT&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;ST</b></code>
   </blockquote>
   </details>
   <details id="deeplearning">
-  <summary><a href="#">Deep Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
+  <summary><code><a href="#"><b>Deep Learning</b></a>&nbsp;(2 projects)</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;DEEPLEARNING-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DeepLearningRoadmap">DeepLearningRoadmap</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;—&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
@@ -232,7 +232,7 @@
   </blockquote>
   </details>
   <details id="testing">
-  <summary><a href="#">Testing</a> <span style="font-size:12px; color:#666;">(1 project)</span></summary>
+  <summary><code><a href="#"><b>Testing</b></a>&nbsp;(1 project)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;OTHER-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -240,7 +240,7 @@
   </blockquote>
   </details>
   <details id="neovim">
-  <summary><a href="#">NeoVim</a> <span style="font-size:12px; color:#666;">(12 projects)</span></summary>
+  <summary><code><a href="#"><b>NeoVim</b></a>&nbsp;(12 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;OTHER-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -259,7 +259,7 @@
   </blockquote>
   </details>
   <details id="forks">
-  <summary><a href="#">Forks</a> <span style="font-size:12px; color:#666;">(5 projects)</span></summary>
+  <summary><code><a href="#"><b>Forks</b></a>&nbsp;(5 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;OTHER-PROJECT&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -271,7 +271,7 @@
   </blockquote>
   </details>
   <details id="trash">
-  <summary><a href="#">Trash</a> <span style="font-size:12px; color:#666;">(3 projects)</span></summary>
+  <summary><code><a href="#"><b>Trash</b></a>&nbsp;(3 projects)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;OTHER-PROJECT&nbsp;&nbsp;ST</b></code><br/>
@@ -281,7 +281,7 @@
   </blockquote>
   </details>
   <details id="Gaming-Diary">
-  <summary><a href="#">Gaming-Diary</a> <span style="font-size:12px; color:#666;">(1 project)</span></summary>
+  <summary><code><a href="#"><b>Gaming-Diary</b></a>&nbsp;(1 project)</code></summary>
   <blockquote>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <code><b>#&nbsp;&nbsp;&nbsp;OTHER-PROJECT&nbsp;&nbsp;&nbsp;ST</b></code><br/>
@@ -305,91 +305,4 @@
 </td>
 </tr>
 </table>
-
-<hr/>
-
-<details open>
-<summary><b>🎨 Preview criativo: 5 variações do V1 (com Ebooks reais)</b></summary>
-
-<p><b>V1.1 — Colchetes CLI (<code>[02]</code>):</b></p>
-  <details><summary><code><a href="#"><b>Ebooks · Math</b></a>&nbsp;[02]</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
-  <details><summary><code><a href="#"><b>Ebooks · Python</b></a>&nbsp;[02]</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
-  </blockquote>
-  </details>
-
-<p><b>V1.2 — Prompt Unix (<code>$ ebooks/math</code>):</b></p>
-  <details><summary><code>$&nbsp;<a href="#"><b>ebooks/math</b></a>&nbsp;&nbsp;(2)</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
-  <details><summary><code>$&nbsp;<a href="#"><b>ebooks/python</b></a>&nbsp;&nbsp;(2)</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
-  </blockquote>
-  </details>
-
-<p><b>V1.3 — Pasta + barra vertical (<code>📁 Ebooks · Math │ 2</code>):</b></p>
-  <details><summary><code>📁&nbsp;<a href="#"><b>Ebooks · Math</b></a>&nbsp;│&nbsp;2</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
-  <details><summary><code>📁&nbsp;<a href="#"><b>Ebooks · Python</b></a>&nbsp;│&nbsp;2</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
-  </blockquote>
-  </details>
-
-<p><b>V1.4 — Seta limpa + ponto (<code>▸ Ebooks · Math · 2 projects</code>):</b></p>
-  <details><summary><code>▸&nbsp;<a href="#"><b>Ebooks · Math</b></a>&nbsp;·&nbsp;2&nbsp;projects</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
-  <details><summary><code>▸&nbsp;<a href="#"><b>Ebooks · Python</b></a>&nbsp;·&nbsp;2&nbsp;projects</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
-  </blockquote>
-  </details>
-
-<p><b>V1.5 — Título em <code>&lt;code&gt;</code> + contador discreto em <code>&lt;sub&gt;</code> fora:</b></p>
-  <details><summary><code><a href="#"><b>Ebooks · Math</b></a></code> <sub>(2 projects)</sub></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
-  <details><summary><code><a href="#"><b>Ebooks · Python</b></a></code> <sub>(2 projects)</sub></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
-  </blockquote>
-  </details>
-
-</details>
 

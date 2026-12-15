@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — aba Skills convertida para o estilo A2.2 Tamanho 1
+
+Convertida a aba `Skills` no `README.md` para o mesmo padrão `A2.2` Tamanho 1 (`<code>` alinhado com `&nbsp;`), mantendo todas as 8 categorias e tecnologias em texto monoespaçado sem badges. HTML validado com 0 erros.
+
 ### 2026-12-15 — aplicação global do estilo A2.2 Tamanho 1 em todas as abas
 
 Aplicado o estilo `A2.2` Tamanho 1 (`<code>` alinhado com `&nbsp;`) em todas as abas de projetos e artigos do `README.md` (`Articles`, `Ebooks`, `Social impact`, `Framework`, `Cybersecurity`, `DevOps`, `Backend`, `systems`, `FrontEnd`, `GameDev`, os 4 subtópicos de `Artificial Intelligence`, `Testing`, `NeoVim`, `Forks`, `Trash` e `Gaming-Diary`), além de `height="18"` nos badges de `Skills`. Validados: 0 erros de HTML, 22 `id`s únicos, 33 certificações (`1130h`), 59 itens catalogados e todos os 53 repositórios públicos presentes.

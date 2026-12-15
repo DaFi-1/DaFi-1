@@ -31,9 +31,8 @@
  
 <h3 id="project-overview">📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h</h3>
 
-<div style="margin-left: 1.5em;">
-
-<table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.3;">
+<div align="center">
+<table style="border-collapse: collapse; font-size: 13px; line-height: 1.3;">
   <tr>
     <th style="padding: 6px 8px; width: 150px; text-align: left;">Info</th>
     <th style="padding: 6px 8px; text-align: left;">Details</th>
@@ -55,8 +54,11 @@
     <td style="padding: 6px 8px;">Remote · Freelance · Open Source (UTC-3)</td>
   </tr>
 </table>
+</div>
 
 <br/>
+
+<div style="margin-left: 1.5em;">
 
 <details id="skills">
   <summary><a href="#">Skills</a></summary>

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview com 3 tópicos em cada alternativa (1 a 6)
+
+Atualizado o preview no final do `README.md` para exibir 3 tópicos empilhados (`Ebooks`, `Backend`, `NeoVim`) em cada uma das 6 alternativas de tamanho, cor e estilo. HTML validado com 0 erros.
+
 ### 2026-12-15 — preview de alternativas de tamanho, cor e estilo para os tópicos
 
 Adicionado bloco de preview no final do `README.md` com 6 variações (`1` tamanho `<h6>`, `2` tamanho `<sub>`, `3` azul sem `<code>`, `4` ícone + pill no contador, `5` botão `<kbd>`, `6` V1.1 com contador em itálico). HTML validado com 0 erros.

@@ -309,76 +309,87 @@
 <hr/>
 
 <details open>
-<summary><b>🧪 Preview real com Ebooks (3 tópicos por exemplo)</b></summary>
+<summary><b>🎨 Preview criativo: 5 variações do V1 (com Ebooks reais)</b></summary>
 
-<p><b>V1 — <code>&lt;details&gt;</code> padrão (Azul 1A + A2.2):</b></p>
-  <details><summary><code><a href="#"><b>Ebooks · Math</b></a>&nbsp;&nbsp;(2 projects)</code></summary>
+<p><b>V1.1 — Colchetes CLI (<code>[02]</code>):</b></p>
+  <details><summary><code><a href="#"><b>Ebooks · Math</b></a>&nbsp;[02]</code></summary>
   <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
+  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
+  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
+  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
   </blockquote>
   </details>
-  <details><summary><code><a href="#"><b>Ebooks · Python</b></a>&nbsp;&nbsp;(2 projects)</code></summary>
+  <details><summary><code><a href="#"><b>Ebooks · Python</b></a>&nbsp;[02]</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
   <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
   </blockquote>
   </details>
-  <details><summary><code><a href="#"><b>Ebooks · Systems &amp; TDD</b></a>&nbsp;&nbsp;(2 projects)</code></summary>
+
+<p><b>V1.2 — Prompt Unix (<code>$ ebooks/math</code>):</b></p>
+  <details><summary><code>$&nbsp;<a href="#"><b>ebooks/math</b></a>&nbsp;&nbsp;(2)</code></summary>
   <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Como-Programar-C">Ebook-Como-Programar-C</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-TDD-Desenvolvimento-Guiado-por-Test">Ebook-TDD-Desenvolvimento-Guiado-por-Test</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
+  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
+  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
+  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
+  </blockquote>
+  </details>
+  <details><summary><code>$&nbsp;<a href="#"><b>ebooks/python</b></a>&nbsp;&nbsp;(2)</code></summary>
+  <blockquote>
+  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
+  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
+  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
   </blockquote>
   </details>
 
-<p><b>V2 — <code>&lt;h6&gt;&lt;details&gt;</code> (Azul 1A + A2.2):</b></p>
-  <h6><details><summary><code><a href="#"><b>Ebooks · Math</b></a>&nbsp;&nbsp;(2 projects)</code></summary>
+<p><b>V1.3 — Pasta + barra vertical (<code>📁 Ebooks · Math │ 2</code>):</b></p>
+  <details><summary><code>📁&nbsp;<a href="#"><b>Ebooks · Math</b></a>&nbsp;│&nbsp;2</code></summary>
   <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
+  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
+  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
+  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
   </blockquote>
-  </details></h6>
-  <h6><details><summary><code><a href="#"><b>Ebooks · Python</b></a>&nbsp;&nbsp;(2 projects)</code></summary>
+  </details>
+  <details><summary><code>📁&nbsp;<a href="#"><b>Ebooks · Python</b></a>&nbsp;│&nbsp;2</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
   <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></h6>
-  <h6><details><summary><code><a href="#"><b>Ebooks · Systems &amp; TDD</b></a>&nbsp;&nbsp;(2 projects)</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Como-Programar-C">Ebook-Como-Programar-C</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-TDD-Desenvolvimento-Guiado-por-Test">Ebook-TDD-Desenvolvimento-Guiado-por-Test</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
-  </blockquote>
-  </details></h6>
+  </details>
 
-<p><b>V3 — <code>&lt;sub&gt;&lt;details&gt;</code> (Azul 1A + A2.2):</b></p>
-  <sub><details><summary><code><a href="#"><b>Ebooks · Math</b></a>&nbsp;&nbsp;(2 projects)</code></summary>
+<p><b>V1.4 — Seta limpa + ponto (<code>▸ Ebooks · Math · 2 projects</code>):</b></p>
+  <details><summary><code>▸&nbsp;<a href="#"><b>Ebooks · Math</b></a>&nbsp;·&nbsp;2&nbsp;projects</code></summary>
   <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
+  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
+  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
+  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
   </blockquote>
-  </details></sub>
-  <sub><details><summary><code><a href="#"><b>Ebooks · Python</b></a>&nbsp;&nbsp;(2 projects)</code></summary>
+  </details>
+  <details><summary><code>▸&nbsp;<a href="#"><b>Ebooks · Python</b></a>&nbsp;·&nbsp;2&nbsp;projects</code></summary>
   <blockquote>
   <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
   <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
   <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
   </blockquote>
-  </details></sub>
-  <sub><details><summary><code><a href="#"><b>Ebooks · Systems &amp; TDD</b></a>&nbsp;&nbsp;(2 projects)</code></summary>
+  </details>
+
+<p><b>V1.5 — Título em <code>&lt;code&gt;</code> + contador discreto em <code>&lt;sub&gt;</code> fora:</b></p>
+  <details><summary><code><a href="#"><b>Ebooks · Math</b></a></code> <sub>(2 projects)</sub></summary>
   <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Como-Programar-C">Ebook-Como-Programar-C</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-TDD-Desenvolvimento-Guiado-por-Test">Ebook-TDD-Desenvolvimento-Guiado-por-Test</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
+  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
+  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code><br/>
+  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Algebra-Linear-With-Aplication">Ebook-Algebra-Linear-With-Aplication</a>&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
   </blockquote>
-  </details></sub>
+  </details>
+  <details><summary><code><a href="#"><b>Ebooks · Python</b></a></code> <sub>(2 projects)</sub></summary>
+  <blockquote>
+  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
+  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Fluente">Ebook-Python-Fluente</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
+  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
+  </blockquote>
+  </details>
 
 </details>
 

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — remoção de Tech Stack e Activity & Stats da coluna direita
+
+Removidos os cards `🛠️ Tech Stack` e `📊 Activity & Stats` da coluna direita do `README.md`, mantendo apenas `🚀 Quick Highlights` por enquanto. HTML validado com 0 erros.
+
 ### 2026-12-15 — compactação e largura fixa da coluna direita (630px / 250px)
 
 Definidas larguras em pixels (`630` / `250`) nas colunas da tabela externa do `README.md`, encurtados os itens dos cards da direita com quebra de linha (`<br/>`) e ajustada a imagem do `ghstats.dev` para `width="230"` para impedir que a coluna direita se expanda no GitHub. HTML validado com 0 erros.

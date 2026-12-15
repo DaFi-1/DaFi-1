@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — banner descomentado e linha de overview dentro do blockquote
+
+Descomentado o banner `MasterHead` no topo do `README.md` e movida a linha de contadores (`Projects Overview - 116 | Certifications - 33 - 1130h | Articles - 3`) para dentro do `<blockquote>` principal. HTML validado com 0 erros.
+
 ### 2026-12-15 — aba Articles movida para cima de Ebooks
 
 Movida a aba `<details id="articles">` para logo acima de `Ebooks` (logo após `Skills`) no `README.md`. HTML validado com 0 erros e `id`s únicos.

@@ -412,46 +412,25 @@
 <hr/>
 
 <details open>
-<summary><b>✨ Alternativas às tabelas (GitHub-native, sem desperdício de largura)</b></summary>
+<summary><b>✨ Preview: Opção A alinhada em colunas (GitHub-native)</b></summary>
 
-<p><b>A. Lista numerada limpa com <code>&lt;code&gt;</code>:</b></p>
+<p><b>A1. Tabela compacta 3 colunas com <code>&lt;sub&gt;</code> (alinhada, fonte ~75%):</b></p>
 <blockquote>
-<ol>
-  <li><a href="https://github.com/DaFi-1/nmget"><b>nmget</b></a> · <code>Flask</code> · ✅</li>
-  <li><a href="https://github.com/DaFi-1/GetMap"><b>GetMap</b></a> · <code>Python</code> · ✅</li>
-  <li><a href="https://github.com/DaFi-1/DinoBot"><b>DinoBot</b></a> · <code>Python, SQLite</code> · ✅</li>
-  <li><a href="https://github.com/DaFi-1/sxplug"><b>sxplug</b></a> · <code>Python</code> · ✅</li>
-</ol>
+<table>
+  <tr><th><sub>Backend-Project</sub></th><th><sub>Stack</sub></th><th></th></tr>
+  <tr><td><sub>1. <a href="https://github.com/DaFi-1/nmget">nmget</a></sub></td><td><sub><code>Flask</code></sub></td><td><sub>✅</sub></td></tr>
+  <tr><td><sub>2. <a href="https://github.com/DaFi-1/GetMap">GetMap</a></sub></td><td><sub><code>Python</code></sub></td><td><sub>✅</sub></td></tr>
+  <tr><td><sub>3. <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a></sub></td><td><sub><code>Python, SQLite</code></sub></td><td><sub>✅</sub></td></tr>
+  <tr><td><sub>4. <a href="https://github.com/DaFi-1/sxplug">sxplug</a></sub></td><td><sub><code>Python</code></sub></td><td><sub>✅</sub></td></tr>
+</table>
 </blockquote>
 
-<p><b>B. Lista compacta com <code>&lt;sub&gt;</code> (super enxuta):</b></p>
+<p><b>A2. Lista alinhada sem tabela (<code>&lt;code&gt;</code> monoespaçado + <code>&amp;nbsp;</code>):</b></p>
 <blockquote>
-  <sub><b>1.</b> <a href="https://github.com/DaFi-1/nmget">nmget</a> — <code>Flask</code> ✅</sub><br/>
-  <sub><b>2.</b> <a href="https://github.com/DaFi-1/GetMap">GetMap</a> — <code>Python</code> ✅</sub><br/>
-  <sub><b>3.</b> <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a> — <code>Python, SQLite</code> ✅</sub><br/>
-  <sub><b>4.</b> <a href="https://github.com/DaFi-1/sxplug">sxplug</a> — <code>Python</code> ✅</sub>
-</blockquote>
-
-<p><b>C. Estilo Feed / 2 linhas (nome em destaque + stack embaixo):</b></p>
-<blockquote>
-<ul>
-  <li><a href="https://github.com/DaFi-1/nmget"><b>nmget</b></a><br/><sub><code>Flask</code> · ✅ Completed</sub></li>
-  <li><a href="https://github.com/DaFi-1/GetMap"><b>GetMap</b></a><br/><sub><code>Python</code> · ✅ Completed</sub></li>
-  <li><a href="https://github.com/DaFi-1/DinoBot"><b>DinoBot</b></a><br/><sub><code>Python, SQLite</code> · ✅ Completed</sub></li>
-  <li><a href="https://github.com/DaFi-1/sxplug"><b>sxplug</b></a><br/><sub><code>Python</code> · ✅ Completed</sub></li>
-</ul>
-</blockquote>
-
-<p><b>D. Skills sem tabela (apenas linhas + badges <code>height="18"</code>):</b></p>
-<blockquote>
-  <b>Languages:</b><br/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" height="18" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="18" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="18" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" height="18" /><br/>
-  <b>ML / AI:</b><br/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="18" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" height="18" />
+  <code>1. <a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;✅</code><br/>
+  <code>2. <a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;|&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;✅</code><br/>
+  <code>3. <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;|&nbsp;Python, SQLite&nbsp;|&nbsp;✅</code><br/>
+  <code>4. <a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;|&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;✅</code>
 </blockquote>
 
 </details>

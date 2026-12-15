@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview ao vivo das 4 opções visuais no topo do README
+
+Substituída temporariamente a tabela `Info / Details` pelas 4 opções de layout (YAML/Terminal, Badges, Blockquote com ícones e Bio centralizada) no `README.md` para visualização ao vivo no GitHub e escolha do dono. HTML validado com 0 erros.
+
 ### 2026-12-15 — centralização da tabela Info/Details no README
 
 Envolvida a tabela `Info / Details` em `<div align="center">` (removendo `width="100%"`) e posicionada fora do recuo lateral para centralizar no GitHub. HTML validado com 0 erros.

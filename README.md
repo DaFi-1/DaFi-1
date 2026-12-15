@@ -29,7 +29,7 @@
 </table>
  -->
  
-<h3 id="project-overview">📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h</h3>
+<h3 id="project-overview">📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h | 🌐 PT (Native) - EN (B1) - ZH (A2)</h3>
 
 <div style="margin-left: 1.5em;">
 

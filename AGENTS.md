@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview de 5 estilos para os tópicos de primeiro nível
+
+Adicionado bloco de preview no final do `README.md` com 5 estilos para os títulos `<summary>` das abas (`Estilo 1`: `<code>` alinhado, `Estilo 2`: `📁` + `<code>`, `Estilo 3`: ícone temático + `<b>` + `<sub>`, `Estilo 4`: `~/caminho`, `Estilo 5`: `<b>` + pill numérico). HTML validado com 0 erros.
+
 ### 2026-12-15 — aba Skills convertida para o estilo A2.2 Tamanho 1
 
 Convertida a aba `Skills` no `README.md` para o mesmo padrão `A2.2` Tamanho 1 (`<code>` alinhado com `&nbsp;`), mantendo todas as 8 categorias e tecnologias em texto monoespaçado sem badges. HTML validado com 0 erros.

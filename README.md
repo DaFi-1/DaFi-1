@@ -27,6 +27,9 @@
 </table>
  -->
  
+<table width="100%">
+<tr>
+<td width="60%" valign="top">
 <blockquote>
   <b>📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h | 📝 Articles - 3</b><br/>
   🧠 <b>Focus:</b> Deep Learning, Big Data &amp; Data Science<br/>
@@ -34,13 +37,10 @@
   🤝 <b>Social Impact:</b> Voluntary websites, software &amp; technical support for NGOs<br/>
   📍 <b>Availability:</b> Remote · Freelance · Open Source (UTC-3)
 </blockquote>
-
 <div style="margin-left: 1.5em;">
-
 <details id="skills">
   <summary><a href="#">Skills</a></summary>
   <blockquote>
-
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.3;">
     <tr>
       <th style="padding: 6px 8px; width: 150px; text-align: left;">Skill</th>
@@ -111,7 +111,6 @@
   </table>
 </blockquote>
 </details>
-
   <details id="articles">
   <summary><a href="#">Articles</a> <span style="font-size:12px; color:#666;">(0 articles)</span></summary>
   <blockquote>
@@ -121,7 +120,6 @@
   </table>
   </blockquote>
   </details>
-  
   <details id="ebooks">
   <summary><a href="#">Ebooks</a> <span style="font-size:12px; color:#666;">(10 projects)</span></summary>
   <blockquote>
@@ -138,15 +136,9 @@
   <tr><td style="padding:2px 4px;">8</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a></td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">9</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/Ebook-A-Origem-Das-Especies">Ebook-A-Origem-Das-Especies</a></td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">10</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/Ebook-Linguagem-Assembly-Introdu-o-ao-padr-o-Intel-8086-">Ebook-Linguagem-Assembly-Introdu-o-ao-padr-o-Intel-8086-</a></td><td style="padding:2px 4px;">❌</td></tr>
-
-
-
   </table>
   </blockquote>
   </details>
-
-
-
   <details id="certifications">
   <summary><a href="#">Certifications</a> <span style="font-size:12px; color:#666;">(33 certifications - 1130h)</span></summary>
   <blockquote>
@@ -193,7 +185,6 @@
   </table>
   </blockquote>
   </details>
-
   <details id="Social impact">
   <summary><a href="#">Social impact</a> <span style="font-size:12px; color:#666;">(9 projects)</span></summary>
   <blockquote>
@@ -212,9 +203,6 @@
   </table>
   </blockquote>
   </details>
-
- 
- 
   <details id="Framework">
   <summary><a href="#">Framework</a> <span style="font-size:12px; color:#666;">(1 project)</span> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
   <blockquote>
@@ -226,8 +214,6 @@
   </table>
   </blockquote>
   </details>
-
-
   <details id="Cybersecurity">
   <summary><a href="#">Cybersecurity</a> <span style="font-size:12px; color:#666;">(1 project)</span> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
   <blockquote>
@@ -239,8 +225,6 @@
   </table>
   </blockquote>
   </details>
-
-
   <details id="devops">
   <summary><a href="#">DevOps</a> <span style="font-size:12px; color:#666;">(1 project)</span> <img src="https://img.shields.io/badge/+10-limegreen" width="30px"/></summary>
   <blockquote>
@@ -248,12 +232,9 @@
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Framework-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/10-Docker-Simple-project">10-Docker-Simple-project</a></td><td style="padding:2px 4px;">Docker</td><td style="padding:2px 4px;">✅</td></tr>
-
-
   </table>
   </blockquote>
   </details>
-
   <details id="backend">
   <summary><a href="#">Backend</a> <span style="font-size:12px; color:#666;">(4 projects)</span></summary>
   <blockquote>
@@ -264,13 +245,9 @@
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/GetMap">GetMap</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">3</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/DinoBot">DinoBot</a></td><td style="padding:2px 4px;">Python, SQLite</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">4</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/sxplug">sxplug</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
-
   </table>
   </blockquote>
   </details>
-
-
-   
   <details id="systems">
   <summary><a href="#">systems</a> <span style="font-size:12px; color:#666;">(3 projects)</span></summary>
   <blockquote>
@@ -283,9 +260,6 @@
   </table>
   </blockquote>
   </details>
-
-
-
   <details id="frontend">
   <summary><a href="#">FrontEnd</a> <span style="font-size:12px; color:#666;">(2 projects) <img src="https://img.shields.io/badge/+26-limegreen" width="30px"/></span></summary>
   <blockquote>
@@ -297,9 +271,6 @@
   </table>
   </blockquote>
   </details>
-
-
-
   <details id="gamedev">
   <summary><a href="#">GameDev</a> <span style="font-size:12px; color:#666;">(2 projects) <img src="https://img.shields.io/badge/+20-limegreen" width="30px"/></span></summary>
   <blockquote>
@@ -308,14 +279,9 @@
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">GameDev-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/100-Raylib-Projects">100-Raylib-Projects</a></td><td style="padding:2px 4px;">Raylib (C)</td><td style="padding:2px 4px;">❌</td></tr>
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1" title="Em breve">OpenZ</a></td><td style="padding:2px 4px;">Raylib (C)</td><td style="padding:2px 4px;">❌</td></tr>
-
   </table>
   </blockquote>
   </details>
-
-
-
-
   <details id="artificial-intelligence">
   <summary><a href="#">Artificial Intelligence</a> <span style="font-size:12px; color:#666;">(4 projects)</span></summary>
   <blockquote>
@@ -358,9 +324,6 @@
   </details>
   </blockquote>
   </details>
-
-
-
   <details id="testing">
   <summary><a href="#">Testing</a> <span style="font-size:12px; color:#666;">(1 project)</span></summary>
   <blockquote>
@@ -371,7 +334,6 @@
   </table>
   </blockquote>
   </details>
-
   <details id="neovim">
   <summary><a href="#">NeoVim</a> <span style="font-size:12px; color:#666;">(12 projects)</span></summary>
   <blockquote>
@@ -393,7 +355,6 @@
   </table>
   </blockquote>
   </details>
-
   <details id="forks">
   <summary><a href="#">Forks</a> <span style="font-size:12px; color:#666;">(5 projects)</span></summary>
   <blockquote>
@@ -408,7 +369,6 @@
   </table>
   </blockquote>
   </details>
-
   <details id="trash">
   <summary><a href="#">Trash</a> <span style="font-size:12px; color:#666;">(3 projects)</span></summary>
   <blockquote>
@@ -421,7 +381,6 @@
   </table>
   </blockquote>
   </details>
-
   <details id="Gaming-Diary">
   <summary><a href="#">Gaming-Diary</a> <span style="font-size:12px; color:#666;">(1 project)</span></summary>
   <blockquote>
@@ -432,5 +391,40 @@
   </table>
   </blockquote>
   </details>
-
 </div>
+</td>
+<td width="40%" valign="top">
+<table width="100%">
+<tr><th align="left">🚀 Quick Highlights</th></tr>
+<tr><td>
+<ul>
+  <li>116 Active Projects</li>
+  <li>33 Certifications (1130h)</li>
+  <li>AI, Deep Learning &amp; Game Dev</li>
+  <li>Linux &amp; Low-Level Architecture</li>
+</ul>
+</td></tr>
+</table>
+<table width="100%">
+<tr><th align="left">🛠️ Tech Stack</th></tr>
+<tr><td>
+<ul>
+  <li><b>Languages:</b> <code>Python</code> <code>C</code> <code>C++</code> <code>Assembly</code> <code>Lua</code> <code>Bash</code></li>
+  <li><b>ML/AI:</b> <code>PyTorch</code> <code>TensorFlow</code> <code>NumPy</code> <code>Pandas</code> <code>Matplotlib</code></li>
+  <li><b>Tools &amp; Dev:</b> <code>NeoVim</code> <code>Git</code> <code>Docker</code> <code>Linux</code> <code>raylib</code></li>
+  <li><b>Web/DB:</b> <code>SQLite</code> <code>MySQL</code> <code>HTML5/CSS3</code></li>
+</ul>
+</td></tr>
+</table>
+<table width="100%">
+<tr><th align="left">📊 Activity &amp; Stats</th></tr>
+<tr><td>
+<img src="https://ghstats.dev/api/card?username=DaFi-1&amp;theme=transparent" width="100%" alt="GitHub Stats" />
+<ul>
+  <li><b>Latest Focus:</b> <code>AI &amp; Low-Level Systems</code></li>
+</ul>
+</td></tr>
+</table>
+</td>
+</tr>
+</table>

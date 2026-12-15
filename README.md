@@ -309,37 +309,22 @@
 <hr/>
 
 <details open>
-<summary><b>🧪 Preview: Como expandir usando o estilo da Opção 1 (GitHub-native)</b></summary>
+<summary><b>🧪 Preview: Cada item como seu próprio &lt;details&gt; (Azul 1A)</b></summary>
 
-<p><b>Modelo A — Índice compacto (Opção 1) + 1 único bloco expansível logo abaixo:</b></p>
-  <code>📁 <a href="#skills"><b>Skills</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(8 areas)</code><br/>
-  <code>📁 <a href="#backend"><b>Backend</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(4 projects)</code><br/>
-  <code>📁 <a href="#systems"><b>systems</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(3 projects)</code><br/>
-  <code>📁 <a href="#neovim"><b>NeoVim</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(12 projects)</code>
-  <details>
-  <summary><code><a href="#"><b>+ Expandir todos os projetos</b></a></code></summary>
-  <blockquote>
-    <code><b>Backend</b>: <a href="https://github.com/DaFi-1/nmget">nmget</a> · <a href="https://github.com/DaFi-1/GetMap">GetMap</a> · <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a> · <a href="https://github.com/DaFi-1/sxplug">sxplug</a></code><br/>
-    <code><b>systems</b>: <a href="https://github.com/DaFi-1/fiwm">fiwm</a> · <a href="https://github.com/DaFi-1/fimenu">fimenu</a> · <a href="https://github.com/DaFi-1/workflowasm">workflowasm</a></code>
-  </blockquote>
-  </details>
+<p><b>V1 — <code>&lt;details&gt;</code> padrão com Azul 1A:</b></p>
+  <details><summary><code><a href="#"><b>Skills</b></a></code></summary><blockquote><code>Languages, Frontend, Backend...</code></blockquote></details>
+  <details><summary><code><a href="#"><b>Backend</b></a>&nbsp;&nbsp;(4 projects)</code></summary><blockquote><code>01 nmget · Flask ✅</code></blockquote></details>
+  <details><summary><code><a href="#"><b>systems</b></a>&nbsp;&nbsp;(3 projects)</code></summary><blockquote><code>01 fiwm · X11 (C) ✅</code></blockquote></details>
 
-<p><b>Modelo B — Estilo da Opção 1 dentro de <code>&lt;h6&gt;&lt;details&gt;</code> (cada um expande no lugar):</b></p>
-  <h6><details><summary><code>📁 <a href="#"><b>Skills</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(8 areas)</code></summary><blockquote><code>Languages, Frontend, Backend, ML, Data Science...</code></blockquote></details></h6>
-  <h6><details><summary><code>📁 <a href="#"><b>Backend</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(4 projects)</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/nmget">nmget</a> · Flask ✅</code></blockquote></details></h6>
-  <h6><details><summary><code>📁 <a href="#"><b>systems</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(3 projects)</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/fiwm">fiwm</a> · X11 (C) ✅</code></blockquote></details></h6>
+<p><b>V2 — <code>&lt;h6&gt;&lt;details&gt;</code> com Azul 1A:</b></p>
+  <h6><details><summary><code><a href="#"><b>Skills</b></a></code></summary><blockquote><code>Languages, Frontend, Backend...</code></blockquote></details></h6>
+  <h6><details><summary><code><a href="#"><b>Backend</b></a>&nbsp;&nbsp;(4 projects)</code></summary><blockquote><code>01 nmget · Flask ✅</code></blockquote></details></h6>
+  <h6><details><summary><code><a href="#"><b>systems</b></a>&nbsp;&nbsp;(3 projects)</code></summary><blockquote><code>01 fiwm · X11 (C) ✅</code></blockquote></details></h6>
 
-<p><b>Modelo C — Grade em 2 colunas de <code>&lt;details&gt;</code> no estilo da Opção 1 (corta a altura pela metade e cada um expande no lugar):</b></p>
-<table>
-<tr>
-  <td><details><summary><code>📁 <a href="#"><b>Skills</b></a> (8)</code></summary><blockquote><code>C, C++, Python, Lua...</code></blockquote></details></td>
-  <td><details><summary><code>📁 <a href="#"><b>Backend</b></a> (4)</code></summary><blockquote><code>nmget, GetMap, DinoBot, sxplug</code></blockquote></details></td>
-</tr>
-<tr>
-  <td><details><summary><code>📁 <a href="#"><b>systems</b></a> (3)</code></summary><blockquote><code>fiwm, fimenu, workflowasm</code></blockquote></details></td>
-  <td><details><summary><code>📁 <a href="#"><b>NeoVim</b></a> (12)</code></summary><blockquote><code>tasknvim, playnvim, youtnvim...</code></blockquote></details></td>
-</tr>
-</table>
+<p><b>V3 — <code>&lt;sub&gt;&lt;details&gt;</code> com Azul 1A:</b></p>
+  <sub><details><summary><code><a href="#"><b>Skills</b></a></code></summary><blockquote><code>Languages, Frontend, Backend...</code></blockquote></details></sub>
+  <sub><details><summary><code><a href="#"><b>Backend</b></a>&nbsp;&nbsp;(4 projects)</code></summary><blockquote><code>01 nmget · Flask ✅</code></blockquote></details></sub>
+  <sub><details><summary><code><a href="#"><b>systems</b></a>&nbsp;&nbsp;(3 projects)</code></summary><blockquote><code>01 fiwm · X11 (C) ✅</code></blockquote></details></sub>
 
 </details>
 

@@ -309,61 +309,50 @@
 <hr/>
 
 <details open>
-<summary><b>🎨 Preview: 5 estilos em azul clicável (GitHub-native, sem blockquote)</b></summary>
+<summary><b>🎨 Preview: Alternativas à Azul 1 com menos espaçamento (GitHub-native)</b></summary>
 
-<p><b>Azul 1 — Monoespaçado Terminal alinhado com link azul:</b></p>
+<p><b>Azul 1A — 2 espaços fixos (sem alinhamento distante):</b></p>
   <details>
-  <summary><code><a href="#"><b>Backend</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(4 projects)</code></summary>
+  <summary><code><a href="#"><b>Backend</b></a>&nbsp;&nbsp;(4 projects)</code></summary>
   </details>
   <details>
-  <summary><code><a href="#"><b>NeoVim</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(12 projects)</code></summary>
+  <summary><code><a href="#"><b>NeoVim</b></a>&nbsp;&nbsp;(12 projects)</code></summary>
   </details>
   <details>
   <summary><code><a href="#"><b>Certifications</b></a>&nbsp;&nbsp;(33 · 1130h)</code></summary>
   </details>
 
-<p><b>Azul 2 — Ícone 📁 + link azul + contador em <code>&lt;code&gt;</code>:</b></p>
+<p><b>Azul 1B — Separador compacto <code>·</code> (1 espaço):</b></p>
   <details>
-  <summary>📁 <a href="#"><b>Backend</b></a> · <code>4 projects</code></summary>
+  <summary><code><a href="#"><b>Backend</b></a>&nbsp;·&nbsp;(4 projects)</code></summary>
   </details>
   <details>
-  <summary>📁 <a href="#"><b>NeoVim</b></a> · <code>12 projects</code></summary>
+  <summary><code><a href="#"><b>NeoVim</b></a>&nbsp;·&nbsp;(12 projects)</code></summary>
   </details>
   <details>
-  <summary>📁 <a href="#"><b>Certifications</b></a> · <code>33 · 1130h</code></summary>
-  </details>
-
-<p><b>Azul 3 — Ícone temático + link azul + contagem em <code>&lt;sub&gt;</code>:</b></p>
-  <details>
-  <summary>⚙️ <a href="#"><b>Backend</b></a> <sub>(4 projects)</sub></summary>
-  </details>
-  <details>
-  <summary>⚡ <a href="#"><b>NeoVim</b></a> <sub>(12 projects)</sub></summary>
-  </details>
-  <details>
-  <summary>🎓 <a href="#"><b>Certifications</b></a> <sub>(33 · 1130h)</sub></summary>
+  <summary><code><a href="#"><b>Certifications</b></a>&nbsp;·&nbsp;(33 · 1130h)</code></summary>
   </details>
 
-<p><b>Azul 4 — Caminho Unix clicável em azul (<code>~/topic</code>):</b></p>
+<p><b>Azul 1C — Estilo colchetes CLI (<code>[4]</code>):</b></p>
   <details>
-  <summary><code><a href="#">~/backend</a></code> <sub>(4 projects)</sub></summary>
+  <summary><code><a href="#"><b>Backend</b></a>&nbsp;[4]</code></summary>
   </details>
   <details>
-  <summary><code><a href="#">~/neovim</a></code> <sub>(12 projects)</sub></summary>
+  <summary><code><a href="#"><b>NeoVim</b></a>&nbsp;[12]</code></summary>
   </details>
   <details>
-  <summary><code><a href="#">~/certifications</a></code> <sub>(33 · 1130h)</sub></summary>
+  <summary><code><a href="#"><b>Certifications</b></a>&nbsp;[33 · 1130h]</code></summary>
   </details>
 
-<p><b>Azul 5 — Minimalista com link azul + pill numérico (<code>&lt;code&gt;</code>):</b></p>
+<p><b>Azul 1D — Título azul em <code>&lt;code&gt;</code> + contador discreto em <code>&lt;sub&gt;</code>:</b></p>
   <details>
-  <summary><a href="#"><b>Backend</b></a> <code>4</code></summary>
+  <summary><code><a href="#"><b>Backend</b></a></code> <sub>(4 projects)</sub></summary>
   </details>
   <details>
-  <summary><a href="#"><b>NeoVim</b></a> <code>12</code></summary>
+  <summary><code><a href="#"><b>NeoVim</b></a></code> <sub>(12 projects)</sub></summary>
   </details>
   <details>
-  <summary><a href="#"><b>Certifications</b></a> <code>33 · 1130h</code></summary>
+  <summary><code><a href="#"><b>Certifications</b></a></code> <sub>(33 · 1130h)</sub></summary>
   </details>
 
 </details>

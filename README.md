@@ -306,3 +306,75 @@
 </tr>
 </table>
 
+<hr/>
+
+<details open>
+<summary><b>🎨 Preview: Estilos para os tópicos de primeiro nível (GitHub-native)</b></summary>
+
+<p><b>Estilo 1 — Monoespaçado Terminal alinhado (combina com a A2.2):</b></p>
+<blockquote>
+  <details>
+  <summary><code><b>Backend</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(4 projects)</code></summary>
+  </details>
+  <details>
+  <summary><code><b>NeoVim</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(12 projects)</code></summary>
+  </details>
+  <details>
+  <summary><code><b>Certifications</b>&nbsp;&nbsp;(33 certifications · 1130h)</code></summary>
+  </details>
+</blockquote>
+
+<p><b>Estilo 2 — Ícone de pasta + negrito + contador em <code>&lt;code&gt;</code>:</b></p>
+<blockquote>
+  <details>
+  <summary>📁 <b>Backend</b> · <code>4 projects</code></summary>
+  </details>
+  <details>
+  <summary>📁 <b>NeoVim</b> · <code>12 projects</code></summary>
+  </details>
+  <details>
+  <summary>📁 <b>Certifications</b> · <code>33 · 1130h</code></summary>
+  </details>
+</blockquote>
+
+<p><b>Estilo 3 — Ícone temático por aba + negrito limpo (sem link azul) + <code>&lt;sub&gt;</code>:</b></p>
+<blockquote>
+  <details>
+  <summary>⚙️ <b>Backend</b> <sub>(4 projects)</sub></summary>
+  </details>
+  <details>
+  <summary>⚡ <b>NeoVim</b> <sub>(12 projects)</sub></summary>
+  </details>
+  <details>
+  <summary>🎓 <b>Certifications</b> <sub>(33 certifications · 1130h)</sub></summary>
+  </details>
+</blockquote>
+
+<p><b>Estilo 4 — Caminho Unix / Diretório (<code>~/topic</code>):</b></p>
+<blockquote>
+  <details>
+  <summary><code>~/backend</code> <sub>(4 projects)</sub></summary>
+  </details>
+  <details>
+  <summary><code>~/neovim</code> <sub>(12 projects)</sub></summary>
+  </details>
+  <details>
+  <summary><code>~/certifications</code> <sub>(33 · 1130h)</sub></summary>
+  </details>
+</blockquote>
+
+<p><b>Estilo 5 — Minimalista com pill numérico discreto (<code>&lt;code&gt;</code>):</b></p>
+<blockquote>
+  <details>
+  <summary><b>Backend</b> <code>4</code></summary>
+  </details>
+  <details>
+  <summary><b>NeoVim</b> <code>12</code></summary>
+  </details>
+  <details>
+  <summary><b>Certifications</b> <code>33 · 1130h</code></summary>
+  </details>
+</blockquote>
+
+</details>
+

@@ -435,7 +435,7 @@
   </tr>
   <tr>
     <td style="padding: 6px 8px;"><b>Focus</b></td>
-    <td style="padding: 6px 8px;">Full-Stack Development, Low-Level Systems (C / x86_64 Assembly), Neovim (Lua) &amp; AI</td>
+    <td style="padding: 6px 8px;">Deep Learning, Big Data &amp; Data Science</td>
   </tr>
   <tr>
     <td style="padding: 6px 8px;"><b>Social Impact</b></td>
@@ -448,9 +448,5 @@
   <tr>
     <td style="padding: 6px 8px;"><b>Availability</b></td>
     <td style="padding: 6px 8px;">Remote · Freelance · Open Source (UTC-3)</td>
-  </tr>
-  <tr>
-    <td style="padding: 6px 8px;"><b>Contact</b></td>
-    <td style="padding: 6px 8px;"><a href="mailto:dafi-talk.salvaging064@passinbox.com">dafi-talk.salvaging064@passinbox.com</a></td>
   </tr>
 </table>

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — ajuste de tamanho de `<h4>` para `<h5>` nos tópicos
+
+Ajustado o tamanho dos 22 `<details>` no `README.md` de `<h4>` (ficou muito grande) para `<h5>` (`0.875em`), meio-termo logo acima de `<h6>`. HTML validado com 0 erros.
+
 ### 2026-12-15 — ajuste de tamanho de `<h6>` para `<h4>` nos tópicos
 
 Aumentado levemente o tamanho dos 22 `<details>` no `README.md` de `<h6>` (`0.85em`) para `<h4>` (`1em`) a pedido do dono. HTML validado com 0 erros.

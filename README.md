@@ -302,6 +302,16 @@
 </ul>
 </td></tr>
 </table>
+<table width="100%">
+<tr><th align="left">⚡ Featured Projects</th></tr>
+<tr><td>
+<code><a href="https://github.com/DaFi-1/workflowasm">workflowasm</a>&nbsp;·&nbsp;x86_64</code><br/>
+<code><a href="https://github.com/DaFi-1/fiwm">fiwm</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;X11 (C)</code><br/>
+<code><a href="https://github.com/DaFi-1/tasknvim">tasknvim</a>&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Neovim</code><br/>
+<code><a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Python</code><br/>
+<code><a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Flask</code>
+</td></tr>
+</table>
 </td>
 </tr>
 </table>

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview com 10 alternativas e truques de compactação vertical
+
+Substituído o preview no final do `README.md` por 10 alternativas/truques nativos do GitHub para reduzir o espaçamento vertical entre tópicos (`1` a `10`). HTML validado com 0 erros.
+
 ### 2026-12-15 — preview de alternativas à Azul 1 com menos espaçamento
 
 Atualizado o preview no final do `README.md` com 4 variações compactas da `Azul 1` (`Azul 1A` a `Azul 1D`), removendo o alinhamento distante com vários `&nbsp;`. HTML validado com 0 erros.

@@ -405,26 +405,6 @@
 </ul>
 </td></tr>
 </table>
-<table width="100%">
-<tr><th align="left">🛠️ Tech Stack</th></tr>
-<tr><td>
-<ul>
-  <li><b>Languages:</b><br/><code>Python</code> <code>C</code> <code>C++</code> <code>Asm</code> <code>Lua</code> <code>Bash</code></li>
-  <li><b>ML/AI:</b><br/><code>PyTorch</code> <code>TensorFlow</code> <code>NumPy</code> <code>Pandas</code></li>
-  <li><b>Tools:</b><br/><code>NeoVim</code> <code>Git</code> <code>Docker</code> <code>raylib</code></li>
-  <li><b>Web/DB:</b><br/><code>SQLite</code> <code>MySQL</code> <code>HTML/CSS</code></li>
-</ul>
-</td></tr>
-</table>
-<table width="100%">
-<tr><th align="left">📊 Activity &amp; Stats</th></tr>
-<tr><td>
-<img src="https://ghstats.dev/api/card?username=DaFi-1&amp;theme=transparent" width="230" alt="GitHub Stats" />
-<ul>
-  <li><b>Focus:</b> <code>AI</code> · <code>Systems</code></li>
-</ul>
-</td></tr>
-</table>
 </td>
 </tr>
 </table>

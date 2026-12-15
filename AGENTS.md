@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — adição do card Featured Projects na coluna direita
+
+Adicionado o card `⚡ Featured Projects` na coluna direita do `README.md` (abaixo de `🚀 Quick Highlights`) com links diretos e alinhados em `<code>` para `workflowasm`, `fiwm`, `tasknvim`, `DinoBot` e `nmget`. HTML validado com 0 erros.
+
 ### 2026-12-15 — legenda de status movida para o final de cada aba
 
 Movidas todas as 16 linhas de legenda (`✅ Completed | ❌ In Development` e `✅ Published | ❌ In Progress`) do topo para o final de cada bloco `<blockquote>` no `README.md`. HTML validado com 0 erros.

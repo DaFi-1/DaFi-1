@@ -33,6 +33,31 @@
 
 <div style="margin-left: 1.5em;">
 
+<table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.3;">
+  <tr>
+    <th style="padding: 6px 8px; width: 150px; text-align: left;">Info</th>
+    <th style="padding: 6px 8px; text-align: left;">Details</th>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Languages</b></td>
+    <td style="padding: 6px 8px;">PT (Native) - EN (B1) - ZH (A2)</td>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Focus</b></td>
+    <td style="padding: 6px 8px;">Deep Learning, Big Data &amp; Data Science</td>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Social Impact</b></td>
+    <td style="padding: 6px 8px;">Voluntary websites, software &amp; technical support for NGOs</td>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Availability</b></td>
+    <td style="padding: 6px 8px;">Remote · Freelance · Open Source (UTC-3)</td>
+  </tr>
+</table>
+
+<br/>
+
 <details id="skills">
   <summary><a href="#">Skills</a></summary>
   <blockquote>
@@ -421,28 +446,3 @@
   </details>
 
 </div>
-
-<br/>
-
-<table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.3;">
-  <tr>
-    <th style="padding: 6px 8px; width: 150px; text-align: left;">Info</th>
-    <th style="padding: 6px 8px; text-align: left;">Details</th>
-  </tr>
-  <tr>
-    <td style="padding: 6px 8px;"><b>Languages</b></td>
-    <td style="padding: 6px 8px;">PT (Native) - EN (B1) - ZH (A2)</td>
-  </tr>
-  <tr>
-    <td style="padding: 6px 8px;"><b>Focus</b></td>
-    <td style="padding: 6px 8px;">Deep Learning, Big Data &amp; Data Science</td>
-  </tr>
-  <tr>
-    <td style="padding: 6px 8px;"><b>Social Impact</b></td>
-    <td style="padding: 6px 8px;">Voluntary websites, software &amp; technical support for NGOs</td>
-  </tr>
-  <tr>
-    <td style="padding: 6px 8px;"><b>Availability</b></td>
-    <td style="padding: 6px 8px;">Remote · Freelance · Open Source (UTC-3)</td>
-  </tr>
-</table>

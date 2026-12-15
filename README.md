@@ -309,55 +309,37 @@
 <hr/>
 
 <details open>
-<summary><b>🎨 Preview: Alternativas de tamanho, cor e estilo para os tópicos</b></summary>
+<summary><b>🎨 Preview: Alternativas de tamanho, cor e estilo para os tópicos (3 em cada)</b></summary>
 
 <p><b>1. Tamanho médio (<code>&lt;h6&gt;&lt;details&gt;</code> com V1.1):</b></p>
-  <h6><details><summary><code><a href="#"><b>Ebooks</b></a>&nbsp;(10 projects)</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details></h6>
+  <h6><details><summary><code><a href="#"><b>Ebooks</b></a>&nbsp;(10 projects)</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a> ❌</code></blockquote></details></h6>
+  <h6><details><summary><code><a href="#"><b>Backend</b></a>&nbsp;(4 projects)</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/nmget">nmget</a> · Flask ✅</code></blockquote></details></h6>
+  <h6><details><summary><code><a href="#"><b>NeoVim</b></a>&nbsp;(12 projects)</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/tasknvim">tasknvim</a> · Neovim (Lua) ✅</code></blockquote></details></h6>
 
 <p><b>2. Tamanho compacto (<code>&lt;sub&gt;</code> dentro do V1.1):</b></p>
-  <details><summary><sub><code><a href="#"><b>Ebooks</b></a>&nbsp;(10 projects)</code></sub></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
+  <details><summary><sub><code><a href="#"><b>Ebooks</b></a>&nbsp;(10 projects)</code></sub></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a> ❌</code></blockquote></details>
+  <details><summary><sub><code><a href="#"><b>Backend</b></a>&nbsp;(4 projects)</code></sub></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/nmget">nmget</a> · Flask ✅</code></blockquote></details>
+  <details><summary><sub><code><a href="#"><b>NeoVim</b></a>&nbsp;(12 projects)</code></sub></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/tasknvim">tasknvim</a> · Neovim (Lua) ✅</code></blockquote></details>
 
 <p><b>3. Cor limpa (sem caixa cinza de <code>&lt;code&gt;</code> no título — só azul + <code>&lt;sub&gt;</code>):</b></p>
-  <details><summary><a href="#"><b>Ebooks</b></a> <sub>(10 projects)</sub></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
+  <details><summary><a href="#"><b>Ebooks</b></a> <sub>(10 projects)</sub></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a> ❌</code></blockquote></details>
+  <details><summary><a href="#"><b>Backend</b></a> <sub>(4 projects)</sub></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/nmget">nmget</a> · Flask ✅</code></blockquote></details>
+  <details><summary><a href="#"><b>NeoVim</b></a> <sub>(12 projects)</sub></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/tasknvim">tasknvim</a> · Neovim (Lua) ✅</code></blockquote></details>
 
 <p><b>4. Cor + Estilo híbrido (ícone colorido + título azul limpo + pill só no contador):</b></p>
-  <details><summary>📚 <a href="#"><b>Ebooks</b></a> · <code>10 projects</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
+  <details><summary>📚 <a href="#"><b>Ebooks</b></a> · <code>10 projects</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a> ❌</code></blockquote></details>
+  <details><summary>⚙️ <a href="#"><b>Backend</b></a> · <code>4 projects</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/nmget">nmget</a> · Flask ✅</code></blockquote></details>
+  <details><summary>⚡ <a href="#"><b>NeoVim</b></a> · <code>12 projects</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/tasknvim">tasknvim</a> · Neovim (Lua) ✅</code></blockquote></details>
 
 <p><b>5. Estilo tecla/botão (<code>&lt;kbd&gt;</code> no título azul + <code>&lt;code&gt;</code> no contador):</b></p>
-  <details><summary><kbd><a href="#"><b>Ebooks</b></a></kbd> <code>10 projects</code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
+  <details><summary><kbd><a href="#"><b>Ebooks</b></a></kbd> <code>10 projects</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a> ❌</code></blockquote></details>
+  <details><summary><kbd><a href="#"><b>Backend</b></a></kbd> <code>4 projects</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/nmget">nmget</a> · Flask ✅</code></blockquote></details>
+  <details><summary><kbd><a href="#"><b>NeoVim</b></a></kbd> <code>12 projects</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/tasknvim">tasknvim</a> · Neovim (Lua) ✅</code></blockquote></details>
 
 <p><b>6. Estilo V1.1 com contador em itálico (diferencia título do número):</b></p>
-  <details><summary><code><a href="#"><b>Ebooks</b></a>&nbsp;<i>(10 projects)</i></code></summary>
-  <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;EBOOK-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;❌</code>
-  </blockquote>
-  </details>
+  <details><summary><code><a href="#"><b>Ebooks</b></a>&nbsp;<i>(10 projects)</i></code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/Ebook-Calculo-Vol1-9Ed">Ebook-Calculo-Vol1-9Ed</a> ❌</code></blockquote></details>
+  <details><summary><code><a href="#"><b>Backend</b></a>&nbsp;<i>(4 projects)</i></code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/nmget">nmget</a> · Flask ✅</code></blockquote></details>
+  <details><summary><code><a href="#"><b>NeoVim</b></a>&nbsp;<i>(12 projects)</i></code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/tasknvim">tasknvim</a> · Neovim (Lua) ✅</code></blockquote></details>
 
 </details>
 

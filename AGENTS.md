@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — inclusão de +26 unificado no preview das 6 alternativas
+
+Atualizado o 3º item de cada uma das 6 alternativas no preview do `README.md` para `FrontEnd (2 projects · +26)`, unificando o indicador `+10`/`+26`/`+20` no mesmo estilo do restante da linha. HTML validado com 0 erros.
+
 ### 2026-12-15 — preview com 3 tópicos em cada alternativa (1 a 6)
 
 Atualizado o preview no final do `README.md` para exibir 3 tópicos empilhados (`Ebooks`, `Backend`, `NeoVim`) em cada uma das 6 alternativas de tamanho, cor e estilo. HTML validado com 0 erros.

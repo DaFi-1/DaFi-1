@@ -29,7 +29,7 @@
 </table>
  -->
  
-<h3 id="project-overview">📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h | 🌐 PT (Native) - EN (B1) - ZH (A2)</h3>
+<h3 id="project-overview">📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h</h3>
 
 <div style="margin-left: 1.5em;">
 
@@ -421,3 +421,36 @@
   </details>
 
 </div>
+
+<br/>
+
+<table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.3;">
+  <tr>
+    <th style="padding: 6px 8px; width: 150px; text-align: left;">Info</th>
+    <th style="padding: 6px 8px; text-align: left;">Details</th>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Languages</b></td>
+    <td style="padding: 6px 8px;">PT (Native) - EN (B1) - ZH (A2)</td>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Focus</b></td>
+    <td style="padding: 6px 8px;">Full-Stack Development, Low-Level Systems (C / x86_64 Assembly), Neovim (Lua) &amp; AI</td>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Social Impact</b></td>
+    <td style="padding: 6px 8px;">Voluntary websites, software &amp; technical support for NGOs</td>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Security</b></td>
+    <td style="padding: 6px 8px;">Responsible HTML injection disclosure to CNPq (Lattes)</td>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Availability</b></td>
+    <td style="padding: 6px 8px;">Remote · Freelance · Open Source (UTC-3)</td>
+  </tr>
+  <tr>
+    <td style="padding: 6px 8px;"><b>Contact</b></td>
+    <td style="padding: 6px 8px;"><a href="mailto:dafi-talk.salvaging064@passinbox.com">dafi-talk.salvaging064@passinbox.com</a></td>
+  </tr>
+</table>

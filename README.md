@@ -41,74 +41,15 @@
 <details id="skills">
   <summary><a href="#">Skills</a></summary>
   <blockquote>
-  <table style="border-collapse: collapse; font-size: 13px; line-height: 1.3;">
-    <tr>
-      <th style="padding: 6px 8px; width: 110px; text-align: left;">Skill</th>
-      <th style="padding: 6px 8px; text-align: left;">Technologies</th>
-    </tr>
-    <tr>
-      <td style="padding: 6px 8px;"><b>Languages</b></td>
-      <td style="padding: 6px 8px;">
-        <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="18">
-        <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" height="18">
-       <img src="https://img.shields.io/badge/Shell_Script-4EAA25?style=flat-square&logo=gnubash&logoColor=white" height="18">
-      </td>
-    </tr>
-    <tr>
-      <td style="padding: 6px 8px;"><b>Frontend</b></td>
-      <td style="padding: 6px 8px;">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" height="18">
-      </td>
-    </tr>
-    <tr>
-      <td style="padding: 6px 8px;"><b>Backend</b></td>
-      <td style="padding: 6px 8px;">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" height="18">
-      </td>
-    </tr>
-    <tr>
-      <td style="padding: 6px 8px;"><b>Machine Learning</b></td>
-      <td style="padding: 6px 8px;">
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" height="18">
-      </td>
-    </tr>
-    <tr>
-      <td style="padding: 6px 8px;"><b>Data Science</b></td>
-      <td style="padding: 6px 8px;">
-        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white" height="18">
-      </td>
-    </tr>
-    <tr>
-      <td style="padding: 6px 8px;"><b>DevOps</b></td>
-      <td style="padding: 6px 8px;">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" height="18">
-      </td>
-    </tr>
-    <tr>
-      <td style="padding: 6px 8px;"><b>Version Control</b></td>
-      <td style="padding: 6px 8px;">
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="18">
-      </td>
-    </tr>
-     <tr>
-      <td style="padding: 6px 8px;"><b>Database</b></td>
-      <td style="padding: 6px 8px;">
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" height="18">
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="18">
-      </td>
-    </tr>
-  </table>
+  <code><b>SKILL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TECHNOLOGIES</b></code><br/>
+  <code><b>Languages</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C,&nbsp;C++,&nbsp;Python,&nbsp;JavaScript,&nbsp;Lua,&nbsp;Shell&nbsp;Script</code><br/>
+  <code><b>Frontend</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTML5,&nbsp;CSS3</code><br/>
+  <code><b>Backend</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python,&nbsp;Django,&nbsp;Flask,&nbsp;FastAPI</code><br/>
+  <code><b>Machine&nbsp;Learning</b>&nbsp;&nbsp;PyTorch,&nbsp;TensorFlow</code><br/>
+  <code><b>Data&nbsp;Science</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NumPy,&nbsp;Pandas,&nbsp;Matplotlib</code><br/>
+  <code><b>DevOps</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Docker</code><br/>
+  <code><b>Version&nbsp;Control</b>&nbsp;&nbsp;&nbsp;Git,&nbsp;GitHub</code><br/>
+  <code><b>Database</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SQLite,&nbsp;MySQL</code>
 </blockquote>
 </details>
   <details id="articles">

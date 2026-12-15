@@ -408,3 +408,54 @@
 </td>
 </tr>
 </table>
+
+<hr/>
+
+<details open>
+<summary><b>🧪 Preview das 4 formas de compactação (GitHub-native)</b></summary>
+
+<p><b>1. Tag <code>&lt;sub&gt;</code> dentro da tabela (mantém 4 colunas, fonte ~75%):</b></p>
+<blockquote>
+<table>
+  <tr><th><sub>#</sub></th><th><sub>Backend-Project</sub></th><th><sub>Stack</sub></th><th></th></tr>
+  <tr><td><sub>1</sub></td><td><sub><a href="https://github.com/DaFi-1/nmget">nmget</a></sub></td><td><sub>Flask</sub></td><td><sub>✅</sub></td></tr>
+  <tr><td><sub>2</sub></td><td><sub><a href="https://github.com/DaFi-1/GetMap">GetMap</a></sub></td><td><sub>Python</sub></td><td><sub>✅</sub></td></tr>
+  <tr><td><sub>3</sub></td><td><sub><a href="https://github.com/DaFi-1/DinoBot">DinoBot</a></sub></td><td><sub>Python, SQLite</sub></td><td><sub>✅</sub></td></tr>
+  <tr><td><sub>4</sub></td><td><sub><a href="https://github.com/DaFi-1/sxplug">sxplug</a></sub></td><td><sub>Python</sub></td><td><sub>✅</sub></td></tr>
+</table>
+</blockquote>
+
+<p><b>2. Menos colunas (2 colunas — junta número+nome e stack+status):</b></p>
+<blockquote>
+<table>
+  <tr><th>Backend-Project</th><th>Stack</th></tr>
+  <tr><td>1. <a href="https://github.com/DaFi-1/nmget">nmget</a></td><td>Flask · ✅</td></tr>
+  <tr><td>2. <a href="https://github.com/DaFi-1/GetMap">GetMap</a></td><td>Python · ✅</td></tr>
+  <tr><td>3. <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a></td><td>Python, SQLite · ✅</td></tr>
+  <tr><td>4. <a href="https://github.com/DaFi-1/sxplug">sxplug</a></td><td>Python · ✅</td></tr>
+</table>
+</blockquote>
+
+<p><b>3. Badges com <code>height="18"</code> (para Skills):</b></p>
+<blockquote>
+<table>
+  <tr><th>Skill</th><th>Technologies</th></tr>
+  <tr><td><sub><b>Languages</b></sub></td><td>
+    <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" height="18" />
+    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="18" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="18" />
+    <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" height="18" />
+  </td></tr>
+</table>
+</blockquote>
+
+<p><b>4. Sem <code>&lt;blockquote&gt;</code> interno + <code>&lt;sub&gt;</code> + 2 colunas (máxima compactação):</b></p>
+<table>
+  <tr><th><sub>Backend-Project</sub></th><th><sub>Stack</sub></th></tr>
+  <tr><td><sub>1. <a href="https://github.com/DaFi-1/nmget">nmget</a></sub></td><td><sub>Flask · ✅</sub></td></tr>
+  <tr><td><sub>2. <a href="https://github.com/DaFi-1/GetMap">GetMap</a></sub></td><td><sub>Python · ✅</sub></td></tr>
+  <tr><td><sub>3. <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a></sub></td><td><sub>Python, SQLite · ✅</sub></td></tr>
+  <tr><td><sub>4. <a href="https://github.com/DaFi-1/sxplug">sxplug</a></sub></td><td><sub>Python · ✅</sub></td></tr>
+</table>
+
+</details>

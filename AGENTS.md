@@ -307,6 +307,13 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — polimento técnico (plurais, cabeçalhos, tags HTML e sincronia Docker)
+
+Aplicadas as correções técnicas nos dois documentos:
+1. **README.md:** corrigida a tag cruzada em `<summary>` de `Certifications` (HTML agora 100% balanceado), corrigidos os cabeçalhos copiados (`Framework-Project`, `Cybersecurity-Project`, `GameDev-Project`) e ajustados os plurais (`2 projects`, `5 projects`, `3 projects`).
+2. **index.html:** alinhado `10-Docker-Project` → `10-Docker-Simple-project` nas versões PT e `data-en` da seção 6.
+3. **Validação:** `README.md` e `index.html` com 0 erros de balanceamento no `html.parser`, 86 `data-en` válidos e `node --check` sem erros.
+
 ### 2026-12-15 — remoção do link do currículo, tópico de Inteligência Artificial e inclusão de 7 repositórios
 
 Auditoria dos 53 repositórios públicos no GitHub (`DaFi-1`), reorganização dos repositórios de IA e limpeza do cabeçalho.
@@ -367,8 +374,7 @@ Sessão em que as certificações viraram uma aba completa e o currículo ficou 
 
 ## Pendências conhecidas (não corrigidas)
 
-- `index.html` e `README.md` divergem no nome do projeto Docker (`10-Docker-Project` vs `10-Docker-Simple-project`).
-- `README.md`: summaries com `href="#"`; `id="Social impact"` com espaço; cabeçalhos de tabela copiados (`Ebook-Project` em Social impact, `DevOps-Project` em Framework/Cybersecurity, `FrontEnd-Project` em GameDev); plurais `project` no singular; 27 imagens sem `alt`; bloco comentado `README.md:5-30` com números antigos.
-- `index.html` sem `h1`, sem `<main>`, sem `meta description`, títulos de experiência em `<p class="title">` em vez de `h3`, ícones de link de 14×14 px.
-- `101 projetos` não é derivável do repositório (API do GitHub retorna 42 repositórios públicos).
+- `README.md`: summaries com `href="#"`; `id="Social impact"` com espaço; 27 imagens sem `alt`; bloco comentado `README.md:5-30` com números antigos.
+- `index.html` sem `h1`, sem `<main>`, títulos de experiência em `<p class="title">` em vez de `h3`, ícones de link de 14×14 px.
+- `116 projetos` inclui projetos privados/não listados (API do GitHub retorna 53 repositórios públicos).
 - Nomes dos arquivos com erro de grafação (`cerification-*`) foram mantidos de propósito, a pedido do dono do perfil; só o diretório foi corrigido (`certificarion` → `certification`).

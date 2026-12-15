@@ -307,6 +307,13 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — coluna Preview / Live nos repositórios com mídia ou GitHub Pages
+
+Adicionada a coluna `Preview` nas abas `Backend`, `systems`, `NeoVim` e `Trash` do `README.md`:
+- Links `🖼️ Preview` (`#readme`) para repositórios com screenshots/GIFs (`nmget`, `DinoBot`, `sxplug`, `fiwm`, `tasknvim`, `wallnvim`, `pomonvim`, `centmenu`, `1000-SimpleThemesNvim`, `playnvim`, `youtnvim`).
+- Links `🌐 Live` para repositórios com GitHub Pages publicado (`DaFi-1`, `Trash-1`).
+- HTML validado com 0 erros de balanceamento.
+
 ### 2026-12-15 — polimento técnico (plurais, cabeçalhos, tags HTML e sincronia Docker)
 
 Aplicadas as correções técnicas nos dois documentos:

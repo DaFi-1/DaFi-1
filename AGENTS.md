@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — ajuste de tamanho de `<h6>` para `<h4>` nos tópicos
+
+Aumentado levemente o tamanho dos 22 `<details>` no `README.md` de `<h6>` (`0.85em`) para `<h4>` (`1em`) a pedido do dono. HTML validado com 0 erros.
+
 ### 2026-12-15 — aplicação final da Opção 1 (`<h6><details>`) e unificação de `+10`/`+26`/`+20`
 
 Aplicado o estilo vencedor (`Opção 1`: `<h6><details>...</details></h6>` com `<code><a href="#"><b>Título</b></a>&nbsp;(contagem)</code>`) em todas as 22 abas e subtópicos do `README.md`. Os indicadores `+10` (`Framework`, `Cybersecurity`, `DevOps`), `+26` (`FrontEnd`) e `+20` (`GameDev`) foram integrados dentro dos parênteses no mesmo estilo, removendo os badges verdes separados e o bloco temporário de preview. HTML validado com 0 erros, 33 certificações (`1130h`) e 59 itens catalogados.

@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — preview de alternativas sem tabela no final do README
+
+Substituído o preview de tabelas no final do `README.md` por 4 alternativas sem tabela (`A`: lista numerada com `<code>`, `B`: lista compacta com `<sub>`, `C`: estilo feed 2 linhas, `D`: Skills sem tabela com `height="18"`). HTML validado com 0 erros.
+
 ### 2026-12-15 — preview das 4 formas de compactação nativas do GitHub
 
 Adicionado bloco de preview temporário no final do `README.md` demonstrando as 4 formas suportadas pelo GitHub (`<sub>`, redução para 2 colunas, `height="18"` nos badges e combinação sem `<blockquote>` interno) para escolha do dono. HTML validado com 0 erros.

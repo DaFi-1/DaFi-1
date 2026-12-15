@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — centralização da tabela Info/Details no README
+
+Envolvida a tabela `Info / Details` em `<div align="center">` (removendo `width="100%"`) e posicionada fora do recuo lateral para centralizar no GitHub. HTML validado com 0 erros.
+
 ### 2026-12-15 — tabela de informações movida para cima de Skills
 
 Movida a tabela `Info / Details` do rodapé para cima da aba `Skills` no `README.md` para comparação visual. HTML validado com 0 erros.

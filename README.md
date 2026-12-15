@@ -309,75 +309,37 @@
 <hr/>
 
 <details open>
-<summary><b>🧪 Preview: 10 alternativas e truques de compactação vertical (GitHub-native)</b></summary>
+<summary><b>🧪 Preview: Como expandir usando o estilo da Opção 1 (GitHub-native)</b></summary>
 
-<p><b>1. Linhas diretas em <code>&lt;code&gt;</code> + <code>&lt;br/&gt;</code> (sem &lt;details&gt; — espaço vertical mínimo):</b></p>
+<p><b>Modelo A — Índice compacto (Opção 1) + 1 único bloco expansível logo abaixo:</b></p>
   <code>📁 <a href="#skills"><b>Skills</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(8 areas)</code><br/>
   <code>📁 <a href="#backend"><b>Backend</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(4 projects)</code><br/>
   <code>📁 <a href="#systems"><b>systems</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(3 projects)</code><br/>
   <code>📁 <a href="#neovim"><b>NeoVim</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(12 projects)</code>
-
-<p><b>2. Abas pequenas (1–3 itens) em linha direta + &lt;details&gt; só nas listas grandes:</b></p>
-  <code><a href="https://github.com/DaFi-1" title="Em breve"><b>Framework</b></a>: dflib · <a href="https://github.com/DaFi-1/lattes-html-sanitization"><b>Cybersecurity</b></a>: lattes · <a href="https://github.com/DaFi-1/10-Docker-Simple-project"><b>DevOps</b></a>: Docker</code>
   <details>
-  <summary><code><a href="#"><b>NeoVim</b></a> (12 projects)</code></summary>
+  <summary><code><a href="#"><b>+ Expandir todos os projetos</b></a></code></summary>
+  <blockquote>
+    <code><b>Backend</b>: <a href="https://github.com/DaFi-1/nmget">nmget</a> · <a href="https://github.com/DaFi-1/GetMap">GetMap</a> · <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a> · <a href="https://github.com/DaFi-1/sxplug">sxplug</a></code><br/>
+    <code><b>systems</b>: <a href="https://github.com/DaFi-1/fiwm">fiwm</a> · <a href="https://github.com/DaFi-1/fimenu">fimenu</a> · <a href="https://github.com/DaFi-1/workflowasm">workflowasm</a></code>
+  </blockquote>
   </details>
 
-<p><b>3. Lista <code>&lt;ul&gt;</code> compacta (margem bem menor que &lt;details&gt;):</b></p>
-<ul>
-  <li><code><a href="#backend"><b>Backend</b></a> (4):</code> <a href="https://github.com/DaFi-1/nmget">nmget</a>, <a href="https://github.com/DaFi-1/GetMap">GetMap</a>, <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>, <a href="https://github.com/DaFi-1/sxplug">sxplug</a></li>
-  <li><code><a href="#systems"><b>systems</b></a> (3):</code> <a href="https://github.com/DaFi-1/fiwm">fiwm</a>, <a href="https://github.com/DaFi-1/fimenu">fimenu</a>, <a href="https://github.com/DaFi-1/workflowasm">workflowasm</a></li>
-  <li><code><a href="#testing"><b>Testing</b></a> (1):</code> <a href="https://github.com/DaFi-1/100-Pytest-Projects">100-Pytest-Projects</a></li>
-</ul>
+<p><b>Modelo B — Estilo da Opção 1 dentro de <code>&lt;h6&gt;&lt;details&gt;</code> (cada um expande no lugar):</b></p>
+  <h6><details><summary><code>📁 <a href="#"><b>Skills</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(8 areas)</code></summary><blockquote><code>Languages, Frontend, Backend, ML, Data Science...</code></blockquote></details></h6>
+  <h6><details><summary><code>📁 <a href="#"><b>Backend</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(4 projects)</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/nmget">nmget</a> · Flask ✅</code></blockquote></details></h6>
+  <h6><details><summary><code>📁 <a href="#"><b>systems</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(3 projects)</code></summary><blockquote><code>01 <a href="https://github.com/DaFi-1/fiwm">fiwm</a> · X11 (C) ✅</code></blockquote></details></h6>
 
-<p><b>4. Grade em 2 colunas de &lt;details&gt; (corta a altura pela metade):</b></p>
+<p><b>Modelo C — Grade em 2 colunas de <code>&lt;details&gt;</code> no estilo da Opção 1 (corta a altura pela metade e cada um expande no lugar):</b></p>
 <table>
 <tr>
-  <td><details><summary><code><a href="#"><b>Backend</b></a> (4)</code></summary></details></td>
-  <td><details><summary><code><a href="#"><b>systems</b></a> (3)</code></summary></details></td>
+  <td><details><summary><code>📁 <a href="#"><b>Skills</b></a> (8)</code></summary><blockquote><code>C, C++, Python, Lua...</code></blockquote></details></td>
+  <td><details><summary><code>📁 <a href="#"><b>Backend</b></a> (4)</code></summary><blockquote><code>nmget, GetMap, DinoBot, sxplug</code></blockquote></details></td>
 </tr>
 <tr>
-  <td><details><summary><code><a href="#"><b>FrontEnd</b></a> (2)</code></summary></details></td>
-  <td><details><summary><code><a href="#"><b>GameDev</b></a> (2)</code></summary></details></td>
+  <td><details><summary><code>📁 <a href="#"><b>systems</b></a> (3)</code></summary><blockquote><code>fiwm, fimenu, workflowasm</code></blockquote></details></td>
+  <td><details><summary><code>📁 <a href="#"><b>NeoVim</b></a> (12)</code></summary><blockquote><code>tasknvim, playnvim, youtnvim...</code></blockquote></details></td>
 </tr>
 </table>
-
-<p><b>5. Agrupado em 1 único &lt;details&gt; mestre com sub-linhas coladas:</b></p>
-  <details open>
-  <summary><code><a href="#"><b>All Projects</b></a> (59 cataloged)</code></summary>
-  <blockquote>
-    <code><b>Backend</b>&nbsp;&nbsp;(4)</code> · <a href="https://github.com/DaFi-1/nmget">nmget</a>, <a href="https://github.com/DaFi-1/GetMap">GetMap</a>, <a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>, <a href="https://github.com/DaFi-1/sxplug">sxplug</a><br/>
-    <code><b>systems</b>&nbsp;&nbsp;(3)</code> · <a href="https://github.com/DaFi-1/fiwm">fiwm</a>, <a href="https://github.com/DaFi-1/fimenu">fimenu</a>, <a href="https://github.com/DaFi-1/workflowasm">workflowasm</a><br/>
-    <code><b>FrontEnd</b> (2)</code> · <a href="https://github.com/DaFi-1/100-Html-Css-Js-Project">100-Html-Css-Js-Project</a>, <a href="https://github.com/DaFi-1/DemoBuilderSiteCheck">DemoBuilderSiteCheck</a>
-  </blockquote>
-  </details>
-
-<p><b>6. Menu horizontal rápido em 1 linha (pula para cada seção):</b></p>
-  <code><a href="#skills">Skills</a> · <a href="#articles">Articles</a> · <a href="#ebooks">Ebooks</a> · <a href="#certifications">Certifications</a> · <a href="#backend">Backend</a> · <a href="#systems">Systems</a> · <a href="#neovim">NeoVim</a></code>
-
-<p><b>7. Pills inline por categoria (tudo visível sem clicar, zero margem extra):</b></p>
-  <b>Systems:</b> <code><a href="https://github.com/DaFi-1/fiwm">fiwm</a></code> <code><a href="https://github.com/DaFi-1/fimenu">fimenu</a></code> <code><a href="https://github.com/DaFi-1/workflowasm">workflowasm</a></code><br/>
-  <b>Backend:</b> <code><a href="https://github.com/DaFi-1/nmget">nmget</a></code> <code><a href="https://github.com/DaFi-1/GetMap">GetMap</a></code> <code><a href="https://github.com/DaFi-1/DinoBot">DinoBot</a></code> <code><a href="https://github.com/DaFi-1/sxplug">sxplug</a></code>
-
-<p><b>8. &lt;details&gt; agrupados em 4 blocos principais (ex: Systems &amp; DevOps):</b></p>
-  <details>
-  <summary><code><a href="#"><b>Systems, Framework, Security &amp; DevOps</b></a> (6 projects)</code></summary>
-  <blockquote>
-    <code>01 <a href="https://github.com/DaFi-1/fiwm">fiwm</a></code><br/>
-    <code>02 <a href="https://github.com/DaFi-1/workflowasm">workflowasm</a></code><br/>
-    <code>03 <a href="https://github.com/DaFi-1/lattes-html-sanitization">lattes-html-sanitization</a></code>
-  </blockquote>
-  </details>
-
-<p><b>9. Lista compacta com <code>&lt;sub&gt;</code> + árvore <code>├─</code> (zero gap entre itens):</b></p>
-  <sub><code>├─ <a href="#backend"><b>Backend</b></a> (4)</code></sub><br/>
-  <sub><code>├─ <a href="#systems"><b>systems</b></a> (3)</code></sub><br/>
-  <sub><code>└─ <a href="#neovim"><b>NeoVim</b></a> (12)</code></sub>
-
-<p><b>10. &lt;details&gt; dentro de <code>&lt;h6&gt;</code> (testa se reduz a margem no GitHub):</b></p>
-  <h6><details><summary><code><a href="#"><b>Backend</b></a> (4)</code></summary></details></h6>
-  <h6><details><summary><code><a href="#"><b>systems</b></a> (3)</code></summary></details></h6>
-  <h6><details><summary><code><a href="#"><b>NeoVim</b></a> (12)</code></summary></details></h6>
 
 </details>
 

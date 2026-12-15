@@ -29,7 +29,7 @@
 </table>
  -->
  
-<h3 id="project-overview">📁 Projects Overview - 109 | 🎓 Certifications - 33 - 1130h | 📄 <a href="https://dafi-1.github.io/DaFi-1/">Currículo</a></h3>
+<h3 id="project-overview">📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h</h3>
 
 <div style="margin-left: 1.5em;">
 
@@ -108,7 +108,7 @@
 
   
   <details id="ebooks">
-  <summary><a href="#">Ebooks</a> <span style="font-size:12px; color:#666;">(9 projects)</span></summary>
+  <summary><a href="#">Ebooks</a> <span style="font-size:12px; color:#666;">(10 projects)</span></summary>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Ebook-Project</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -121,6 +121,7 @@
   <tr><td style="padding:2px 4px;">7</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/Ebook-Express-es-Regulares-Uma-abordagem-divertida">Ebook-Expressoes-Regulares-Uma-abordagem-divertida</a></td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">8</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/Ebook-Python-Para-Desenvovedores">Ebook-Python-Para-Desenvovedores</a></td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">9</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/Ebook-A-Origem-Das-Especies">Ebook-A-Origem-Das-Especies</a></td><td style="padding:2px 4px;">✅</td></tr>
+  <tr><td style="padding:2px 4px;">10</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/Ebook-Linguagem-Assembly-Introdu-o-ao-padr-o-Intel-8086-">Ebook-Linguagem-Assembly-Introdu-o-ao-padr-o-Intel-8086-</a></td><td style="padding:2px 4px;">❌</td></tr>
 
 
 
@@ -227,11 +228,14 @@
   </details>
 
   <details id="backend">
-  <summary><a href="#">Backend</a> <span style="font-size:12px; color:#666;">(1 project)</span></summary>
+  <summary><a href="#">Backend</a> <span style="font-size:12px; color:#666;">(4 projects)</span></summary>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Backend-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/nmget">nmget</a></td><td style="padding:2px 4px;">Flask</td><td style="padding:2px 4px;">✅</td></tr>
+  <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/GetMap">GetMap</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
+  <tr><td style="padding:2px 4px;">3</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/DinoBot">DinoBot</a></td><td style="padding:2px 4px;">Python, SQLite</td><td style="padding:2px 4px;">✅</td></tr>
+  <tr><td style="padding:2px 4px;">4</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/sxplug">sxplug</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
 
   </table>
   </details>
@@ -239,12 +243,13 @@
 
    
   <details id="systems">
-  <summary><a href="#">systems</a> <span style="font-size:12px; color:#666;">(2 project)</span></summary>
+  <summary><a href="#">systems</a> <span style="font-size:12px; color:#666;">(3 projects)</span></summary>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Systems-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
   <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/fiwm">fiwm</a></td><td style="padding:2px 4px;">X11 (C)</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/fimenu">fimenu</a></td><td style="padding:2px 4px;">X11 (C)</td><td style="padding:2px 4px;">✅</td></tr>
+  <tr><td style="padding:2px 4px;">3</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/workflowasm">workflowasm</a></td><td style="padding:2px 4px;">x86_64 Assembly</td><td style="padding:2px 4px;">✅</td></tr>
   </table>
   </details>
 
@@ -276,16 +281,42 @@
 
 
 
-  <details id="deeplearning">
-  <summary><a href="#">Deep Learning</a> <span style="font-size:12px; color:#666;">(4 project)</span></summary>
+  <details id="artificial-intelligence">
+  <summary><a href="#">Artificial Intelligence</a> <span style="font-size:12px; color:#666;">(4 projects)</span></summary>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
-  <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
-  <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DeepLearning-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
-  <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronGuide">PerceptronGuide</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
-     <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/DeepLearningRoadmap">DeepLearningRoadmap</a></td><td style="padding:2px 4px;">—</td><td style="padding:2px 4px;">✅</td></tr>
-  <tr><td style="padding:2px 4px;">3</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronWithIntercept">PerceptronWithIntercept</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
-  <tr><td style="padding:2px 4px;">4</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PyTorch-Document-Learning">PyTorch-Document-Learning</a></td><td style="padding:2px 4px;">PyTorch</td><td style="padding:2px 4px;">✅</td></tr>
-  </table>
+  <div style="margin-left: 1.5em;">
+    <details id="ai-supervised">
+    <summary><a href="#">Supervised Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
+    <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
+    <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+    <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronGuide">PerceptronGuide</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
+    <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PerceptronWithIntercept">PerceptronWithIntercept</a></td><td style="padding:2px 4px;">Python</td><td style="padding:2px 4px;">✅</td></tr>
+    </table>
+    </details>
+
+    <details id="ai-unsupervised">
+    <summary><a href="#">Unsupervised Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
+    <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
+    <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+    </table>
+    </details>
+
+    <details id="ai-reinforcement">
+    <summary><a href="#">Reinforcement Learning</a> <span style="font-size:12px; color:#666;">(0 projects)</span></summary>
+    <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
+    <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">AI-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+    </table>
+    </details>
+
+    <details id="deeplearning">
+    <summary><a href="#">Deep Learning</a> <span style="font-size:12px; color:#666;">(2 projects)</span></summary>
+    <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
+    <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">DeepLearning-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
+    <tr><td style="padding:2px 4px;">1</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/DeepLearningRoadmap">DeepLearningRoadmap</a></td><td style="padding:2px 4px;">—</td><td style="padding:2px 4px;">✅</td></tr>
+    <tr><td style="padding:2px 4px;">2</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/PyTorch-Document-Learning">PyTorch-Document-Learning</a></td><td style="padding:2px 4px;">PyTorch</td><td style="padding:2px 4px;">✅</td></tr>
+    </table>
+    </details>
+  </div>
   </details>
 
 
@@ -300,7 +331,7 @@
   </details>
 
   <details id="neovim">
-  <summary><a href="#">NeoVim</a> <span style="font-size:12px; color:#666;">(10 project)</span></summary>
+  <summary><a href="#">NeoVim</a> <span style="font-size:12px; color:#666;">(12 projects)</span></summary>
   <p style="font-size: 11px; color: #666; margin: 4px 0 8px 0;">✅ Completed | ❌ In Development</p>
   <table width="100%" style="border-collapse: collapse; font-size: 13px; line-height: 1.1;">
   <tr><th style="padding:2px 4px; width:36px;">#</th><th style="padding:2px 4px;">Other-Project</th><th style="padding:2px 4px;">Stack</th><th style="padding:2px 4px; width:110px;"></th></tr>
@@ -314,6 +345,8 @@
   <tr><td style="padding:2px 4px;">8</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/centmenu">centmenu</a></td><td style="padding:2px 4px;">Neovim (Lua)</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">9</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/blinkcpt">blinkcpt</a></td><td style="padding:2px 4px;">Neovim (Lua)</td><td style="padding:2px 4px;">✅</td></tr>
   <tr><td style="padding:2px 4px;">10</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/1000-SimpleThemesNvim">1000-SimpleThemesNvim</a></td><td style="padding:2px 4px;">Neovim (Lua)</td><td style="padding:2px 4px;">✅</td></tr>
+  <tr><td style="padding:2px 4px;">11</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/playnvim">playnvim</a></td><td style="padding:2px 4px;">Neovim (Lua)</td><td style="padding:2px 4px;">✅</td></tr>
+  <tr><td style="padding:2px 4px;">12</td><td style="padding:2px 4px;"><a href="https://github.com/DaFi-1/youtnvim">youtnvim</a></td><td style="padding:2px 4px;">Neovim (Lua)</td><td style="padding:2px 4px;">✅</td></tr>
   </table>
   </details>
 

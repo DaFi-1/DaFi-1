@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — compactação e largura fixa da coluna direita (630px / 250px)
+
+Definidas larguras em pixels (`630` / `250`) nas colunas da tabela externa do `README.md`, encurtados os itens dos cards da direita com quebra de linha (`<br/>`) e ajustada a imagem do `ghstats.dev` para `width="230"` para impedir que a coluna direita se expanda no GitHub. HTML validado com 0 erros.
+
 ### 2026-12-15 — ajuste de largura das colunas (70% / 30%)
 
 Ajustada a proporção do layout em duas colunas do `README.md` de `60% / 40%` para `70% / 30%`, reduzindo a largura da coluna direita a pedido do dono. HTML validado com 0 erros.

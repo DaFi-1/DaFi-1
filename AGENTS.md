@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — subtítulos de ano integrados ao cabeçalho `COURSE` em Certifications
+
+Integrados `2023 - 18 certifications - 653h` e `2024 - 15 certifications - 477h` diretamente nos cabeçalhos `COURSE - 2023 - 18 certifications - 653h` e `COURSE - 2024 - 15 certifications - 477h` dentro de `<code>` na aba `Certifications` do `README.md`, mantendo o alinhamento da coluna `HOURS`. HTML validado com 0 erros e 33 certificações (`1130h`).
+
 ### 2026-12-15 — remoção da coluna Year em Certifications
 
 Removida a coluna `YEAR` das 33 linhas de certificação (2023 e 2024) no `README.md`, já que os subtítulos de cada bloco já indicam o ano (`2023 - 18 certifications - 653h` e `2024 - 15 certifications - 477h`). HTML validado com 0 erros e 33 certificações (`1130h`).

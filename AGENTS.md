@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — cards de Stats, Top Languages, Tech Stack e Current Focus na coluna direita
+
+Adicionados os cards da coluna direita do `README.md` baseados no mockup do dono: `📊 GitHub Stats` e `💻 Top Languages` (dinâmicos via `github-readme-stats.vercel.app`, `width="230"`), `🛠️ Tech Stack & Tools` (badges escuros `flat-square` com logos reais) e `🎯 Current Focus` (sem e-mail/contato, conforme pedido anterior). HTML validado com 0 erros.
+
 ### 2026-12-15 — adição do card Featured Projects na coluna direita
 
 Adicionado o card `⚡ Featured Projects` na coluna direita do `README.md` (abaixo de `🚀 Quick Highlights`) com links diretos e alinhados em `<code>` para `workflowasm`, `fiwm`, `tasknvim`, `DinoBot` e `nmget`. HTML validado com 0 erros.

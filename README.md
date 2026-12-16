@@ -290,7 +290,7 @@
 </td>
 <td width="250" valign="top">
 <table width="100%">
-<tr><th align="left">⚡ Featured Projects</th></tr>
+<tr><th align="left">📌 Pinned Projects</th></tr>
 <tr><td>
 <code><a href="https://github.com/DaFi-1/workflowasm">workflowasm</a>&nbsp;·&nbsp;x86_64</code><br/>
 <code><a href="https://github.com/DaFi-1/fiwm">fiwm</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;X11 (C)</code><br/>

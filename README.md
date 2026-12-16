@@ -305,6 +305,14 @@
 <code><a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Backend&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
 </td></tr>
 </table>
+<table width="100%">
+<tr><th align="left">📝 Recent Posts</th></tr>
+<tr><td>
+<code>Building a WM in C&nbsp;&nbsp;&nbsp;·&nbsp;Dec 2026</code><br/>
+<code>x86-64 Assembly CI&nbsp;&nbsp;&nbsp;·&nbsp;Nov 2026</code><br/>
+<code>PyTorch Low-Level&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Oct 2026</code>
+</td></tr>
+</table>
 </td>
 </tr>
 </table>

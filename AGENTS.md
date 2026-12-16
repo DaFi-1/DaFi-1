@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — adição do card Socials na coluna direita
+
+Adicionado o card `🔗 Socials` na coluna direita do `README.md` com ícones escuros (`flat-square`, `height="20"`) para YouTube, Instagram, Facebook, X e LinkedIn (com URLs base aguardando os perfis reais do dono). HTML validado com 0 erros.
+
 ### 2026-12-15 — substituição dos dois últimos cards por GitHub Streak
 
 Substituídos `🛠️ Tech Stack & Tools` e `🎯 Current Focus` na coluna direita do `README.md` pelo card dinâmico `🔥 GitHub Streak` (`streak-stats.demolab.com`, `width="230"`). HTML validado com 0 erros.

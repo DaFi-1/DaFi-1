@@ -305,12 +305,6 @@
 <code><a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Backend&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
 </td></tr>
 </table>
-<table width="100%">
-<tr><th align="left">📊 GitHub Metrics</th></tr>
-<tr><td>
-<img src="github-metrics.svg" width="230" alt="GitHub Metrics"/>
-</td></tr>
-</table>
 </td>
 </tr>
 </table>

@@ -299,33 +299,6 @@
 <code><a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Backend&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
 </td></tr>
 </table>
-<table width="100%">
-<tr><th align="left">📊 GitHub Stats</th></tr>
-<tr><td>
-<img src="https://github-readme-stats.vercel.app/api?username=DaFi-1&amp;show_icons=true&amp;hide_rank=true&amp;theme=transparent&amp;hide_border=true" width="230" alt="GitHub Stats" />
-</td></tr>
-</table>
-<table width="100%">
-<tr><th align="left">💻 Top Languages</th></tr>
-<tr><td>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaFi-1&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" width="230" alt="Top Languages" />
-</td></tr>
-</table>
-<table width="100%">
-<tr><th align="left">🔥 GitHub Streak</th></tr>
-<tr><td>
-<img src="https://streak-stats.demolab.com/?user=DaFi-1&amp;theme=transparent&amp;hide_border=true" width="230" alt="GitHub Streak" />
-</td></tr>
-</table>
-<table width="100%">
-<tr><th align="left">🤝 Orgs &amp; Impact</th></tr>
-<tr><td>
-<code><b>NGOs&nbsp;(BR)</b>&nbsp;·&nbsp;5&nbsp;Sites,&nbsp;3&nbsp;Apps&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
-<code><b>CNPq</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Security&nbsp;Report&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
-<code><b>IFPB</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;projects&nbsp;(fork)&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
-<code><b>Neovim</b>&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;12&nbsp;Lua&nbsp;Plugins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
-</td></tr>
-</table>
 </td>
 </tr>
 </table>

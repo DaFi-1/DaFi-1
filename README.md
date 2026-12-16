@@ -308,7 +308,7 @@
 <table width="100%">
 <tr><th align="left">📝 Recent Posts</th></tr>
 <tr><td>
-<img src="https://raw.githubusercontent.com/lowlighter/metrics/master/source/plugins/posts/examples.svg" width="230" alt="Recent Posts"/>
+<img src="https://raw.githubusercontent.com/lowlighter/metrics/examples/metrics.classic.svg" width="230" alt="Recent Posts"/>
 </td></tr>
 </table>
 </td>

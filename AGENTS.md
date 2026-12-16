@@ -612,6 +612,7 @@ Sessão em que as certificações viraram uma aba completa e o currículo ficou 
 8. **Análise das ONGs** (commit `83aff60`): os 9 itens da seção 4 foram comparados com a aba Social impact do README (mesma ordem, mesmo `href`, mesmo status). Confirmado com `curl` que `ongfpd` e `ongcq` davam 404; corrigidos para `onfpd` e `onfcq` na URL **e** no rótulo, no PT e no `data-en`, nos dois arquivos.
 9. **Ajuste do dono no README** (commit `a842531`): imagem de capa comentada, `44 Catalogued Projects` removido do cabeçalho de contadores e `<summary>` de Certifications com o rótulo dentro de `<a href="#">`. O cabeçalho passou a ser `📁 Projects Overview - 101 | | 🎓 Certifications - 33 - 1130h | 📄 Currículo` — os **44 catalogados continuam valendo** como a soma dos contadores das 15 abas de projetos, só não aparecem mais no cabeçalho.
    - **Pendente de decisão:** nesse mesmo ajuste o `<summary>` ficou com as tags cruzadas (`<a>` fechando dentro do `<span>`), o que o `html.parser` acusa como HTML desbalanceado. O dono pediu para deixar como está; o validador continua reportando o problema. O conserto é fechar a tag na ordem: `<summary><a href="#">Certifications</a> <span ...>(33 certifications - 1130h)</span></summary>`.
+10. **Tópico `Agent Skills` no README** (2026-12-15): adicionado `<details id="agent-skills">` (`(0 projects)`) acima de `DevOps` na primeira coluna, seguindo o padrão `<h6><details>` / `<code>` para futuros repositórios de skills específicas.
 
 ## Pendências conhecidas (não corrigidas)
 

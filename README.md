@@ -328,11 +328,11 @@
 <tr><th align="left">🛠️ Tech Stack &amp; Tools</th></tr>
 <tr><td>
 <img src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&amp;logo=pytorch&amp;logoColor=EE4C2C" height="20" alt="PyTorch" />
-<img src="https://img.shields.io/badge/TensorFlow-161b22?style=flat-square&amp;logo=tensorflow&amp;logoColor=FF6F00" height="20" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/TensorFlow-161b22?style=flat-square&amp;logo=tensorflow&amp;logoColor=FF6F00" height="20" alt="TensorFlow" /><br/>
 <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&amp;logo=docker&amp;logoColor=2496ED" height="20" alt="Docker" />
-<img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" height="20" alt="Linux" />
+<img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" height="20" alt="Linux" /><br/>
 <img src="https://img.shields.io/badge/Neovim-161b22?style=flat-square&amp;logo=neovim&amp;logoColor=57A143" height="20" alt="Neovim" />
-<img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&amp;logo=sqlite&amp;logoColor=003B57" height="20" alt="SQLite" />
+<img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&amp;logo=sqlite&amp;logoColor=003B57" height="20" alt="SQLite" /><br/>
 <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&amp;logo=git&amp;logoColor=F05032" height="20" alt="Git" />
 <img src="https://img.shields.io/badge/Bash-161b22?style=flat-square&amp;logo=gnubash&amp;logoColor=4EAA25" height="20" alt="Bash" />
 <img src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&amp;logo=numpy&amp;logoColor=013243" height="20" alt="NumPy" />

@@ -148,6 +148,12 @@
   <p style="font-size: 11px; color: #666; margin: 8px 0 0 0;">✅ Completed | ❌ In Development</p>
   </blockquote>
   </details></h6>
+  <h6><details id="agent-skills">
+  <summary><code><a href="#"><b>Agent Skills</b></a>&nbsp;(0 projects)</code></summary>
+  <blockquote>
+  <code>Em breve...</code>
+  </blockquote>
+  </details></h6>
   <h6><details id="devops">
   <summary><code><a href="#"><b>DevOps</b></a>&nbsp;(1 project · +10)</code></summary>
   <blockquote>

@@ -308,9 +308,7 @@
 <table width="100%">
 <tr><th align="left">📝 Recent Posts</th></tr>
 <tr><td>
-<code>Building a WM in C&nbsp;&nbsp;&nbsp;·&nbsp;Dec 2026</code><br/>
-<code>x86-64 Assembly CI&nbsp;&nbsp;&nbsp;·&nbsp;Nov 2026</code><br/>
-<code>PyTorch Low-Level&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Oct 2026</code>
+<img src="https://raw.githubusercontent.com/lowlighter/metrics/master/source/plugins/posts/examples.svg" width="230" alt="Recent Posts"/>
 </td></tr>
 </table>
 </td>

@@ -292,11 +292,11 @@
 <table width="100%">
 <tr><th align="left">📌 Pinned Projects</th></tr>
 <tr><td>
-<code><a href="https://github.com/DaFi-1/workflowasm">workflowasm</a>&nbsp;·&nbsp;x86_64&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
-<code><a href="https://github.com/DaFi-1/fiwm">fiwm</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;X11&nbsp;(C)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
-<code><a href="https://github.com/DaFi-1/tasknvim">tasknvim</a>&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Neovim&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
-<code><a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
-<code><a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
+<code><a href="https://github.com/DaFi-1/workflowasm">workflowasm</a>&nbsp;·&nbsp;x86_64&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
+<code><a href="https://github.com/DaFi-1/fiwm">fiwm</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;X11&nbsp;(C)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
+<code><a href="https://github.com/DaFi-1/tasknvim">tasknvim</a>&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Neovim&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
+<code><a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
+<code><a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
 </td></tr>
 </table>
 <table width="100%">
@@ -320,10 +320,10 @@
 <table width="100%">
 <tr><th align="left">🤝 Orgs &amp; Impact</th></tr>
 <tr><td>
-<code><b>NGOs&nbsp;(BR)</b>&nbsp;·&nbsp;5&nbsp;Sites,&nbsp;3&nbsp;Apps&nbsp;</code><br/>
-<code><b>CNPq</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Security&nbsp;Report&nbsp;</code><br/>
-<code><b>IFPB</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;projects&nbsp;(fork)&nbsp;</code><br/>
-<code><b>Neovim</b>&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;12&nbsp;Lua&nbsp;Plugins&nbsp;&nbsp;</code>
+<code><b>NGOs&nbsp;(BR)</b>&nbsp;·&nbsp;5&nbsp;Sites,&nbsp;3&nbsp;Apps&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
+<code><b>CNPq</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;Security&nbsp;Report&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
+<code><b>IFPB</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;projects&nbsp;(fork)&nbsp;&nbsp;&nbsp;&nbsp;</code><br/>
+<code><b>Neovim</b>&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;12&nbsp;Lua&nbsp;Plugins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
 </td></tr>
 </table>
 </td>

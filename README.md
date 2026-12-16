@@ -306,9 +306,9 @@
 </td></tr>
 </table>
 <table width="100%">
-<tr><th align="left">📝 Recent Posts</th></tr>
+<tr><th align="left">📊 GitHub Metrics</th></tr>
 <tr><td>
-<img src="https://raw.githubusercontent.com/lowlighter/metrics/examples/metrics.classic.svg" width="230" alt="Recent Posts"/>
+<img src="github-metrics.svg" width="230" alt="GitHub Metrics"/>
 </td></tr>
 </table>
 </td>

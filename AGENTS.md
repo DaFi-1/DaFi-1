@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — ajuste de largura da seção 2024 em Certifications para não quebrar linha
+
+Reduzido em 2 espaços o preenchimento horizontal da tabela de `2024` em `Certifications` no `README.md` (de 71 para 69 colunas, igualando/ficando abaixo da largura de `2023`) para evitar quebra de linha na coluna esquerda. HTML validado com 0 erros.
+
 ### 2026-12-15 — remoção da palavra `COURSE` nos cabeçalhos de Certifications
 
 Removido o prefixo `COURSE - ` dos cabeçalhos de 2023 e 2024 em `Certifications` no `README.md`, deixando apenas `2023 - 18 certifications - 653h` e `2024 - 15 certifications - 477h` com a coluna `HOURS` alinhada. HTML validado com 0 erros.

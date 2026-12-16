@@ -290,17 +290,6 @@
 </td>
 <td width="250" valign="top">
 <table width="100%">
-<tr><th align="left">🚀 Quick Highlights</th></tr>
-<tr><td>
-<ul>
-  <li>116 Active Projects</li>
-  <li>33 Certifications (1130h)</li>
-  <li>AI &amp; Deep Learning</li>
-  <li>Linux &amp; Low-Level</li>
-</ul>
-</td></tr>
-</table>
-<table width="100%">
 <tr><th align="left">⚡ Featured Projects</th></tr>
 <tr><td>
 <code><a href="https://github.com/DaFi-1/workflowasm">workflowasm</a>&nbsp;·&nbsp;x86_64</code><br/>

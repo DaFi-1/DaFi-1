@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — cabeçalhos `TOTAL: 653h` / `477h` e alinhamento uniforme em 69 colunas
+
+Atualizados os cabeçalhos de `Certifications` no `README.md` para `2023 - 18 certifications - TOTAL: 653h` e `2024 - 15 certifications - TOTAL: 477h`, alinhando cabeçalhos e todas as 33 linhas de cursos na mesma largura total (69 colunas, com as horas alinhadas à direita). HTML validado com 0 erros.
+
 ### 2026-12-15 — ajuste de largura da seção 2024 em Certifications para não quebrar linha
 
 Reduzido em 2 espaços o preenchimento horizontal da tabela de `2024` em `Certifications` no `README.md` (de 71 para 69 colunas, igualando/ficando abaixo da largura de `2023`) para evitar quebra de linha na coluna esquerda. HTML validado com 0 erros.

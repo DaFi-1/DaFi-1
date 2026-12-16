@@ -79,7 +79,7 @@
     <h6><details id="certifications">
   <summary><code><a href="#"><b>Certifications</b></a>&nbsp;(33 certifications - 1130h)</code></summary>
   <blockquote>
-  <code><b>COURSE&nbsp;-&nbsp;2023&nbsp;-&nbsp;18&nbsp;certifications&nbsp;-&nbsp;653h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HOURS</b></code><br/>
+  <code><b>2023&nbsp;-&nbsp;18&nbsp;certifications&nbsp;-&nbsp;653h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HOURS</b></code><br/>
   <code><a href="certification/2023/cerification-13-131h-(2023).jpg" title="Abrir certificado">Python 3 Course: From Beginner to Advanced (with real projects)</a>&nbsp;&nbsp;131h</code><br/>
   <code><a href="certification/2023/cerification-16-116h-(2023).jpg" title="Abrir certificado">Complete Web Development - 20 courses + 20 projects</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;116h</code><br/>
   <code><a href="certification/2023/cerification-15-89h-(2023).jpg" title="Abrir certificado">Web Frontend Fundamentals: HTML, CSS and JS + 10 Projects</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;89h</code><br/>
@@ -98,7 +98,7 @@
   <code><a href="certification/2023/cerification-2-7h-(2023).jpg" title="Abrir certificado">Data Wrangling and Analysis with Python and Pandas</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7h</code><br/>
   <code><a href="certification/2023/cerification-12-6h-(2023).jpg" title="Abrir certificado">Object-Oriented Programming with Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6h</code><br/>
   <code><a href="certification/2023/cerification-14-6h-(2023).jpg" title="Abrir certificado">Reinforcement Learning with Deep Learning, PyTorch and Python</a>&nbsp;&nbsp;&nbsp;&nbsp;6h</code><br/><br/>
-  <code><b>COURSE&nbsp;-&nbsp;2024&nbsp;-&nbsp;15&nbsp;certifications&nbsp;-&nbsp;477h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HOURS</b></code><br/>
+  <code><b>2024&nbsp;-&nbsp;15&nbsp;certifications&nbsp;-&nbsp;477h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HOURS</b></code><br/>
   <code><a href="certification/2024/cerification-7-108h-(2024).jpg" title="Abrir certificado">Learn Everything About Linux! Complete and Updated v2024!</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;108h</code><br/>
   <code><a href="certification/2024/cerification-13-80h-(2024).jpg" title="Abrir certificado">Django Web Framework and Django REST Framework (DRF) Course</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;80h</code><br/>
   <code><a href="certification/2024/cerification-3-42h-(2024).jpg" title="Abrir certificado">Machine Learning and Data Science with Python from A to Z</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;42h</code><br/>

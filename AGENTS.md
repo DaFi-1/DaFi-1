@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — remoção de Quick Highlights (Featured Projects em primeiro na direita)
+
+Removido o card `🚀 Quick Highlights` da coluna direita do `README.md`, deixando `⚡ Featured Projects` como o primeiro card no topo da coluna direita. HTML validado com 0 erros.
+
 ### 2026-12-15 — cabeçalhos `TOTAL: 653h` / `477h` e alinhamento uniforme em 69 colunas
 
 Atualizados os cabeçalhos de `Certifications` no `README.md` para `2023 - 18 certifications - TOTAL: 653h` e `2024 - 15 certifications - TOTAL: 477h`, alinhando cabeçalhos e todas as 33 linhas de cursos na mesma largura total (69 colunas, com as horas alinhadas à direita). HTML validado com 0 erros.

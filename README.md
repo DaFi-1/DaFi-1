@@ -302,7 +302,7 @@
 <table width="100%">
 <tr><th align="left">📊 GitHub Stats</th></tr>
 <tr><td>
-<img src="https://github-readme-stats.vercel.app/api?username=DaFi-1&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" width="230" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=DaFi-1&amp;show_icons=true&amp;hide_rank=true&amp;theme=transparent&amp;hide_border=true" width="230" alt="GitHub Stats" />
 </td></tr>
 </table>
 <table width="100%">

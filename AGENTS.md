@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — ocultação do círculo de rank em GitHub Stats
+
+Adicionado `&hide_rank=true` na URL do card `📊 GitHub Stats` no `README.md` para exibir apenas as estatísticas sem o círculo de rank. HTML validado com 0 erros.
+
 ### 2026-12-15 — remoção de Quick Highlights (Featured Projects em primeiro na direita)
 
 Removido o card `🚀 Quick Highlights` da coluna direita do `README.md`, deixando `⚡ Featured Projects` como o primeiro card no topo da coluna direita. HTML validado com 0 erros.

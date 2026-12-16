@@ -317,6 +317,16 @@
 <img src="https://streak-stats.demolab.com/?user=DaFi-1&amp;theme=transparent&amp;hide_border=true" width="230" alt="GitHub Streak" />
 </td></tr>
 </table>
+<table width="100%">
+<tr><th align="left">🔗 Socials</th></tr>
+<tr><td>
+<a href="https://youtube.com"><img src="https://img.shields.io/badge/YouTube-161b22?style=flat-square&amp;logo=youtube&amp;logoColor=FF0000" height="20" alt="YouTube" /></a>
+<a href="https://instagram.com"><img src="https://img.shields.io/badge/Instagram-161b22?style=flat-square&amp;logo=instagram&amp;logoColor=E4405F" height="20" alt="Instagram" /></a><br/>
+<a href="https://facebook.com"><img src="https://img.shields.io/badge/Facebook-161b22?style=flat-square&amp;logo=facebook&amp;logoColor=1877F2" height="20" alt="Facebook" /></a>
+<a href="https://x.com"><img src="https://img.shields.io/badge/X-161b22?style=flat-square&amp;logo=x&amp;logoColor=white" height="20" alt="X" /></a>
+<a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&amp;logo=linkedin&amp;logoColor=0A66C2" height="20" alt="LinkedIn" /></a>
+</td></tr>
+</table>
 </td>
 </tr>
 </table>

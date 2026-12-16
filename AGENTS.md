@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — substituição dos dois últimos cards por GitHub Streak
+
+Substituídos `🛠️ Tech Stack & Tools` e `🎯 Current Focus` na coluna direita do `README.md` pelo card dinâmico `🔥 GitHub Streak` (`streak-stats.demolab.com`, `width="230"`). HTML validado com 0 erros.
+
 ### 2026-12-15 — renomeação de Featured Projects para Pinned Projects
 
 Renomeado o título do card `⚡ Featured Projects` para `📌 Pinned Projects` na coluna direita do `README.md`. HTML validado com 0 erros.

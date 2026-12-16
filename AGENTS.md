@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2026-12-15 — renomeação de Featured Projects para Pinned Projects
+
+Renomeado o título do card `⚡ Featured Projects` para `📌 Pinned Projects` na coluna direita do `README.md`. HTML validado com 0 erros.
+
 ### 2026-12-15 — ocultação do círculo de rank em GitHub Stats
 
 Adicionado `&hide_rank=true` na URL do card `📊 GitHub Stats` no `README.md` para exibir apenas as estatísticas sem o círculo de rank. HTML validado com 0 erros.

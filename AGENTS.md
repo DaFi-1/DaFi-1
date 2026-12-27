@@ -614,10 +614,11 @@ Sessão em que as certificações viraram uma aba completa e o currículo ficou 
    - **Pendente de decisão:** nesse mesmo ajuste o `<summary>` ficou com as tags cruzadas (`<a>` fechando dentro do `<span>`), o que o `html.parser` acusa como HTML desbalanceado. O dono pediu para deixar como está; o validador continua reportando o problema. O conserto é fechar a tag na ordem: `<summary><a href="#">Certifications</a> <span ...>(33 certifications - 1130h)</span></summary>`.
 10. **Tópico `Agent Skills` no README** (2026-12-15): adicionado `<details id="agent-skills">` (`(0 projects)`) acima de `DevOps` na primeira coluna, seguindo o padrão `<h6><details>` / `<code>` para futuros repositórios de skills específicas.
 11. **Segunda coluna mantida apenas com `📌 Pinned Projects`** (2026-12-15): removidos o card `📊 GitHub Metrics` do `README.md` e o workflow `.github/workflows/metrics.yml` após testes, mantendo apenas `📌 Pinned Projects` na segunda coluna.
+12. **Card `🌱 Open Source Support` na segunda coluna** (2026-12-27): adicionado `<table width="100%">` abaixo de `📌 Pinned Projects` no `README.md` listando os 4 projetos apoiados (`Neovim`, `SimpleX Chat`, `ArtCraft` em `storytold/artcraft`, e `Anki`), sem coluna de categoria e com padding `&nbsp;` para 31 caracteres monoespaçados igualando a largura de `📌 Pinned Projects`.
 
 ## Pendências conhecidas (não corrigidas)
 
-- `README.md`: summaries com `href="#"`; `id="Social impact"` com espaço; 27 imagens sem `alt`; bloco comentado `README.md:5-30` com números antigos.
+- `README.md`: summaries com `href="#"`; `id="Social impact"` com espaço; 27 imagens sem `alt`.
 - `index.html` sem `h1`, sem `<main>`, títulos de experiência em `<p class="title">` em vez de `h3`, ícones de link de 14×14 px.
 - `116 projetos` inclui projetos privados/não listados (API do GitHub retorna 53 repositórios públicos).
 - Nomes dos arquivos com erro de grafação (`cerification-*`) foram mantidos de propósito, a pedido do dono do perfil; só o diretório foi corrigido (`certificarion` → `certification`).

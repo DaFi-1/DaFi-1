@@ -307,6 +307,10 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 
 ## Histórico do trabalho
 
+### 2027-01-01 — nota de 2025 (trabalho freelance) na aba Certifications
+
+Adicionado o bloco `2025 - 0 certifications - TOTAL: 0h` entre `2024` e `2026` na aba `Certifications` do `README.md` com a nota `"Dedicated to freelance work and applying my skills."`. HTML validado com 0 erros e 37 certificações (`1367h`) mantidas.
+
 ### 2027-01-01 — inclusão de 4 certificações de 2026
 
 Adicionadas 4 certificações da Udemy (ano `2026`, `237h` no total) em `certification/2026/` e na aba `Certifications` do `README.md`:

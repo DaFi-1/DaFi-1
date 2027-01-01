@@ -304,3 +304,11 @@
 </tr>
 </table>
 
+---
+<sub><b>Teste de tooltip (temporário):</b>
+<abbr title="Balão via &lt;abbr&gt; sem link">hover abbr</abbr> ·
+<a href="#" title="Balão via &lt;a title=...&gt;">hover link #</a> ·
+[hover markdown](# "Balão via Markdown") ·
+<span title="Balão via &lt;span&gt;">hover span</span>
+</sub>
+

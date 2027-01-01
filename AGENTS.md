@@ -12,7 +12,7 @@ Trabalhar a **vitrine pessoal** do dono do perfil: `README.md` (portfólio no Gi
 
 1. `git status`, `git diff`, `git log --oneline -10` — o dono pode ter editado no meio da sessão (ver "Separar mudanças misturadas").
 2. Ler o trecho alvo nos **dois** arquivos (`README.md` e `index.html`): quase toda informação existe nos dois lados.
-3. Conferir os números vigentes: `120` projetos, `63` catalogados, `33` certificações, `1130h` (653h + 477h), `86` elementos com `data-en`.
+3. Conferir os números vigentes: `120` projetos, `63` catalogados, `37` certificações, `1367h` (653h + 477h + 237h), `86` elementos com `data-en`.
 4. `/tmp/opencode/` nasce vazio a cada reinício: os scripts de validação e o `jsdom` precisam ser recriados/reinstalados na sessão (ver "Validação como CI").
 
 ### Regras inegociáveis
@@ -44,7 +44,7 @@ Repositório de perfil do GitHub **DaFi-1/DaFi-1**. Não contém código-fonte; 
 
 - **`index.html`** — Currículo (estilo Lattes) do dono do perfil. Conteúdo em português (pt-BR), single-file com CSS inline e ícones SVG embutidos. Estrutura em seções numeradas (1. Contato → 9. Idiomas). A seção 5 (Certificações) tem `id="certifications"`, usado como âncora pelo link do README.
 - **`README.md`** — Apresentação do perfil no GitHub (profile README), exibida na página principal do usuário. É o catálogo de projetos e habilidades, organizado em abas `<details>`/`<summary>` (Skills, Ebooks, Certifications, Social impact, Framework, Cybersecurity, DevOps, Backend, Systems, FrontEnd, GameDev, Deep Learning, Testing, NeoVim, Forks, Trash, Gaming-Diary). Rótulos em inglês; conteúdo e imagens em pt-BR, **exceto os títulos das certificações, que são em inglês**.
-- **`certification/`** — Imagens dos certificados, organizadas por ano em `certification/<ano>/cerification-<n>-<h>h-(<ano>).jpg`. São 33 imagens: 18 em `2023/` e 15 em `2024/`.
+- **`certification/`** — Imagens dos certificados, organizadas por ano em `certification/<ano>/cerification-<n>-<h>h-(<ano>).jpg`. São 37 imagens: 18 em `2023/`, 15 em `2024/` e 4 em `2026/`.
 
 ## Conceito do trabalho
 
@@ -52,7 +52,7 @@ O repositório é a **vitrine pessoal** de um desenvolvedor full-stack brasileir
 
 Cinco conceitos sustentam o trabalho. Qualquer ideia nova precisa se encaixar em um deles ou explicar por que não:
 
-1. **Fonte única de verdade.** O README manda. Os números (`120` projetos, `52`->`63` catalogados, `33` certificações, `1130h`) e o conteúdo das seções 4 e 6 do currículo derivam dele. O defeito mais provável do repositório é a divergência entre os dois documentos, então toda alteração é conferida nos dois lados.
+1. **Fonte única de verdade.** O README manda. Os números (`120` projetos, `52`->`63` catalogados, `37` certificações, `1367h`) e o conteúdo das seções 4 e 6 do currículo derivam dele. O defeito mais provável do repositório é a divergência entre os dois documentos, então toda alteração é conferida nos dois lados.
 2. **Documento estático, sem build.** Um arquivo só, CSS inline, ícones SVG embutidos, sem framework, sem `package.json`, sem CDN. O único JavaScript é o seletor de idioma no fim do `<body>`. Site novo não justifica introduzir toolchain.
 3. **Bilinguismo por atributo.** O português é a fonte da verdade (aparece sem JS e para os buscadores) e o inglês vive em `data-en`. Isso torna a tradução um contrato de par de arquivos dentro do mesmo HTML, e obriga a editar os dois lados juntos.
 4. **Validação como CI.** Não existe lint, build nem teste no repositório, então a checagem é feita por scripts em `/tmp/opencode/` (validador de certificações e testes com `jsdom`) e por conferência visual. Se um número aparece no site, existe um script que o confere.
@@ -179,7 +179,7 @@ Os dois arquivos descrevem a **mesma pessoa e o mesmo trabalho**, mas para públ
 - **Certificação nova:** jpg em `certification/<ano>/`, uma linha na tabela do ano correspondente no README e um item na seção 5 do currículo, mantendo a ordem decrescente de horas. Atualizar o subtítulo do ano, o `<summary>`, o cabeçalho e a linha de total do currículo. O texto do link no README é o **título em inglês**; o título em português vive só no currículo (ver "Títulos de certificação em inglês no README").
 - **Repo renomeado ou apagado:** atualizar os dois arquivos, verificando se o nome também aparece em `<b>` no currículo e no `title` dos links do README.
 - **Nova skill/tech:** entra nos dois (badges na aba Skills e item na seção 7 do currículo), com o mesmo nome de tecnologia.
-- **Nunca** introducir um número em um arquivo sem atualizar o número equivalente no outro (120, 63, 33, 1130h, 653h, 477h).
+- **Nunca** introducir um número em um arquivo sem atualizar o número equivalente no outro (120, 63, 37, 1367h, 653h, 477h, 237h).
 - **Conceito novo ou ideia nova** vai para "Registro de conceitos e ideias", e o que foi feito para "Histórico do trabalho". Não encerrar tarefa sem revisar as duas seções.
 
 ## Idiomas do currículo (`index.html`)
@@ -306,6 +306,15 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 - O `README.md` é Markdown com HTML bruto: funciona no GitHub, mas tags precisam ser balanceadas e `&` escapado (`&amp;`) no link de `The Git & Github Bootcamp`.
 
 ## Histórico do trabalho
+
+### 2027-01-01 — inclusão de 4 certificações de 2026
+
+Adicionadas 4 certificações da Udemy (ano `2026`, `237h` no total) em `certification/2026/` e na aba `Certifications` do `README.md`:
+- `Complete MySQL Course - 123 hours, DBA Training` (`124h`)
+- `Decoding DevOps - From Basics to Advanced Projects with AI` (`64h`)
+- `Network Architecture` (`26h`)
+- `Docker Mastery: with Kubernetes +Swarm from a Docker Captain` (`23h`)
+- Totais atualizados de `33` (`1130h`) para `37` certificações (`1367h` = `653h` + `477h` + `237h`). HTML validado com 0 erros e todos os 37 arquivos `.jpg` conferidos.
 
 ### 2027-01-01 — inclusão de 4 repositórios públicos (Agent Skills e Backend)
 

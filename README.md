@@ -5,7 +5,7 @@
 <tr>
 <td width="630" valign="top">
 <blockquote>
-  <b>📁 Projects Overview - 116 | 🎓 Certifications - 33 - 1130h | 📝 Articles - 3</b><br/>
+  <b>📁 Projects Overview - 120 | 🎓 Certifications - 33 - 1130h | 📝 Articles - 3</b><br/>
   🧠 <b>Focus:</b> Deep Learning, Big Data &amp; Data Science<br/>
   🌐 <b>Languages:</b> PT (Native) · EN (B1) · ZH (A2)<br/>
   🤝 <b>Social Impact:</b> Voluntary websites, software &amp; technical support for NGOs<br/>
@@ -123,9 +123,12 @@
   </blockquote>
   </details></h6>
   <h6><details id="agent-skills">
-  <summary><code><a href="#"><b>Agent Skills</b></a>&nbsp;(0 projects)</code></summary>
+  <summary><code><a href="#"><b>Agent Skills</b></a>&nbsp;(2 projects)</code></summary>
   <blockquote>
-  <code>Em breve...</code>
+  <code><b>#&nbsp;&nbsp;&nbsp;AGENT-SKILL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
+  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/EcoShellSkill">EcoShellSkill</a>&nbsp;&nbsp;&nbsp;✅</code><br/>
+  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/TeachMathSkill">TeachMathSkill</a>&nbsp;&nbsp;✅</code>
+  <p style="font-size: 11px; color: #666; margin: 8px 0 0 0;">✅ Completed | ❌ In Development</p>
   </blockquote>
   </details></h6>
   <h6><details id="devops">
@@ -137,13 +140,15 @@
   </blockquote>
   </details></h6>
   <h6><details id="backend">
-  <summary><code><a href="#"><b>Backend</b></a>&nbsp;(4 projects)</code></summary>
+  <summary><code><a href="#"><b>Backend</b></a>&nbsp;(6 projects)</code></summary>
   <blockquote>
-  <code><b>#&nbsp;&nbsp;&nbsp;BACKEND-PROJECT&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
-  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
-  <code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python,&nbsp;SQLite&nbsp;&nbsp;✅</code><br/>
-  <code>04&nbsp;&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
+  <code><b>#&nbsp;&nbsp;&nbsp;BACKEND-PROJECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STACK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ST</b></code><br/>
+  <code>01&nbsp;&nbsp;<a href="https://github.com/DaFi-1/nmget">nmget</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flask&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
+  <code>02&nbsp;&nbsp;<a href="https://github.com/DaFi-1/GetMap">GetMap</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
+  <code>03&nbsp;&nbsp;<a href="https://github.com/DaFi-1/DinoBot">DinoBot</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python,&nbsp;SQLite&nbsp;&nbsp;✅</code><br/>
+  <code>04&nbsp;&nbsp;<a href="https://github.com/DaFi-1/sxplug">sxplug</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
+  <code>05&nbsp;&nbsp;<a href="https://github.com/DaFi-1/ExecJavaScriptAnki">ExecJavaScriptAnki</a>&nbsp;&nbsp;JavaScript&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code><br/>
+  <code>06&nbsp;&nbsp;<a href="https://github.com/DaFi-1/micmic">micmic</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅</code>
   <p style="font-size: 11px; color: #666; margin: 8px 0 0 0;">✅ Completed | ❌ In Development</p>
   </blockquote>
   </details></h6>

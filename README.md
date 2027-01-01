@@ -5,7 +5,7 @@
 <tr>
 <td width="630" valign="top">
 <blockquote>
-  <b>📁 Projects Overview - 120 | 🎓 Certifications - 33 - 1130h | 📝 Articles - 3</b><br/>
+  <b>📁 Projects Overview - 120 | 🎓 Certifications - 37 - 1367h | 📝 Articles - 3</b><br/>
   🧠 <b>Focus:</b> Deep Learning, Big Data &amp; Data Science<br/>
   🌐 <b>Languages:</b> PT (Native) · EN (B1) · ZH (A2)<br/>
   🤝 <b>Social Impact:</b> Voluntary websites, software &amp; technical support for NGOs<br/>
@@ -51,7 +51,7 @@
   </blockquote>
   </details></h6>
     <h6><details id="certifications">
-  <summary><code><a href="#"><b>Certifications</b></a>&nbsp;(33 certifications - 1130h)</code></summary>
+  <summary><code><a href="#"><b>Certifications</b></a>&nbsp;(37 certifications - 1367h)</code></summary>
   <blockquote>
   <code><b>2023&nbsp;-&nbsp;18&nbsp;certifications&nbsp;-&nbsp;TOTAL:&nbsp;653h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></code><br/>
   <code><a href="certification/2023/cerification-13-131h-(2023).jpg" title="Abrir certificado">Python 3 Course: From Beginner to Advanced (with real projects)</a>&nbsp;&nbsp;131h</code><br/>
@@ -87,7 +87,12 @@
   <code><a href="certification/2024/cerification-12-10h-(2024).jpg" title="Abrir certificado">SQLite Databases Python Programming: (Build App and API)</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10h</code><br/>
   <code><a href="certification/2024/cerification-15-9h-(2024).jpg" title="Abrir certificado">Docker with Python for Developers</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9h</code><br/>
   <code><a href="certification/2024/cerification-10-6h-(2024).jpg" title="Abrir certificado">Git and GitHub from Zero to Advanced</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6h</code><br/>
-  <code><a href="certification/2024/cerification-4-2h-(2024).jpg" title="Abrir certificado">Intro To SQLite Databases Programming for Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2h</code>
+  <code><a href="certification/2024/cerification-4-2h-(2024).jpg" title="Abrir certificado">Intro To SQLite Databases Programming for Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2h</code><br/><br/>
+  <code><b>2026&nbsp;-&nbsp;4&nbsp;certifications&nbsp;-&nbsp;TOTAL:&nbsp;237h&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></code><br/>
+  <code><a href="certification/2026/cerification-1-124h-(2026).jpg" title="Abrir certificado">Complete MySQL Course - 123 hours, DBA Training</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;124h</code><br/>
+  <code><a href="certification/2026/cerification-2-64h-(2026).jpg" title="Abrir certificado">Decoding DevOps - From Basics to Advanced Projects with AI</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;64h</code><br/>
+  <code><a href="certification/2026/cerification-3-26h-(2026).jpg" title="Abrir certificado">Network Architecture</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;26h</code><br/>
+  <code><a href="certification/2026/cerification-4-23h-(2026).jpg" title="Abrir certificado">Docker Mastery: with Kubernetes +Swarm from a Docker Captain</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23h</code>
   </blockquote>
   </details></h6>
   <h6><details id="Social impact">

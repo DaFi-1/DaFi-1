@@ -12,7 +12,7 @@ Trabalhar a **vitrine pessoal** do dono do perfil: `README.md` (portfólio no Gi
 
 1. `git status`, `git diff`, `git log --oneline -10` — o dono pode ter editado no meio da sessão (ver "Separar mudanças misturadas").
 2. Ler o trecho alvo nos **dois** arquivos (`README.md` e `index.html`): quase toda informação existe nos dois lados.
-3. Conferir os números vigentes: `116` projetos, `59` catalogados, `33` certificações, `1130h` (653h + 477h), `86` elementos com `data-en`.
+3. Conferir os números vigentes: `120` projetos, `63` catalogados, `33` certificações, `1130h` (653h + 477h), `86` elementos com `data-en`.
 4. `/tmp/opencode/` nasce vazio a cada reinício: os scripts de validação e o `jsdom` precisam ser recriados/reinstalados na sessão (ver "Validação como CI").
 
 ### Regras inegociáveis
@@ -52,7 +52,7 @@ O repositório é a **vitrine pessoal** de um desenvolvedor full-stack brasileir
 
 Cinco conceitos sustentam o trabalho. Qualquer ideia nova precisa se encaixar em um deles ou explicar por que não:
 
-1. **Fonte única de verdade.** O README manda. Os números (`116` projetos, `52`->`59` catalogados, `33` certificações, `1130h`) e o conteúdo das seções 4 e 6 do currículo derivam dele. O defeito mais provável do repositório é a divergência entre os dois documentos, então toda alteração é conferida nos dois lados.
+1. **Fonte única de verdade.** O README manda. Os números (`120` projetos, `52`->`63` catalogados, `33` certificações, `1130h`) e o conteúdo das seções 4 e 6 do currículo derivam dele. O defeito mais provável do repositório é a divergência entre os dois documentos, então toda alteração é conferida nos dois lados.
 2. **Documento estático, sem build.** Um arquivo só, CSS inline, ícones SVG embutidos, sem framework, sem `package.json`, sem CDN. O único JavaScript é o seletor de idioma no fim do `<body>`. Site novo não justifica introduzir toolchain.
 3. **Bilinguismo por atributo.** O português é a fonte da verdade (aparece sem JS e para os buscadores) e o inglês vive em `data-en`. Isso torna a tradução um contrato de par de arquivos dentro do mesmo HTML, e obriga a editar os dois lados juntos.
 4. **Validação como CI.** Não existe lint, build nem teste no repositório, então a checagem é feita por scripts em `/tmp/opencode/` (validador de certificações e testes com `jsdom`) e por conferência visual. Se um número aparece no site, existe um script que o confere.
@@ -179,7 +179,7 @@ Os dois arquivos descrevem a **mesma pessoa e o mesmo trabalho**, mas para públ
 - **Certificação nova:** jpg em `certification/<ano>/`, uma linha na tabela do ano correspondente no README e um item na seção 5 do currículo, mantendo a ordem decrescente de horas. Atualizar o subtítulo do ano, o `<summary>`, o cabeçalho e a linha de total do currículo. O texto do link no README é o **título em inglês**; o título em português vive só no currículo (ver "Títulos de certificação em inglês no README").
 - **Repo renomeado ou apagado:** atualizar os dois arquivos, verificando se o nome também aparece em `<b>` no currículo e no `title` dos links do README.
 - **Nova skill/tech:** entra nos dois (badges na aba Skills e item na seção 7 do currículo), com o mesmo nome de tecnologia.
-- **Nunca** introducir um número em um arquivo sem atualizar o número equivalente no outro (116, 59, 33, 1130h, 653h, 477h).
+- **Nunca** introducir um número em um arquivo sem atualizar o número equivalente no outro (120, 63, 33, 1130h, 653h, 477h).
 - **Conceito novo ou ideia nova** vai para "Registro de conceitos e ideias", e o que foi feito para "Histórico do trabalho". Não encerrar tarefa sem revisar as duas seções.
 
 ## Idiomas do currículo (`index.html`)
@@ -306,6 +306,14 @@ Não existe lint, build, teste ou CI no repositório (`package.json`, `Makefile`
 - O `README.md` é Markdown com HTML bruto: funciona no GitHub, mas tags precisam ser balanceadas e `&` escapado (`&amp;`) no link de `The Git & Github Bootcamp`.
 
 ## Histórico do trabalho
+
+### 2027-01-01 — inclusão de 4 repositórios públicos (Agent Skills e Backend)
+
+Auditoria dos 57 repositórios públicos no GitHub (`DaFi-1`) e catalogação dos 4 repositórios pendentes no `README.md`:
+- **Agent Skills** (`0` → `2` projetos): adicionados `EcoShellSkill` e `TeachMathSkill` (`✅`).
+- **Backend** (`4` → `6` projetos): adicionados `ExecJavaScriptAnki` (`JavaScript`, `✅`) e `micmic` (`Python`, `✅`).
+- Total catalogado atualizado de `59` para `63`; `Projects Overview` atualizado de `116` para `120`.
+- `index.html` permanece na página mínima `Hello World` (sem contadores). HTML validado com 0 erros e todos os 57 repositórios públicos presentes no `README.md`.
 
 ### 2026-12-15 — adição do card Socials na coluna direita
 
@@ -620,5 +628,5 @@ Sessão em que as certificações viraram uma aba completa e o currículo ficou 
 
 - `README.md`: summaries com `href="#"`; `id="Social impact"` com espaço; 27 imagens sem `alt`.
 - `index.html` sem `h1`, sem `<main>`, títulos de experiência em `<p class="title">` em vez de `h3`, ícones de link de 14×14 px.
-- `116 projetos` inclui projetos privados/não listados (API do GitHub retorna 53 repositórios públicos).
+- `120 projetos` inclui projetos privados/não listados (API do GitHub retorna 57 repositórios públicos).
 - Nomes dos arquivos com erro de grafação (`cerification-*`) foram mantidos de propósito, a pedido do dono do perfil; só o diretório foi corrigido (`certificarion` → `certification`).
